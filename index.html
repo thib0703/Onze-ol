@@ -5764,7 +5764,8 @@ function buildMatch(sides){
 function histOf(m,extra){ try{ missionCheck(m,extra); }catch(e){} return Object.assign({id:m.id,at:m.at,score:m.score,labels:m.teams.map(t=>t.label),owners:m.teams.map(t=>t.owner),names:m.teams.map(t=>t.ownerName),motm:m.motm?{pid:m.motm.pid,t:m.motm.t,note:m.notes[m.motm.t][m.motm.pid]}:null,st:mStats(m)},extra||{}); }
 const isPvP=h=>{ if(!h||h.nr||h.mode==="div") return false; if(h.duo){ const o=h.owners4||[]; if(MONTHK(h.at)<LAD_START) return false; return o.length===4&&o.every(Boolean)&&new Set(o).size===4&&!o.includes(CPU); } return !!(h.owners&&h.owners.length===2&&h.owners[0]&&h.owners[1]&&h.owners[0]!==h.owners[1]&&!h.owners.includes(CPU)); }; // tous les affrontements en ligne : 1c1, 2c2 et jeux de cartes // les amicaux (nr) ne comptent nulle part
 const MONTHK=t=>new Date(t||Date.now()).toLocaleDateString("fr-CA").slice(0,7);
-function rankApply(R,h){ R.months=R.months||{}; R.h2h=R.h2h||{}; const mk=MONTHK(h.at); if(mk>=RANK_START&&R.h2hReset!==RANK_START){ R.h2h={}; R.h2hReset=RANK_START; } // 🧹 face-à-face remis à zéro au 1er décembre const M=R.months[mk]=R.months[mk]||{};
+function rankApply(R,h){ R.months=R.months||{}; R.h2h=R.h2h||{}; const mk=MONTHK(h.at); if(mk>=RANK_START&&R.h2hReset!==RANK_START){ R.h2h={}; R.h2hReset=RANK_START; } // 🧹 face-à-face remis à zéro au 1er décembre
+  const M=R.months[mk]=R.months[mk]||{};
   if(h.duo&&h.owners4){ const o=h.owners4, [x,y]=h.score; for(const [u,gf,ga] of [[o[0],x,y],[o[1],x,y],[o[2],y,x],[o[3],y,x]]){ const r=M[u]=M[u]||{p:0,w:0,d:0,l:0,j:0,bp:0,bc:0}; r.j++; r.bp+=gf; r.bc+=ga; if(gf>ga){r.w++;r.p+=3;} else if(gf===ga){r.d++;r.p+=1;} else r.l++; } return; }
   const [a,b]=h.owners, [x,y]=h.score; for(const [u,gf,ga] of [[a,x,y],[b,y,x]]){ const r=M[u]=M[u]||{p:0,w:0,d:0,l:0,j:0,bp:0,bc:0}; r.j++; r.bp+=gf; r.bc+=ga; if(gf>ga){r.w++;r.p+=3;} else if(gf===ga){r.d++;r.p+=1;} else r.l++; }
   const k=[a,b].sort().join("__"); const H=R.h2h[k]=R.h2h[k]||{d:0}; if(x>y) H[a]=(H[a]||0)+1; else if(y>x) H[b]=(H[b]||0)+1; else H.d++; }
@@ -7391,7 +7392,7 @@ function cgTeaser(){ const M=$("#cardModal"); M.innerHTML=`<div class="cm-box" s
   <button class="btn" id="cgTzX" style="margin-top:10px">J'ai hâte !</button></div>`; M.classList.add("open"); $("#cgTzX").onclick=()=>M.classList.remove("open"); M.onclick=e=>{ if(e.target===M) M.classList.remove("open"); }; cgCdTick(); }
 function openCards(from){ if(!cgLive()){ cgTeaser(); return; } cgBack=from==="online"?"online":"solo"; NAV_OF.cards=cgBack==="online"?"nOnline":"nSolo"; if(!(cgCur&&cgSel==="game")) cgSel=null; setMode("cards"); }
 
-const APP_V="2026-11-29h"; // affichage seulement : la détection des mises à jour est automatique
+const APP_V="2026-11-29i"; // affichage seulement : la détection des mises à jour est automatique
 let updShown=false, lastUpdCheck=0, pageTag=null;
 // Demande seulement l'en-tête de la page (requête HEAD, quelques octets) : si GitHub a publié une nouvelle
 // version, son ETag / date de modification change. Rien à mettre à jour à la main.
