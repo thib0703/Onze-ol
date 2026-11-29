@@ -5056,7 +5056,10 @@ function readyHTML(d,id){ const o=d.players.find(x=>x!==me); const R=d.ready||{}
   return `<div class="readyrow"><span>${esc(NAMES[me]||"Toi")} : ${R[me]?"prêt ✅":"en attente ⏳"}</span><span>${esc(NAMES[o]||"?")} : ${R[o]?"prêt ✅":"en attente ⏳"}</span></div>${both?`<div class="mute" style="text-align:center;font-size:13px">Vous êtes prêts tous les deux. Si le match ne démarre pas tout seul :</div><button class="btn big" id="${id}">▶️ Lancer le match</button>`:R[me]?`<div class="mute" style="text-align:center;font-size:13px">En attente de ${esc(NAMES[o]||"l'adversaire")}…</div>`:`<button class="btn big" id="${id}">✅ Je suis prêt</button>`}`; }
 // lancement verrouillé 90 s (pour ne pas jouer 2 fois le même match), puis relançable si le téléphone qui lançait a raté
 // (anciens drafts : launched:true sans heure = bloqué pour toujours → considéré comme expiré)
-const dLaunchFresh=x=>typeof x.launched==="number"&&Date.now()-x.launched<90000;
+// horloges des téléphones pas forcément à l'heure : un verrou « dans le futur » de plus de 90 s est aussi considéré comme expiré
+// et si c'est MON téléphone qui avait pris le verrou (lancement raté / appli fermée), je peux relancer tout de suite
+let dLaunching=false;
+const dLaunchFresh=x=>{ if(typeof x.launched!=="number") return false; if(x.launchedBy===me&&!dLaunching) return false; const age=Date.now()-x.launched; return age<90000&&age>-90000; };
 async function setReady(kind){
   const ref=db.collection("onzeol_drafts").doc(kind==="budget"?bKey():dKey()); let go=false, snap=null, busy=false;
   try{ await db.runTransaction(async tx=>{ const sn=await tx.get(ref); if(!sn.exists) throw new Error("Draft introuvable"); const x=sn.data(); if(x.status!=="done") throw new Error("Le draft n'est pas terminé");
@@ -5064,7 +5067,7 @@ async function setReady(kind){
       const R=Object.assign({},x.ready||{}); R[me]=true; const both=x.players.every(w=>R[w]); busy=both&&dLaunchFresh(x); go=both&&!busy;
       snap=Object.assign({},x,{ready:R}); tx.update(ref,go?{ready:R,launched:Date.now(),launchedBy:me}:{ready:R}); }); }
   catch(e){ toast(e.message||"Raté",true); return; }
-  if(go) playDraftMatch(kind,true,snap,ref); else if(busy) toast("⏳ Le match est en train d'être lancé, patiente quelques secondes"); else toast("✅ Prêt ! Le match démarre dès que l'autre est prêt.");
+  if(go){ dLaunching=true; try{ await Promise.race([playDraftMatch(kind,true,snap,ref),new Promise(r=>setTimeout(r,30000))]); } finally{ dLaunching=false; } } else if(busy) toast("⏳ Le match est en train d'être lancé par "+(NAMES[snap.launchedBy]||"l'adversaire")+". S'il ne démarre pas, retouche dans 1 min 30"); else toast("✅ Prêt ! Le match démarre dès que l'autre est prêt.");
 }
 
 // ---------- ⚡ Fin de draft : match direct, puis l'équipe part dans l'historique ----------
@@ -7388,7 +7391,7 @@ function cgTeaser(){ const M=$("#cardModal"); M.innerHTML=`<div class="cm-box" s
   <button class="btn" id="cgTzX" style="margin-top:10px">J'ai hâte !</button></div>`; M.classList.add("open"); $("#cgTzX").onclick=()=>M.classList.remove("open"); M.onclick=e=>{ if(e.target===M) M.classList.remove("open"); }; cgCdTick(); }
 function openCards(from){ if(!cgLive()){ cgTeaser(); return; } cgBack=from==="online"?"online":"solo"; NAV_OF.cards=cgBack==="online"?"nOnline":"nSolo"; if(!(cgCur&&cgSel==="game")) cgSel=null; setMode("cards"); }
 
-const APP_V="2026-11-29g"; // affichage seulement : la détection des mises à jour est automatique
+const APP_V="2026-11-29h"; // affichage seulement : la détection des mises à jour est automatique
 let updShown=false, lastUpdCheck=0, pageTag=null;
 // Demande seulement l'en-tête de la page (requête HEAD, quelques octets) : si GitHub a publié une nouvelle
 // version, son ETag / date de modification change. Rien à mettre à jour à la main.
