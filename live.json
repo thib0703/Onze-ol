@@ -1,6 +1,6 @@
 {
-  "updated": "29/11/2026",
-  "matches": "Lille 0-1 OL (21/11, L1), OL 0-0 Lillestrøm (26/11, C3) — notes Maxifoot",
+  "updated": "30/11/2026",
+  "matches": "OL 0-0 Lillestrøm (26/11, C3), OL 1-3 Monaco (29/11, L1, but de Nakamura) — notes Maxifoot",
   "rules": "Blessé -3 à -6 selon la durée, suspendu -2 ; moyenne des 2 derniers matchs : >=7.5 +3, >=7 +2, >=6.5 +1, <=4 -2, <=5 -1",
   "players": {
     "pavel-sulc": {
@@ -23,25 +23,45 @@
       "mod": -3,
       "note": "Coup reçu au pied contre Lillestrøm, forfait contre Monaco"
     },
-    "tanner-tessmann": {
-      "st": "up",
-      "mod": 2,
-      "note": "7/10 à Lille, entré contre Lillestrøm"
+    "julien-duranville": {
+      "st": "inj",
+      "mod": -3,
+      "note": "Gêne ressentie contre Lillestrøm, absent contre Monaco"
     },
-    "moussa-niakhate": {
+    "lois-openda": {
+      "st": "inj",
+      "mod": -3,
+      "note": "Petite gêne après Lillestrøm, laissé hors du groupe contre Monaco par précaution"
+    },
+    "keito-nakamura": {
       "st": "up",
       "mod": 1,
-      "note": "6,5/10 à Lille"
+      "note": "6/10 contre Lillestrøm, 7/10 et buteur contre Monaco"
     },
-    "zachary-athekame": {
-      "st": "up",
-      "mod": 1,
-      "note": "6,5/10 à Lille, entré contre Lillestrøm"
-    },
-    "ernest-nuamah": {
+    "dominik-greif": {
       "st": "down",
       "mod": -1,
-      "note": "5/10 à Lille, entré contre Lillestrøm"
+      "note": "5/10 contre Lillestrøm, 4/10 contre Monaco"
+    },
+    "felix-bacher": {
+      "st": "down",
+      "mod": -1,
+      "note": "6/10 contre Lillestrøm, 3/10 contre Monaco"
+    },
+    "ruben-kluivert": {
+      "st": "down",
+      "mod": -1,
+      "note": "6/10 contre Lillestrøm, 4/10 contre Monaco"
+    },
+    "zachary-athekame": {
+      "st": "down",
+      "mod": -1,
+      "note": "5/10 contre Monaco, entré contre Lillestrøm"
+    },
+    "abner-vinicius": {
+      "st": "down",
+      "mod": -1,
+      "note": "5/10 et passeur contre Monaco"
     },
     "remi-himbert": {
       "st": "down",
@@ -51,17 +71,17 @@
     "noah-nartey": {
       "st": "down",
       "mod": -2,
-      "note": "4/10 contre Lillestrøm"
+      "note": "4/10 contre Lillestrøm, but refusé contre Monaco"
     },
     "kail-boudache": {
       "st": "down",
       "mod": -2,
-      "note": "4/10 contre Lillestrøm"
+      "note": "4/10 contre Lillestrøm, entré contre Monaco"
     },
-    "julien-duranville": {
-      "st": "inj",
-      "mod": -3,
-      "note": "Gêne ressentie contre Lillestrøm, forfait contre Monaco"
+    "ernest-nuamah": {
+      "st": "down",
+      "mod": -2,
+      "note": "3/10 contre Monaco, entré contre Lillestrøm"
     }
   },
   "fixtures": [
@@ -123,8 +143,64 @@
       "score": null
     }
   ],
-  "newsUpdated": "29/11/2026",
+  "newsUpdated": "30/11/2026",
   "news": [
+    {
+      "d": "2026-11-30T09:15",
+      "tag": "match",
+      "t": "Après 12 journées, l'OL au même rythme qu'en 2025-26",
+      "s": "Avec 20 points (6 victoires, 2 nuls, 4 défaites), Lyon affiche exactement le même bilan que la saison passée. Le podium n'est qu'à un point, mais les résultats à l'extérieur restent en retrait.",
+      "src": "LyonFoot",
+      "url": "https://www.lyonfoot.com/article/15001/apres-12-journees-de-ligue-1-l-ol-au-meme-rythme-que-la-saison-derniere"
+    },
+    {
+      "d": "2026-11-30T08:45",
+      "tag": "joueurs",
+      "t": "Niakhaté : « On a manqué d'intelligence parfois »",
+      "s": "Le défenseur préfère ne pas accabler l'arbitrage et regrette surtout que l'OL n'ait pas su gérer son avantage après l'ouverture du score, en commettant des erreurs qui ont coûté cher.",
+      "src": "Olympique-et-Lyonnais",
+      "url": "https://www.olympique-et-lyonnais.com/niakhate-apres-ol-monaco-1-3-on-a-manque-dintelligence-parfois,415490.html"
+    },
+    {
+      "d": "2026-11-30T08:25",
+      "tag": "match",
+      "t": "Trop facile à bousculer, l'OL inquiète Vicens",
+      "s": "L'entraîneur lyonnais estime que son équipe a concédé trop d'occasions sur les attaques rapides monégasques et demande davantage de danger offensif avant le déplacement à Troyes.",
+      "src": "LyonFoot",
+      "url": "https://www.lyonfoot.com/article/14999/trop-facile-a-bousculer-l-ol-inquiete-deja-carlos-vicens"
+    },
+    {
+      "d": "2026-11-30T08:00",
+      "tag": "match",
+      "t": "Deux tirs cadrés seulement face à Monaco",
+      "s": "Hormis le but de Nakamura et une frappe d'Athekame, Lyon n'a presque rien proposé devant. Les ailiers ont manqué d'initiative et la défense a commis des erreurs sur les buts encaissés.",
+      "src": "Olympique-et-Lyonnais",
+      "url": "https://www.olympique-et-lyonnais.com/ol-une-impuissance-offensive-qui-fait-peine-a-voir,415503.html"
+    },
+    {
+      "d": "2026-11-30T07:30",
+      "tag": "match",
+      "t": "But refusé à Tagliafico : ce que dit le règlement",
+      "s": "L'égalisation lyonnaise du temps additionnel a été annulée car le ballon avait touché le bras de Tagliafico. Les lois du jeu sanctionnent ce cas même sans intention, ce qui donne raison à l'arbitre.",
+      "src": "Olympique-et-Lyonnais",
+      "url": "https://www.olympique-et-lyonnais.com/ol-monaco-1-3-but-annule-a-tagliafico-que-dit-le-reglement,415499.html"
+    },
+    {
+      "d": "2026-11-30T06:25",
+      "tag": "club",
+      "t": "Louis-Jean parle de « vol » après Monaco",
+      "s": "Le directeur sportif de l'OL s'en est pris à l'arbitrage, évoquant aussi une main monégasque non sifflée en première période. Le club dit vouloir échanger avec les instances arbitrales.",
+      "src": "LyonFoot",
+      "url": "https://www.lyonfoot.com/article/14997/c-est-un-vol-matthieu-louis-jean-fustige-l-arbitrage-apres-ol-monaco"
+    },
+    {
+      "d": "2026-11-30T02:18",
+      "tag": "match",
+      "t": "Les notes de Lyon-Monaco : Nakamura seul au niveau",
+      "s": "Buteur, le Japonais est le Lyonnais le mieux noté. Tessmann, Athekame et Abner suivent, tandis que Nuamah et Merah ont été en difficulté.",
+      "src": "Homme du Match",
+      "url": "https://www.hommedumatch.fr/lyon-monaco-1-3-les-notes-completes-ligue-1-12e-journee-2955928/"
+    },
     {
       "d": "2026-11-29T23:00",
       "tag": "match",
@@ -134,12 +210,12 @@
       "url": "https://m.maxifoot.fr/ligue-1/le-classement-complet-foot-468657.htm"
     },
     {
-      "d": "2026-11-29T22:55",
+      "d": "2026-11-29T22:59",
       "tag": "match",
-      "t": "Un but égalisateur refusé par la VAR en fin de match",
-      "s": "Dans le temps additionnel, l'égalisation lyonnaise a été annulée pour une main, et plusieurs décisions de l'arbitre Jérôme Brisard ont laissé les Gones frustrés.",
-      "src": "Foot01",
-      "url": "https://www.foot01.com/ligue1/l1-monaco-et-la-var-frustrent-lol"
+      "t": "Le débrief Maxifoot : Bacher et Nuamah à la peine",
+      "s": "Nakamura (7) et le trio Niakhaté, Tessmann, Tolisso (6) surnagent. Bacher, fautif sur l'égalisation, et Nuamah écopent de 3.",
+      "src": "Maxifoot",
+      "url": "https://www.maxifoot.fr/football/article-66716.htm"
     },
     {
       "d": "2026-11-29T22:45",
@@ -150,12 +226,12 @@
       "url": "https://www.lyonfoot.com/article/14981/ol-monaco-lyon-relance-un-adversaire-malade-1-3"
     },
     {
-      "d": "2026-11-29T09:30",
-      "tag": "match",
-      "t": "Monaco arrive à Lyon sur six matchs sans victoire",
-      "s": "L'ASM n'a plus gagné depuis six rencontres toutes compétitions confondues avant de défier l'OL dimanche soir (20h45).",
+      "d": "2026-11-29T20:46",
+      "tag": "infirmerie",
+      "t": "Openda forfait contre Monaco par précaution",
+      "s": "Gêné depuis une action contre Lillestrøm, l'attaquant belge s'était entraîné la veille mais le staff a préféré ne prendre aucun risque.",
       "src": "Olympique-et-Lyonnais",
-      "url": "https://www.olympique-et-lyonnais.com/ligue-1-monaco-reste-sur-6-matchs-sans-victoire-avant-lol,414593.html"
+      "url": "https://www.olympique-et-lyonnais.com/ol-monaco-lois-openda-absent-de-la-feuille-de-match,415459.html"
     },
     {
       "d": "2026-11-29T09:00",
@@ -172,22 +248,6 @@
       "s": "Point sur les internationales lyonnaises : Lawrence va jouer avec le Brésil tandis que Dumornay doit encore attendre.",
       "src": "Olympique-et-Lyonnais",
       "url": "https://www.olympique-et-lyonnais.com/ol-lyonnes-lawrence-verra-le-bresil-dumornay-doit-patienter,415411.html"
-    },
-    {
-      "d": "2026-11-29T07:30",
-      "tag": "joueurs",
-      "t": "Milieu et attaque : le casse-tête de Vicens avant Monaco",
-      "s": "Privé de Bidstrup, Morton et Duranville, l'entraîneur lyonnais doit encore trouver la bonne formule entre le milieu et le secteur offensif.",
-      "src": "Olympique-et-Lyonnais",
-      "url": "https://www.olympique-et-lyonnais.com/entre-le-milieu-et-lattaque-le-casse-tete-continue-a-lol-avant-monaco,415333.html"
-    },
-    {
-      "d": "2026-11-28T22:48",
-      "tag": "match",
-      "t": "Nice revient sur l'OL, Lille chute au Mans",
-      "s": "Samedi, Nice a battu Troyes (4-1) et compte autant de points que Lyon (20), Lille s'est incliné au Mans (2-1) et le PSG a pris six longueurs d'avance.",
-      "src": "Maxifoot",
-      "url": "https://news.maxifoot.fr/ligue-1/le-classement-provisoire-foot-468595.htm"
     },
     {
       "d": "2026-11-28T17:15",
@@ -230,22 +290,6 @@
       "url": "https://www.foot-sur7.fr/797778-ol-vicens-donne-de-mauvaises-nouvelles-a-la-veille-de-monaco"
     },
     {
-      "d": "2026-11-28T14:45",
-      "tag": "match",
-      "t": "Monaco privé de son meilleur buteur à Décines",
-      "s": "Filipe Luis a confirmé l'absence de Paris Brunner, meilleur buteur monégasque, pour le déplacement à Lyon.",
-      "src": "Olympique-et-Lyonnais",
-      "url": "https://www.olympique-et-lyonnais.com/monaco-devra-faire-sans-son-buteur-contre-lol,415322.html"
-    },
-    {
-      "d": "2026-11-28T10:15",
-      "tag": "feminines",
-      "t": "Yohannes et les États-Unis qualifiés pour le Mondial 2027",
-      "s": "Titulaire, Lily Yohannes a contribué à la victoire américaine contre le Salvador, synonyme de billet pour la Coupe du monde 2027.",
-      "src": "Olympique-et-Lyonnais",
-      "url": "https://www.olympique-et-lyonnais.com/direction-la-coupe-du-monde-2027-pour-yohannes-et-les-etats-unis,415291.html"
-    },
-    {
       "d": "2026-11-28T09:30",
       "tag": "club",
       "t": "En 2026, seul le PSG a pris plus de points que l'OL en L1",
@@ -270,60 +314,12 @@
       "url": "https://www.olympique-et-lyonnais.com/ol-les-lyonnais-ne-sont-pas-avares-defforts,415231.html"
     },
     {
-      "d": "2026-11-28T06:30",
-      "tag": "match",
-      "t": "Brest passe devant, l'OL 5e avant Monaco",
-      "s": "Vainqueur du Paris FC (1-0) vendredi, Brest grimpe à 21 points et repousse Lyon (20 pts) au 5e rang avant la réception de Monaco dimanche.",
-      "src": "LyonFoot",
-      "url": "https://www.lyonfoot.com/article/14987/ligue-1-double-par-brest-l-ol-glisse-a-la-5e-place-avant-la-reception-de-monaco"
-    },
-    {
-      "d": "2026-11-27T21:30",
-      "tag": "joueurs",
-      "t": "Merah en sentinelle, premier pari gagnant de Vicens",
-      "s": "Replacé devant la défense en l'absence de Morton, Khalis Merah a beaucoup pesé contre Lillestrøm, même si le retour d'Openda pourrait rebattre les cartes.",
-      "src": "Foot01",
-      "url": "https://www.foot01.com/ol/ol-le-premier-pari-reussi-de-carlos-vicens"
-    },
-    {
-      "d": "2026-11-27T18:48",
-      "tag": "match",
-      "t": "Après Lillestrøm, l'OL bascule déjà sur Monaco",
-      "s": "Pas le temps de ruminer le nul européen : les Lyonnais préparent la réception de Monaco, adversaire direct en haut du tableau.",
-      "src": "Foot-sur7",
-      "url": "https://www.foot-sur7.fr/797551-ol-apres-lillestrom-lyon-se-tourne-immediatement-vers-monaco"
-    },
-    {
       "d": "2026-11-27T18:20",
       "tag": "academie",
       "t": "Académie : U19 à Montfermeil, U17 à Annecy",
       "s": "Dimanche, les U19 se déplacent à Montfermeil et les U17 à Annecy ; la réserve est au repos ce week-end.",
       "src": "Olympique-et-Lyonnais",
       "url": "https://www.olympique-et-lyonnais.com/ol-academie-le-programme-du-week-end-112,414956.html"
-    },
-    {
-      "d": "2026-11-27T17:35",
-      "tag": "joueurs",
-      "t": "Mangala revient sur ses regrets lyonnais",
-      "s": "Prêté à Getafe, Orel Mangala estime que blessures et temps de jeu irrégulier l'ont freiné à Lyon, où il reste sous contrat jusqu'en 2028.",
-      "src": "Olympique-et-Lyonnais",
-      "url": "https://www.olympique-et-lyonnais.com/ol-orel-mangala-revient-sur-les-regrets-de-son-passage-a-lyon,414964.html"
-    },
-    {
-      "d": "2026-11-27T17:00",
-      "tag": "club",
-      "t": "Moins de 30 000 spectateurs contre Lillestrøm",
-      "s": "Avec 29 821 personnes, OL-Lillestrøm a réuni la plus faible affluence de la saison au Groupama Stadium.",
-      "src": "LyonFoot",
-      "url": "https://www.lyonfoot.com/article/14984/ol-lillestrom-moins-de-30-000-spectateurs-la-plus-faible-affluence-de-la-saison-au-groupama-stadium"
-    },
-    {
-      "d": "2026-11-27T16:50",
-      "tag": "club",
-      "t": "Les signes de l'OL interdits pour ASSE-Villefranche",
-      "s": "La préfecture de la Loire interdit les couleurs lyonnaises dans et autour du stade pour le match de Coupe de France de samedi soir.",
-      "src": "Olympique-et-Lyonnais",
-      "url": "https://www.olympique-et-lyonnais.com/coupe-de-france-les-fans-de-lol-interdits-pour-saint-etienne-villefranche,415216.html"
     },
     {
       "d": "2026-11-27T15:10",
@@ -342,28 +338,12 @@
       "url": "https://www.olympique-et-lyonnais.com/mercato-florian-maurice-ex-ol-retrouve-un-poste-en-ligue-1,414992.html"
     },
     {
-      "d": "2026-11-27T11:00",
-      "tag": "club",
-      "t": "Une banderole des Bad Gones contre Sidney Govou",
-      "s": "Pendant OL-Lillestrøm, le groupe de supporters a visé l'ancien joueur après ses propos sur le racisme au stade, une sortie critiquée.",
-      "src": "Olympique-et-Lyonnais",
-      "url": "https://www.olympique-et-lyonnais.com/ol-les-bad-gones-sen-prennent-a-sidney-govou-apres-sa-sortie-sur-le-racisme,415112.html"
-    },
-    {
       "d": "2026-11-27T10:10",
       "tag": "infirmerie",
       "t": "Openda de retour, son rôle face à Monaco à définir",
       "s": "Remis d'une fissure du péroné, Loïs Openda a rejoué quelques minutes contre Lillestrøm ; Vicens tranchera après les dernières séances.",
       "src": "Olympique-et-Lyonnais",
       "url": "https://www.olympique-et-lyonnais.com/ol-lillestrom-0-0-openda-un-mois-et-demi-plus-tard,415092.html"
-    },
-    {
-      "d": "2026-11-27T09:25",
-      "tag": "joueurs",
-      "t": "Vicens soutient Rémi Himbert",
-      "s": "Après une soirée compliquée contre Lillestrøm et un but refusé, le jeune attaquant a reçu le soutien de son entraîneur.",
-      "src": "Olympique-et-Lyonnais",
-      "url": "https://www.olympique-et-lyonnais.com/ol-carlos-vicens-au-soutien-de-remi-himbert,415083.html"
     },
     {
       "d": "2026-11-27T08:00",
