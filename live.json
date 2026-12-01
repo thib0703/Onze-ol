@@ -1,5 +1,5 @@
 {
-  "updated": "30/11/2026",
+  "updated": "01/12/2026",
   "matches": "OL 0-0 Lillestrøm (26/11, C3), OL 1-3 Monaco (29/11, L1, but de Nakamura) — notes Maxifoot",
   "rules": "Blessé -3 à -6 selon la durée, suspendu -2 ; moyenne des 2 derniers matchs : >=7.5 +3, >=7 +2, >=6.5 +1, <=4 -2, <=5 -1",
   "players": {
@@ -141,10 +141,106 @@
       "away": "Marseille",
       "comp": "Ligue 1 · J14",
       "score": null
+    },
+    {
+      "id": "2026-12-19-ol-nancy",
+      "date": "2026-12-19T17:00:00+01:00",
+      "home": "OL",
+      "away": "Nancy",
+      "comp": "Coupe de France · 32es",
+      "score": null
     }
   ],
-  "newsUpdated": "30/11/2026",
+  "newsUpdated": "01/12/2026",
   "news": [
+    {
+      "d": "2026-12-01T10:00",
+      "tag": "match",
+      "t": "Troyes-OL : Kubler au sifflet, Millot à la VAR",
+      "s": "Geoffrey Kubler arbitrera le déplacement à Troyes dimanche, avec Benoît Millot en charge de l'assistance vidéo.",
+      "src": "LyonFoot",
+      "url": "https://www.lyonfoot.com/article/15018/troyes-ol-geoffrey-kubler-au-sifflet-benoit-millot-a-la-var"
+    },
+    {
+      "d": "2026-12-01T09:30",
+      "tag": "club",
+      "t": "Troyes-OL : un déplacement encadré pour les supporters",
+      "s": "Le parcage des supporters lyonnais à Troyes fera l'objet d'un dispositif d'encadrement particulier.",
+      "src": "Olympique-et-Lyonnais",
+      "url": "https://www.olympique-et-lyonnais.com/troyes-ol-deplacement-encadre-pour-les-supporters-lyonnais,415632.html"
+    },
+    {
+      "d": "2026-12-01T08:00",
+      "tag": "match",
+      "t": "But refusé contre Monaco : la main de Tagliafico confirmée",
+      "s": "Les images et l'instance arbitrale valident la décision : il y avait bien main du Lyonnais sur l'égalisation refusée.",
+      "src": "Olympique-et-Lyonnais",
+      "url": "https://www.olympique-et-lyonnais.com/ol-monaco-1-3-il-y-avait-bien-main-de-tagliafico-sur-le-but-egalisateur,415619.html"
+    },
+    {
+      "d": "2026-12-01T07:30",
+      "tag": "feminines",
+      "t": "OL Lyonnes : huit internationales sur le pont ce mardi",
+      "s": "Hegerberg, Engen, Chawinga, Lawrence ou encore Yohannes jouent avec leur sélection, tout comme cinq jeunes de l'Académie avec les U19.",
+      "src": "Olympique-et-Lyonnais",
+      "url": "https://www.olympique-et-lyonnais.com/ol-lyonnes-international-programme,415594.html"
+    },
+    {
+      "d": "2026-12-01T06:30",
+      "tag": "club",
+      "t": "Le canapé Emirates de l'OL fait peau neuve",
+      "s": "Le banc de touche sponsorisé par Emirates, fabriqué à partir de sièges d'avion, a été renouvelé au Groupama Stadium.",
+      "src": "LyonFoot",
+      "url": "https://www.lyonfoot.com/article/15013/du-fuselage-a-la-pelouse-le-canape-emirates-de-l-ol-fait-peau-neuve"
+    },
+    {
+      "d": "2026-11-30T19:53",
+      "tag": "match",
+      "t": "Coupe de France : l'OL recevra Nancy en 32es",
+      "s": "Le tirage effectué à Lens offre à Lyon la réception de l'AS Nancy-Lorraine (Ligue 2) le week-end des 19 et 20 décembre.",
+      "src": "Olympique-et-Lyonnais",
+      "url": "https://www.olympique-et-lyonnais.com/coupe-de-france-lol-affrontera-las-nancy-lorraine-en-32es-de-finale,415581.html"
+    },
+    {
+      "d": "2026-11-30T16:50",
+      "tag": "academie",
+      "t": "Week-end difficile pour les U17 et les U19",
+      "s": "Les deux équipes de l'Académie n'ont pas réussi à s'imposer ce week-end.",
+      "src": "Olympique-et-Lyonnais",
+      "url": "https://www.olympique-et-lyonnais.com/ol-academie-un-week-end-complique-pour-les-u17-et-les-u19,415560.html"
+    },
+    {
+      "d": "2026-11-30T15:10",
+      "tag": "feminines",
+      "t": "Jule Brand et l'Allemagne battues par l'Argentine",
+      "s": "L'attaquante de l'OL Lyonnes a vécu une défaite historique avec la sélection allemande.",
+      "src": "Olympique-et-Lyonnais",
+      "url": "https://www.olympique-et-lyonnais.com/defaite-historique-pour-brand-ol-lyonnes-et-lallemagne-contre-largentine,415554.html"
+    },
+    {
+      "d": "2026-11-30T12:40",
+      "tag": "joueurs",
+      "t": "Athekame « frustré et en colère » après Monaco",
+      "s": "Le latéral lyonnais n'a pas caché sa déception après la défaite 1-3 face aux Monégasques.",
+      "src": "Olympique-et-Lyonnais",
+      "url": "https://www.olympique-et-lyonnais.com/athekame-frustre-et-en-colere-apres-ol-monaco-1-3,415544.html"
+    },
+    {
+      "d": "2026-11-30T12:27",
+      "tag": "match",
+      "t": "Vicens, une défaite à domicile inédite depuis 37 ans",
+      "s": "Le revers contre Monaco met fin à une série et constitue une première que l'OL n'avait plus vécue à domicile depuis 1989.",
+      "src": "LyonFoot",
+      "url": "https://www.lyonfoot.com/article/15007/carlos-vicens-une-premiere-a-domicile-que-l-ol-n-avait-plus-connue-depuis-37-ans"
+    },
+    {
+      "d": "2026-11-30T11:00",
+      "tag": "match",
+      "t": "Vicens refuse de se cacher derrière l'arbitrage",
+      "s": "Malgré les décisions contestées, l'entraîneur lyonnais ne veut pas chercher d'excuses après la défaite contre Monaco.",
+      "src": "Olympique-et-Lyonnais",
+      "url": "https://www.olympique-et-lyonnais.com/ol-monaco-1-3-vicens-ne-veut-pas-trouver-des-excuses,415523.html"
+    },
     {
       "d": "2026-11-30T09:15",
       "tag": "match",
@@ -296,78 +392,6 @@
       "s": "Sur l'année civile 2026, Lyon totalise 53 points en Ligue 1, deuxième total derrière Paris (66), avant de recevoir Monaco.",
       "src": "Olympique-et-Lyonnais",
       "url": "https://www.olympique-et-lyonnais.com/ligue-1-lol-toujours-deuxieme-derriere-le-psg-en-2026,414721.html"
-    },
-    {
-      "d": "2026-11-28T08:45",
-      "tag": "feminines",
-      "t": "Bacha, Sangaré et Katoto titulaires dans le succès des Bleues",
-      "s": "Menées 2-0 rapidement à Nancy, les Bleues ont battu le Venezuela 4-2 en amical, avec une passe décisive de Selma Bacha.",
-      "src": "Olympique-et-Lyonnais",
-      "url": "https://www.olympique-et-lyonnais.com/sangare-bacha-et-katoto-ol-lyonnes-titulaires-dans-la-victoire-des-bleues,415284.html"
-    },
-    {
-      "d": "2026-11-28T07:30",
-      "tag": "joueurs",
-      "t": "Les Lyonnais parmi ceux qui courent le plus en Europe",
-      "s": "D'après le CIES, l'OL parcourt en moyenne 11 km par joueur et par match, derrière le seul Bayern dans les cinq grands championnats. Vicens attend désormais plus de justesse devant.",
-      "src": "Olympique-et-Lyonnais",
-      "url": "https://www.olympique-et-lyonnais.com/ol-les-lyonnais-ne-sont-pas-avares-defforts,415231.html"
-    },
-    {
-      "d": "2026-11-27T18:20",
-      "tag": "academie",
-      "t": "Académie : U19 à Montfermeil, U17 à Annecy",
-      "s": "Dimanche, les U19 se déplacent à Montfermeil et les U17 à Annecy ; la réserve est au repos ce week-end.",
-      "src": "Olympique-et-Lyonnais",
-      "url": "https://www.olympique-et-lyonnais.com/ol-academie-le-programme-du-week-end-112,414956.html"
-    },
-    {
-      "d": "2026-11-27T15:10",
-      "tag": "feminines",
-      "t": "« L'Empreinte des Lyonnes » débarque sur Canal+",
-      "s": "Le documentaire consacré à OL Lyonnes démarre samedi à 19h avec un premier épisode intitulé « Dynastie ».",
-      "src": "Olympique-et-Lyonnais",
-      "url": "https://www.olympique-et-lyonnais.com/canal-devoile-son-documentaire-sur-ol-lyonnes-samedi,414865.html"
-    },
-    {
-      "d": "2026-11-27T14:20",
-      "tag": "mercato",
-      "t": "Florian Maurice nommé directeur sportif de Troyes",
-      "s": "L'ancien responsable du recrutement lyonnais (2014-2020) prend les commandes sportives de l'ESTAC, prochain adversaire de l'OL, à partir du 1er décembre.",
-      "src": "Olympique-et-Lyonnais",
-      "url": "https://www.olympique-et-lyonnais.com/mercato-florian-maurice-ex-ol-retrouve-un-poste-en-ligue-1,414992.html"
-    },
-    {
-      "d": "2026-11-27T10:10",
-      "tag": "infirmerie",
-      "t": "Openda de retour, son rôle face à Monaco à définir",
-      "s": "Remis d'une fissure du péroné, Loïs Openda a rejoué quelques minutes contre Lillestrøm ; Vicens tranchera après les dernières séances.",
-      "src": "Olympique-et-Lyonnais",
-      "url": "https://www.olympique-et-lyonnais.com/ol-lillestrom-0-0-openda-un-mois-et-demi-plus-tard,415092.html"
-    },
-    {
-      "d": "2026-11-27T08:00",
-      "tag": "match",
-      "t": "Ligue Europa : l'OL 14e, le top 8 à deux points",
-      "s": "Avec 8 points, Lyon pointe à deux longueurs du 8e avant de recevoir l'Union Saint-Gilloise le 10 décembre.",
-      "src": "LyonFoot",
-      "url": "https://www.lyonfoot.com/article/14979/ligue-europa-apres-le-nul-contre-lillestrom-l-ol-recule-au-14e-rang-et-le-top-8-s-eloigne"
-    },
-    {
-      "d": "2026-11-27T00:59",
-      "tag": "match",
-      "t": "Les notes de Lyon-Lillestrøm : Merah au-dessus du lot",
-      "s": "Pour Homme du Match, Khalis Merah (7) a été le Lyonnais le plus en vue d'un match nul terne, tandis que le gardien norvégien Dahlberg a été élu homme du match.",
-      "src": "Homme du Match",
-      "url": "https://www.hommedumatch.fr/lyon-lillestrom-0-0-les-notes-completes-europa-league-5e-journee-2954831/"
-    },
-    {
-      "d": "2026-11-27T00:10",
-      "tag": "match",
-      "t": "Nartey et Boudache à côté, Merah omniprésent",
-      "s": "433foot note durement l'attaque lyonnaise après le 0-0 contre Lillestrøm, avec des 4/10 pour Nartey, Boudache et Duranville.",
-      "src": "433foot",
-      "url": "https://www.433foot.fr/les-notes-de-lyon-lillestrom-0-0-nartey-4-et-boudache-4-manquent-loccasion-merah-6-omnipresent/"
     }
   ],
   "table": {
