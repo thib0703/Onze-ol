@@ -1,5 +1,5 @@
 {
-  "updated": "01/12/2026",
+  "updated": "02/12/2026",
   "matches": "OL 0-0 Lillestrøm (26/11, C3), OL 1-3 Monaco (29/11, L1, but de Nakamura) — notes Maxifoot",
   "rules": "Blessé -3 à -6 selon la durée, suspendu -2 ; moyenne des 2 derniers matchs : >=7.5 +3, >=7 +2, >=6.5 +1, <=4 -2, <=5 -1",
   "players": {
@@ -21,7 +21,7 @@
     "mads-bidstrup": {
       "st": "inj",
       "mod": -3,
-      "note": "Coup reçu au pied contre Lillestrøm, forfait contre Monaco"
+      "note": "Touché au pied contre Lillestrøm, forfait contre Monaco ; proche d'un retour"
     },
     "julien-duranville": {
       "st": "inj",
@@ -31,7 +31,7 @@
     "lois-openda": {
       "st": "inj",
       "mod": -3,
-      "note": "Petite gêne après Lillestrøm, laissé hors du groupe contre Monaco par précaution"
+      "note": "Coup reçu contre Lillestrøm, pas totalement remis ; parmi les plus proches d'un retour"
     },
     "keito-nakamura": {
       "st": "up",
@@ -151,8 +151,72 @@
       "score": null
     }
   ],
-  "newsUpdated": "01/12/2026",
+  "newsUpdated": "02/12/2026",
   "news": [
+    {
+      "d": "2026-12-02T09:25",
+      "tag": "match",
+      "t": "VAR : déjà neuf décisions contre l'OL cette saison",
+      "s": "Aucun club de Ligue 1 n'a vu autant de buts ou de penalties annulés par l'assistance vidéo que Lyon, dernier épisode en date contre Monaco.",
+      "src": "Olympique-et-Lyonnais",
+      "url": "https://www.olympique-et-lyonnais.com/lol-et-la-var-episode-neuf-cette-saison,415701.html"
+    },
+    {
+      "d": "2026-12-02T08:40",
+      "tag": "infirmerie",
+      "t": "Sept absents : l'OL serre les dents avant Troyes",
+      "s": "Openda et Bidstrup semblent les plus proches d'un retour, alors que Mata et Duranville restent gênés et que Ouedraogo, Morton et Šulc sont out pour longtemps.",
+      "src": "Olympique-et-Lyonnais",
+      "url": "https://www.olympique-et-lyonnais.com/lol-contraint-de-serrer-les-dents-face-aux-blessures,415724.html"
+    },
+    {
+      "d": "2026-12-02T08:15",
+      "tag": "joueurs",
+      "t": "Tolisso, Nakamura et Athekame en dédicaces",
+      "s": "Les trois Lyonnais rencontrent les supporters ce mercredi après-midi à l'OL Store du Groupama Stadium.",
+      "src": "LyonFoot",
+      "url": "https://www.lyonfoot.com/article/15024/ou-et-a-quelle-heure-rencontrer-les-joueurs-de-l-ol-en-dedicaces-ce-mercredi"
+    },
+    {
+      "d": "2026-12-02T08:00",
+      "tag": "joueurs",
+      "t": "Niakhaté franchit la barre des 100 matchs",
+      "s": "Le défenseur a fêté sa centième apparition avec l'OL lors de la défaite face à Monaco, quelques jours après son titre africain avec le Sénégal.",
+      "src": "Olympique-et-Lyonnais",
+      "url": "https://www.olympique-et-lyonnais.com/ol-moussa-niakhate-a-integre-le-cercle-des-100,415706.html"
+    },
+    {
+      "d": "2026-12-02T06:10",
+      "tag": "club",
+      "t": "Ligue Europa : l'OL sur beIN Sports dès janvier",
+      "s": "Le diffuseur des matchs européens de Lyon change en début d'année 2027.",
+      "src": "LyonFoot",
+      "url": "https://www.lyonfoot.com/article/15023/ligue-europa-les-matchs-de-l-ol-passent-sur-bein-sports-en-janvier"
+    },
+    {
+      "d": "2026-12-01T17:40",
+      "tag": "joueurs",
+      "t": "Toko-Ekambi dément toute brouille avec Barcola",
+      "s": "L'ancien attaquant lyonnais assure n'avoir jamais eu de conflit avec Bradley Barcola lors de leur passage commun à l'OL.",
+      "src": "Olympique-et-Lyonnais",
+      "url": "https://www.olympique-et-lyonnais.com/toko-ekambi-revient-sur-les-rumeurs-lors-de-son-passage-a-lol,415670.html"
+    },
+    {
+      "d": "2026-12-01T16:50",
+      "tag": "match",
+      "t": "Décembre : trois matchs à Décines pour finir 2026",
+      "s": "Après Troyes, l'OL reçoit l'Union Saint-Gilloise, Marseille puis Nancy en Coupe de France, avec l'obligation de redresser ses résultats à domicile.",
+      "src": "Olympique-et-Lyonnais",
+      "url": "https://www.olympique-et-lyonnais.com/ol-trois-receptions-a-decines-pour-finir-lannee-2026,415679.html"
+    },
+    {
+      "d": "2026-12-01T14:20",
+      "tag": "feminines",
+      "t": "Motyka buteuse, les Bleuettes U19 qualifiées",
+      "s": "La jeune Lyonnaise a ouvert le score très tôt contre la Croatie, envoyant la France au deuxième tour qualificatif de l'Euro U19.",
+      "src": "Olympique-et-Lyonnais",
+      "url": "https://www.olympique-et-lyonnais.com/motyka-ol-lyonnes-buteuse-et-la-france-u19-qualifiee-pour-le-2e-tour-de-qualification,415684.html"
+    },
     {
       "d": "2026-12-01T10:00",
       "tag": "match",
@@ -328,70 +392,6 @@
       "s": "Gêné depuis une action contre Lillestrøm, l'attaquant belge s'était entraîné la veille mais le staff a préféré ne prendre aucun risque.",
       "src": "Olympique-et-Lyonnais",
       "url": "https://www.olympique-et-lyonnais.com/ol-monaco-lois-openda-absent-de-la-feuille-de-match,415459.html"
-    },
-    {
-      "d": "2026-11-29T09:00",
-      "tag": "infirmerie",
-      "t": "Openda et Niakhaté dans le groupe, pas Bidstrup ni Duranville",
-      "s": "Vicens a retenu 22 joueurs pour Monaco. Bidstrup, Duranville, Mata, Morton et Sulc manquent à l'appel, Openda revient doucement.",
-      "src": "LyonFoot",
-      "url": "https://www.lyonfoot.com/article/14994/ol-monaco-sans-bidstrup-ni-duranville-openda-et-niakhate-dans-le-groupe-de-carlos-vicens"
-    },
-    {
-      "d": "2026-11-29T08:00",
-      "tag": "feminines",
-      "t": "OL Lyonnes : Lawrence retrouve le Brésil, Dumornay patiente",
-      "s": "Point sur les internationales lyonnaises : Lawrence va jouer avec le Brésil tandis que Dumornay doit encore attendre.",
-      "src": "Olympique-et-Lyonnais",
-      "url": "https://www.olympique-et-lyonnais.com/ol-lyonnes-lawrence-verra-le-bresil-dumornay-doit-patienter,415411.html"
-    },
-    {
-      "d": "2026-11-28T17:15",
-      "tag": "joueurs",
-      "t": "Dominik Greif marche dans les pas de Grégory Coupet",
-      "s": "Le gardien slovaque, solide depuis le début de saison, se rapproche de certaines références laissées par l'ancien portier lyonnais.",
-      "src": "Olympique-et-Lyonnais",
-      "url": "https://www.olympique-et-lyonnais.com/ol-dominik-greif-sur-les-traces-de-gregory-coupet,415160.html"
-    },
-    {
-      "d": "2026-11-28T16:25",
-      "tag": "feminines",
-      "t": "Marmillot buteuse, les Bleuettes U19 corrigent la Belgique",
-      "s": "La Lyonnaise Camille Marmillot a marqué lors du large succès de l'équipe de France U19 face à la Belgique.",
-      "src": "Olympique-et-Lyonnais",
-      "url": "https://www.olympique-et-lyonnais.com/avec-marmillot-buteuse-ol-lyonnes-lequipe-de-france-u19-etrille-la-belgique,415326.html"
-    },
-    {
-      "d": "2026-11-28T16:00",
-      "tag": "club",
-      "t": "Vicens veut « s'inscrire dans la durée » à Lyon",
-      "s": "En conférence de presse, le nouvel entraîneur a dit vouloir construire sur le long terme, salué la solidité défensive et mis en garde contre un Monaco très agressif.",
-      "src": "LyonFoot",
-      "url": "https://www.lyonfoot.com/article/14992/carlos-vicens-avant-ol-monaco-je-souhaite-m-inscrire-dans-la-duree"
-    },
-    {
-      "d": "2026-11-28T15:35",
-      "tag": "match",
-      "t": "Vicens réclame plus de réalisme devant",
-      "s": "Encore frustré par le nul contre Lillestrøm, le coach lyonnais attend davantage de lucidité de ses attaquants dans le dernier geste.",
-      "src": "Olympique-et-Lyonnais",
-      "url": "https://www.olympique-et-lyonnais.com/ol-vicens-veut-davantage-de-realisme-et-de-lucidite-offensivement,415319.html"
-    },
-    {
-      "d": "2026-11-28T15:18",
-      "tag": "infirmerie",
-      "t": "Bidstrup touché au pied, Duranville incertain",
-      "s": "Vicens a confirmé que Bidstrup n'avait pas récupéré d'un coup au pied, que Mata restait à l'écart et qu'Openda serait géré avec prudence.",
-      "src": "Foot-sur7",
-      "url": "https://www.foot-sur7.fr/797778-ol-vicens-donne-de-mauvaises-nouvelles-a-la-veille-de-monaco"
-    },
-    {
-      "d": "2026-11-28T09:30",
-      "tag": "club",
-      "t": "En 2026, seul le PSG a pris plus de points que l'OL en L1",
-      "s": "Sur l'année civile 2026, Lyon totalise 53 points en Ligue 1, deuxième total derrière Paris (66), avant de recevoir Monaco.",
-      "src": "Olympique-et-Lyonnais",
-      "url": "https://www.olympique-et-lyonnais.com/ligue-1-lol-toujours-deuxieme-derriere-le-psg-en-2026,414721.html"
     }
   ],
   "table": {
