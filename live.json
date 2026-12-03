@@ -1,5 +1,5 @@
 {
-  "updated": "02/12/2026",
+  "updated": "03/12/2026",
   "matches": "OL 0-0 Lillestrøm (26/11, C3), OL 1-3 Monaco (29/11, L1, but de Nakamura) — notes Maxifoot",
   "rules": "Blessé -3 à -6 selon la durée, suspendu -2 ; moyenne des 2 derniers matchs : >=7.5 +3, >=7 +2, >=6.5 +1, <=4 -2, <=5 -1",
   "players": {
@@ -21,7 +21,7 @@
     "mads-bidstrup": {
       "st": "inj",
       "mod": -3,
-      "note": "Touché au pied contre Lillestrøm, forfait contre Monaco ; proche d'un retour"
+      "note": "Touché au pied, absent contre Lillestrøm et Monaco ; récupération plus lente que prévu, incertain pour Troyes"
     },
     "julien-duranville": {
       "st": "inj",
@@ -31,7 +31,7 @@
     "lois-openda": {
       "st": "inj",
       "mod": -3,
-      "note": "Coup reçu contre Lillestrøm, pas totalement remis ; parmi les plus proches d'un retour"
+      "note": "Coup reçu contre Lillestrøm, ménagé contre Monaco ; incertain pour Troyes"
     },
     "keito-nakamura": {
       "st": "up",
@@ -144,15 +144,71 @@
     },
     {
       "id": "2026-12-19-ol-nancy",
-      "date": "2026-12-19T17:00:00+01:00",
+      "date": "2026-12-20T14:45:00+01:00",
       "home": "OL",
       "away": "Nancy",
       "comp": "Coupe de France · 32es",
       "score": null
     }
   ],
-  "newsUpdated": "02/12/2026",
+  "newsUpdated": "03/12/2026",
   "news": [
+    {
+      "d": "2026-12-02T18:20",
+      "tag": "academie",
+      "t": "Mondial U17 : fin de parcours pour Nechab et l'Algérie",
+      "s": "Les jeunes Algériens ont été sortis en 16es par le Venezuela (2-0) ; l'attaquant de l'OL Académie n'aura joué que quelques minutes au Qatar.",
+      "src": "Olympique-et-Lyonnais",
+      "url": "https://www.olympique-et-lyonnais.com/fin-du-mondial-u17-pour-walid-nechab-et-lalgerie-ol-academie,415819.html"
+    },
+    {
+      "d": "2026-12-02T17:05",
+      "tag": "club",
+      "t": "Arbitrage : l'OL regrette le mot « vol » mais charge le SAFE",
+      "s": "Le club soutient Matthieu Louis-Jean tout en prenant ses distances avec son expression, et s'en prend au syndicat des arbitres en listant une dizaine de décisions contestées.",
+      "src": "LyonMag",
+      "url": "https://www.lyonmag.com/article/155243/polemique-sur-l-arbitrage-l-ol-recule-sur-un-mot-mais-attaque-frontalement-le-syndicat-des-arbitres"
+    },
+    {
+      "d": "2026-12-02T15:50",
+      "tag": "feminines",
+      "t": "Dumornay et Haïti s'accrochent au rêve mondial",
+      "s": "Battue par le Mexique, la sélection de la milieu des OL Lyonnes doit s'imposer face au Panama en play-in pour rester en course vers les barrages du Mondial 2027.",
+      "src": "Olympique-et-Lyonnais",
+      "url": "https://www.olympique-et-lyonnais.com/ol-lyonnes-haiti-et-dumornay-veulent-encore-croire-au-mondial,415599.html"
+    },
+    {
+      "d": "2026-12-02T15:29",
+      "tag": "match",
+      "t": "OL-Nancy le dimanche 20 décembre à 14h45, en clair",
+      "s": "La FFF a fixé le 32e de finale de Coupe de France au Groupama Stadium, avec une diffusion gratuite sur France 3.",
+      "src": "LyonFoot",
+      "url": "https://www.lyonfoot.com/article/15034/coupe-de-france-l-ol-diffuse-sur-france-3-face-a-nancy-limonest-le-samedi-contre-annecy"
+    },
+    {
+      "d": "2026-12-02T15:00",
+      "tag": "joueurs",
+      "t": "Cartons jaunes : pas encore d'alerte à l'OL",
+      "s": "Athekame, Tolisso, Boudache et Nuamah comptent deux avertissements chacun, encore loin du seuil de cinq qui vaut une suspension.",
+      "src": "Olympique-et-Lyonnais",
+      "url": "https://www.olympique-et-lyonnais.com/ol-encore-de-la-marge-avec-les-cartons-jaunes,415799.html"
+    },
+    {
+      "d": "2026-12-02T13:30",
+      "tag": "match",
+      "t": "Troyes privé de trois joueurs face à l'OL",
+      "s": "L'ESTAC devra faire sans ses latéraux Titi et Gozzi ni le jeune attaquant Koné, touché au genou, dimanche contre Lyon.",
+      "src": "Olympique-et-Lyonnais",
+      "url": "https://www.olympique-et-lyonnais.com/troyes-ol-plusieurs-forfaits-dans-les-rangs-de-lestac,415775.html"
+    },
+    {
+      "d": "2026-12-02T11:00",
+      "tag": "club",
+      "t": "OL-OM : pas de supporters marseillais à Décines",
+      "s": "La préfecture du Rhône interdit le déplacement des fans de l'OM pour le choc du 13 décembre, comme pour chaque affiche entre les deux clubs depuis 2024.",
+      "src": "Olympique-et-Lyonnais",
+      "url": "https://www.olympique-et-lyonnais.com/les-supporters-de-lom-ne-pourront-pas-venir-au-parc-ol,415749.html"
+    },
     {
       "d": "2026-12-02T09:25",
       "tag": "match",
@@ -336,66 +392,10 @@
       "s": "Hormis le but de Nakamura et une frappe d'Athekame, Lyon n'a presque rien proposé devant. Les ailiers ont manqué d'initiative et la défense a commis des erreurs sur les buts encaissés.",
       "src": "Olympique-et-Lyonnais",
       "url": "https://www.olympique-et-lyonnais.com/ol-une-impuissance-offensive-qui-fait-peine-a-voir,415503.html"
-    },
-    {
-      "d": "2026-11-30T07:30",
-      "tag": "match",
-      "t": "But refusé à Tagliafico : ce que dit le règlement",
-      "s": "L'égalisation lyonnaise du temps additionnel a été annulée car le ballon avait touché le bras de Tagliafico. Les lois du jeu sanctionnent ce cas même sans intention, ce qui donne raison à l'arbitre.",
-      "src": "Olympique-et-Lyonnais",
-      "url": "https://www.olympique-et-lyonnais.com/ol-monaco-1-3-but-annule-a-tagliafico-que-dit-le-reglement,415499.html"
-    },
-    {
-      "d": "2026-11-30T06:25",
-      "tag": "club",
-      "t": "Louis-Jean parle de « vol » après Monaco",
-      "s": "Le directeur sportif de l'OL s'en est pris à l'arbitrage, évoquant aussi une main monégasque non sifflée en première période. Le club dit vouloir échanger avec les instances arbitrales.",
-      "src": "LyonFoot",
-      "url": "https://www.lyonfoot.com/article/14997/c-est-un-vol-matthieu-louis-jean-fustige-l-arbitrage-apres-ol-monaco"
-    },
-    {
-      "d": "2026-11-30T02:18",
-      "tag": "match",
-      "t": "Les notes de Lyon-Monaco : Nakamura seul au niveau",
-      "s": "Buteur, le Japonais est le Lyonnais le mieux noté. Tessmann, Athekame et Abner suivent, tandis que Nuamah et Merah ont été en difficulté.",
-      "src": "Homme du Match",
-      "url": "https://www.hommedumatch.fr/lyon-monaco-1-3-les-notes-completes-ligue-1-12e-journee-2955928/"
-    },
-    {
-      "d": "2026-11-29T23:00",
-      "tag": "match",
-      "t": "L'OL glisse au 7e rang du classement",
-      "s": "Avec cette défaite, Lyon reste à 20 points mais se fait dépasser par Marseille et Nice et sort du top 5 à l'issue de la 12e journée.",
-      "src": "Maxifoot",
-      "url": "https://m.maxifoot.fr/ligue-1/le-classement-complet-foot-468657.htm"
-    },
-    {
-      "d": "2026-11-29T22:59",
-      "tag": "match",
-      "t": "Le débrief Maxifoot : Bacher et Nuamah à la peine",
-      "s": "Nakamura (7) et le trio Niakhaté, Tessmann, Tolisso (6) surnagent. Bacher, fautif sur l'égalisation, et Nuamah écopent de 3.",
-      "src": "Maxifoot",
-      "url": "https://www.maxifoot.fr/football/article-66716.htm"
-    },
-    {
-      "d": "2026-11-29T22:45",
-      "tag": "match",
-      "t": "Lyon s'incline 1-3 face à Monaco",
-      "s": "Keito Nakamura avait lancé l'OL (15e) pour son premier but lyonnais, mais Abline, Vanderson puis Balogun dans les arrêts de jeu ont offert la victoire à l'ASM.",
-      "src": "LyonFoot",
-      "url": "https://www.lyonfoot.com/article/14981/ol-monaco-lyon-relance-un-adversaire-malade-1-3"
-    },
-    {
-      "d": "2026-11-29T20:46",
-      "tag": "infirmerie",
-      "t": "Openda forfait contre Monaco par précaution",
-      "s": "Gêné depuis une action contre Lillestrøm, l'attaquant belge s'était entraîné la veille mais le staff a préféré ne prendre aucun risque.",
-      "src": "Olympique-et-Lyonnais",
-      "url": "https://www.olympique-et-lyonnais.com/ol-monaco-lois-openda-absent-de-la-feuille-de-match,415459.html"
     }
   ],
   "table": {
-    "updated": "29/11/2026",
+    "updated": "03/12/2026",
     "round": "J12",
     "rows": [
       {
