@@ -26,3 +26,7 @@
   vues `CG_VIEW`). Parties en ligne = docs `mode:"cards"` dans `onzeol_drafts` (donne + graine + coups `mv`), l'état est
   rejoué par `cgReplay` : tout doit rester déterministe (utiliser `cgRng`, jamais `Math.random` dans `step`).
   Cartes TCG (`tcgOf`, `tcgHTML`) seulement pour Épique et plus ; Éclats 💠 dans `tcg` du doc joueur. Images : `img/tcg`, `img/jeux`.
+- 🍀 Chance des packs (déc. 2026, code « CHANCE » près de `drawCard`) : `luckOf(uid)` = malchance (`luckN`, packs payants
+  sans carte note ≥ 86, +10 %/pack, max ×3) × rattrapage d'équipe (`clubPower` vs moyenne, ×0,8 à ×2), total ×0,8 à ×4.
+  S'applique aux packs Classique/Épique/Légende (y compris offerts), favorise les grosses NOTES (`wLuck`, `drawSpecial`).
+  Garantie `vbigN` : après 15 Packs Légende sans carte 89+, le suivant en contient une. Badge visible `luckHTML` en boutique.

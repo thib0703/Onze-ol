@@ -238,7 +238,8 @@ html:has(.modal.open),body:has(.modal.open){overflow:hidden}
 .mkp{font-weight:900;color:#ffd970;font-size:14px;white-space:nowrap}
 #cTrades h4{margin:12px 0 6px;font-size:13px;color:var(--mute)}
 .trow{display:grid;grid-template-columns:1fr auto 1fr;gap:6px;align-items:center;background:#0f1d40;border-radius:10px;padding:10px;margin-bottom:8px;font-size:13px}
-.trow small{display:block;color:var(--mute);font-size:11px}.trow .tch{margin-top:4px}
+.trow small{display:block;color:var(--mute);font-size:11px}
+.luckbar{background:#0f1d40;border:1px solid #ffffff22;border-radius:12px;padding:9px 11px;margin:8px 0;font-size:13px}.luckbar.up{border-color:#7ee2a088;background:linear-gradient(135deg,#123a2a,#0f1d40)}.luckbar.down{border-color:#ffb38a66}.luckbar small{display:block;color:var(--mute);font-size:11.5px;margin-top:3px}.luckbar.up b{color:#7ee2a0}.trow .tch{margin-top:4px}
 .tarrow{font-size:20px;color:#ffd970}
 .tpts{grid-column:1/-1;font-size:11px;color:var(--mute)}
 .tbtns{grid-column:1/-1;display:flex;gap:6px;flex-wrap:wrap;align-items:center}
@@ -2635,7 +2636,7 @@ function whereHTML(p){ const L=[]; const t=cardTier(p);
   else if(!p.v){ const pk=["bronze","or","legende","jour"].map(k=>[k,PACKS[k]]).filter(([k,P])=>P&&P.w&&P.w[t]>0).sort((a,b)=>b[1].w[t]-a[1].w[t]).map(([k,P])=>`${P.name.replace("Pack ","")} ${(P.w[t]>=1?Math.round(P.w[t]):P.w[t]).toLocaleString("fr-FR")} %`); if(pk.length) L.push(`🎴 Chance d'une carte ${TIER_NAME[t]} par carte tirée : ${pk.join(" · ")}`);
     const sb={silver:"Recyclage",gold:"Montée en gamme",icon:"Élite"}[t]; if(sb) L.push(`🧩 Défi d'équipe « ${sb} » (carte ${TIER_NAME[t]} garantie, au hasard)`); }
   if(!["xm"].includes(p.v)){ const sellers=Object.values(market||{}).filter(l=>l.status==="open"&&l.pid===p.id).length; L.push(`🏪 Marché, enchères ou échange avec un joueur qui l'a en double${sellers?` · <b style="color:#7ee2a0">${sellers} en vente maintenant</b>`:""}`); }
-  return `<div class="cm-where"><b>🔎 Où l'obtenir ?</b>${L.map(x=>`<div>${x}</div>`).join("")}</div>`; }
+  return `<div class="cm-where"><b>🔎 Où l'obtenir ?</b><small style="display:block;opacity:.7">Chances de base, avant ta 🍀 chance</small>${L.map(x=>`<div>${x}</div>`).join("")}</div>`; }
 function showCard(pid,act,lv){
   const p=BY_ID[pid]; if(!p) return;
   const M=$("#cardModal");
@@ -3577,14 +3578,33 @@ const BASE_POOL={}; for(const k in POOL) BASE_POOL[k]=POOL[k].filter(id=>!BY_ID[
 const TIER_K={myth:.75,icon:.75,gold:.9,silver:1,bronze:1}; // poids = k^(note − note la plus basse du niveau)
 function wCard(arr,k){ if(!arr.length) return null; if(k>=1) return arr[Math.floor(Math.random()*arr.length)]; const lo=Math.min(...arr.map(id=>BY_ID[id].ovr)); return wpick(arr,id=>Math.pow(k,BY_ID[id].ovr-lo)); }
 function drawCard(pack,force){
-  const P=PACKS[pack]; let tier=force||wpick(Object.keys(P.w),k=>P.w[k]);
-  let arr=BASE_POOL[tier]; if(!arr.length){ tier="icon"; arr=BASE_POOL.icon; } return wCard(arr,TIER_K[tier]);
+  const P=PACKS[pack], L=LUCK; let tier=force||wpick(Object.keys(P.w),k=>P.w[k]*(L===1?1:Math.pow(L,LUCK_TIER[k]||0)));
+  let arr=BASE_POOL[tier]; if(!arr.length){ tier="icon"; arr=BASE_POOL.icon; } return wLuck(arr,TIER_K[tier]);
 }
+// 🍀 CHANCE (déc. 2026) : rééquilibrage des packs payants, basé sur la NOTE des cartes (pas seulement la rareté)
+// LUCK = malchance (packs sans carte ≥ 86) × rattrapage d'équipe (force du club vs moyenne des joueurs). 1 = neutre.
+let LUCK=1;
+const LUCK_TIER={gold:.5,icon:1,myth:1}; // la chance gonfle surtout les niveaux hauts
+const BIG_OVR=86, VBIG_OVR=89, VBIG_N=15; // grosse carte · très grosse carte · garantie après 15 Packs Légende sans très grosse carte
+// dans un niveau, la chance favorise les meilleures notes
+function wLuck(arr,k){ if(!arr.length) return null; const L=LUCK; if(L===1) return wCard(arr,k);
+  const os=arr.map(id=>BY_ID[id].ovr), lo=Math.min(...os), hi=Math.max(...os);
+  return wpick(arr,id=>{ const o=BY_ID[id].ovr; return (k<1?Math.pow(k,o-lo):1)*Math.pow(L,(o-lo)/Math.max(1,hi-lo)); }); }
+// force d'un club : moyenne des 11 meilleures notes (hors entraîneurs) + bonus pour les très grosses cartes
+function clubPower(uid){ const coll=(C(uid)||{}).coll||{}; const os=Object.keys(coll).filter(id=>coll[id]>0&&BY_ID[id]&&BY_ID[id].pos[0]!=="COACH").map(id=>BY_ID[id].ovr).sort((a,b)=>b-a);
+  if(os.length<11) return null; const top=os.slice(0,11).reduce((a,b)=>a+b,0)/11; return top+.4*Math.min(10,os.filter(o=>o>=VBIG_OVR).length); }
+function luckOf(uid){ const c=C(uid)||{}; const pity=Math.min(3,1+.1*(c.luckN||0));
+  let team=1; try{ const mine=clubPower(uid), all=Object.keys(NAMES).map(clubPower).filter(x=>x!=null);
+    if(mine!=null&&all.length>1){ const avg=all.reduce((a,b)=>a+b,0)/all.length; team=Math.min(2,Math.max(.8,1-.08*(mine-avg))); } }catch(e){}
+  const L=Math.min(4,Math.max(.8,pity*team)); return {L:Math.round(L*100)/100,pity,team}; }
+function luckHTML(){ const {L,pity,team}=luckOf(me); const pct=Math.round((L-1)*100);
+  return `<div class="luckbar ${pct>0?"up":pct<0?"down":""}"><b>🍀 Ta chance : ${pct>0?"+":""}${pct} %</b><small>${pity>1?`Malchance : +${Math.round((pity-1)*100)} % (packs sans carte ${BIG_OVR}+)`:"Pas de malchance en cours"} · Équipe : ${team>1?`+${Math.round((team-1)*100)} % (club sous la moyenne)`:team<1?`${Math.round((team-1)*100)} % (club au-dessus de la moyenne)`:"dans la moyenne"}</small><small>Plus ta chance est haute, plus les cartes à grosse note sortent dans les packs payants. Une carte ${BIG_OVR}+ remet la malchance à zéro. Garantie : après ${VBIG_N} Packs Légende sans carte ${VBIG_OVR}+, le suivant en contient une.</small></div>`; }
 // ✨ cartes spéciales : chance PAR PACK (une seule spéciale max par pack, elle remplace la carte la plus faible)
 const SPEC_RATE={legende:{ul:.002,lm:.005,gf:.01,ml:.02,fs:.05,tf:.08},or:{ul:.0002,lm:.0005,gf:.001,ml:.002,fs:.01,tf:.01},event:{tf:.2}};
 const SPEC_K={ml:.85,ul:.85,lm:.85,gf:1,fs:1,tf:1};
+const specNote=v=>{ const L=v==="tf"?tfWeek():VARIANTS.filter(q=>q.v===v).map(q=>q.id); return L.length?L.reduce((a,id)=>a+BY_ID[id].ovr,0)/L.length:80; };
 function drawSpecial(pack){ const R=SPEC_RATE[pack]; if(!R) return null; let x=Math.random();
-  for(const v of ["ul","lm","gf","ml","fs","tf"]){ const p=R[v]||0; if(x<p){ const L=v==="tf"?tfWeek():VARIANTS.filter(q=>q.v===v).map(q=>q.id); return L.length?wCard(L,SPEC_K[v]):null; } x-=p; }
+  for(const v of ["ul","lm","gf","ml","fs","tf"]){ const p=(R[v]||0)*(LUCK===1?1:Math.pow(LUCK,Math.min(1,Math.max(0,(specNote(v)-80)/10)))); if(x<p){ const L=v==="tf"?tfWeek():VARIANTS.filter(q=>q.v===v).map(q=>q.id); return L.length?wLuck(L,SPEC_K[v]):null; } x-=p; }
   return null; }
 const PITY_N=10; // 🍀 garantie : après 10 Packs Légende sans Mythique, le suivant en contient une
 const GOLD_RATE=0.001;
@@ -3596,8 +3616,9 @@ function openPack(pack,free){
   else if(pack==="jour"){ if(c.daily===today()){ toast("Pack du jour déjà ouvert : reviens demain !",true); return; } c.daily=today(); }
   else { if((c.coins||0)<P.price){ toast(`Il te manque ${P.price-(c.coins||0)} 🪙 : joue des matchs ou vends tes doublons !`,true); return; } c.coins-=P.price; }
   const rank={bronze:0,silver:1,gold:2,icon:3,myth:4};
+  const lucky=["bronze","or","legende"].includes(pack); LUCK=lucky?luckOf(me).L:1; setTimeout(()=>{ LUCK=1; },0); // jamais de chance hors de ce tirage
   // ✨ GOLD PACK : 1 chance sur 1000, dans n'importe quel pack → 1 Épique + 1 Légendaire + 1 Mythique
-  const gold=pack!=="starter"&&Math.random()<GOLD_RATE;
+  const gold=pack!=="starter"&&Math.random()<GOLD_RATE*LUCK;
   let ids=[];
   if(pack==="starter"){ ids=starterIds(c); }
   else if(gold){ ids=[drawCard(pack,"gold"),drawCard(pack,"icon"),drawCard(pack,"myth")]; c.goldPacks=(c.goldPacks||0)+1; }
@@ -3610,6 +3631,12 @@ function openPack(pack,free){
   try{ if(!gold){ const sp=drawSpecial(pack); if(sp) ids[lowest()]=sp; } }catch(e){}
   // 🍀 garantie Mythique dans le Pack Légende
   if(pack==="legende"&&!gold){ if(ids.some(id=>rank[cardTier(BY_ID[id])]>=4)) c.pity=0; else if((c.pity=(c.pity||0)+1)>=PITY_N){ ids[lowest()]=drawCard(pack,"myth"); c.pity=0; setTimeout(()=>toast("🍀 Garantie : une Mythique après 10 Packs Légende !"),2500); } }
+  // 🍀 garantie très grosse carte (note ≥ 89) : après 15 Packs Légende sans
+  if(pack==="legende"&&!gold){ if(ids.some(id=>BY_ID[id].ovr>=VBIG_OVR)) c.vbigN=0; else if((c.vbigN=(c.vbigN||0)+1)>=VBIG_N){ const L=ALL_CARDS.concat(VARIANTS).filter(q=>q.ovr>=VBIG_OVR&&q.pos[0]!=="COACH"&&q.v!=="xm"&&q.v!=="tf").map(q=>q.id).filter((id,i,a)=>a.indexOf(id)===i);
+    const pick=wpick(L,id=>Math.pow(.8,BY_ID[id].ovr-VBIG_OVR)); if(pick){ ids[lowest()]=pick; setTimeout(()=>toast(`🍀 Garantie : une carte ${VBIG_OVR}+ après ${VBIG_N} Packs Légende !`),2600); } c.vbigN=0; } }
+  // 🍀 malchance : packs payants sans carte ≥ 86
+  if(lucky&&!gold){ if(ids.some(id=>BY_ID[id].ovr>=BIG_OVR)) c.luckN=0; else c.luckN=(c.luckN||0)+1; }
+  LUCK=1;
   if(pack!=="starter") ids.sort((a,b)=>rank[cardTier(BY_ID[a])]-rank[cardTier(BY_ID[b])]||BY_ID[a].ovr-BY_ID[b].ovr);
   c.coll=c.coll||{}; const isNew=ids.map(id=>!c.coll[id]);
   for(const id of ids) c.coll[id]=(c.coll[id]||0)+1;
@@ -3754,6 +3781,7 @@ function renderCollec(){
     ${c.daily!==today()?`<button class="pkbtn daily" data-pk="jour" style="--pc:#7ee2a0"><img class="pkimg" src="${PIMG("jour")}" alt=""><b>🎁 Pack du jour gratuit</b><span>2 cartes · 1 par jour</span><em>Ouvrir</em></button>`:`<div class="mute" style="font-size:12.5px;margin-bottom:8px">🎁 Pack du jour ouvert, le prochain demain.</div>`}
     ${Object.entries(c.freePacks||{}).filter(([k,n])=>n>0&&PACKS[k]).map(([k,n])=>`<button class="pkbtn daily" data-free="${k}" style="--pc:${PACKS[k].color}"><img class="pkimg" src="${PIMG(k)}" alt=""><b>🎁 ${PACKS[k].name} offert ×${n}</b><span>récompense</span><em>Ouvrir</em></button>`).join("")}
     <button class="pkbtn daily" data-pk="event" style="--pc:#ff9a6a;animation:none"><img class="pkimg" src="${PIMG("event")}" alt=""><b>${curEvent().name}</b><span>Pack Événement · 3 cartes du thème</span><em>🪙 600</em></button>
+    ${luckHTML()}
     <div class="shop">${Object.entries(PACKS).filter(([k])=>!["jour","event","reward","starter","rare3"].includes(k)).map(([k,P])=>`<button class="pkbtn pkbig" data-pk="${k}" style="--pc:${P.color}"><img class="pkimg" src="${PIMG(k)}" alt=""><b>${P.name}</b><span>${P.n} cartes${P.guarantee==="gold"?" · 1 Épique min.":P.guarantee==="icon"?" · 1 Légendaire min.":""}</span><em>🪙 ${P.price}</em></button>`).join("")}</div>
     <div class="rules" style="font-size:12.5px">Gagne des pièces en jouant : <b>victoire 100</b>, nul 50, défaite 25, <b>+10 par but</b> (sans limite de matchs : contre un autre joueur aucune limite ni baisse, drafts, Budget et 2c2 rapportent ×2 ; contre l'ordi, 5 matchs à 100 % par jour puis gains dégressifs ; carrière, quiz et divisions gardent leur limite du jour) et <b>1 pack gratuit par jour</b>. Doublons : revente 4 / 12 / 32 / 100 / 300 🪙 (Commune → Mythique), ou échange avec les autres pour plus de valeur.</div>
     ${dupes?`<button class="btn ghost big" id="sellBtn">Vendre mes doublons (+${dupes} 🪙)</button>`:""}`;
@@ -7398,7 +7426,7 @@ function cgTeaser(){ const M=$("#cardModal"); M.innerHTML=`<div class="cm-box" s
   <button class="btn" id="cgTzX" style="margin-top:10px">J'ai hâte !</button></div>`; M.classList.add("open"); $("#cgTzX").onclick=()=>M.classList.remove("open"); M.onclick=e=>{ if(e.target===M) M.classList.remove("open"); }; cgCdTick(); }
 function openCards(from){ if(!cgLive()){ cgTeaser(); return; } cgBack=from==="online"?"online":"solo"; NAV_OF.cards=cgBack==="online"?"nOnline":"nSolo"; if(!(cgCur&&cgSel==="game")) cgSel=null; setMode("cards"); }
 
-const APP_V="2026-12-03a"; // affichage seulement : la détection des mises à jour est automatique
+const APP_V="2026-12-03b"; // affichage seulement : la détection des mises à jour est automatique
 let updShown=false, lastUpdCheck=0, pageTag=null;
 // Demande seulement l'en-tête de la page (requête HEAD, quelques octets) : si GitHub a publié une nouvelle
 // version, son ETag / date de modification change. Rien à mettre à jour à la main.
