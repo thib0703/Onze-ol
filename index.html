@@ -3598,7 +3598,7 @@ function luckOf(uid){ const c=C(uid)||{}; const pity=Math.min(3,1+.1*(c.luckN||0
     if(mine!=null&&all.length>1){ const avg=all.reduce((a,b)=>a+b,0)/all.length; team=Math.min(2,Math.max(.8,1-.08*(mine-avg))); } }catch(e){}
   const L=Math.min(4,Math.max(.8,pity*team)); return {L:Math.round(L*100)/100,pity,team}; }
 function luckHTML(){ const {L,pity,team}=luckOf(me); const pct=Math.round((L-1)*100);
-  return `<div class="luckbar ${pct>0?"up":pct<0?"down":""}"><b>🍀 Ta chance : ${pct>0?"+":""}${pct} %</b><small>${pity>1?`Malchance : +${Math.round((pity-1)*100)} % (packs sans carte ${BIG_OVR}+)`:"Pas de malchance en cours"} · Équipe : ${team>1?`+${Math.round((team-1)*100)} % (club sous la moyenne)`:team<1?`${Math.round((team-1)*100)} % (club au-dessus de la moyenne)`:"dans la moyenne"}</small><small>Plus ta chance est haute, plus les cartes à grosse note sortent dans les packs payants. Une carte ${BIG_OVR}+ remet la malchance à zéro. Garantie : après ${VBIG_N} Packs Légende sans carte ${VBIG_OVR}+, le suivant en contient une.</small></div>`; }
+  return `<div class="luckbar ${pct>0?"up":pct<0?"down":""}"><b>🍀 Ta chance : ${pct>0?"+":""}${pct} %</b><small>${pity>1?`Malchance : +${Math.round((pity-1)*100)} % (Packs Épique/Légende sans carte ${BIG_OVR}+)`:"Pas de malchance en cours"} · Équipe : ${team>1?`+${Math.round((team-1)*100)} % (club sous la moyenne)`:team<1?`${Math.round((team-1)*100)} % (club au-dessus de la moyenne)`:"dans la moyenne"}</small><small>Plus ta chance est haute, plus les cartes à grosse note sortent dans les packs payants. Une carte ${BIG_OVR}+ remet la malchance à zéro. Garantie : après ${VBIG_N} Packs Légende sans carte ${VBIG_OVR}+, le suivant en contient une.</small></div>`; }
 // ✨ cartes spéciales : chance PAR PACK (une seule spéciale max par pack, elle remplace la carte la plus faible)
 const SPEC_RATE={legende:{ul:.002,lm:.005,gf:.01,ml:.02,fs:.05,tf:.08},or:{ul:.0002,lm:.0005,gf:.001,ml:.002,fs:.01,tf:.01},event:{tf:.2}};
 const SPEC_K={ml:.85,ul:.85,lm:.85,gf:1,fs:1,tf:1};
@@ -3634,8 +3634,8 @@ function openPack(pack,free){
   // 🍀 garantie très grosse carte (note ≥ 89) : après 15 Packs Légende sans
   if(pack==="legende"&&!gold){ if(ids.some(id=>BY_ID[id].ovr>=VBIG_OVR)) c.vbigN=0; else if((c.vbigN=(c.vbigN||0)+1)>=VBIG_N){ const L=ALL_CARDS.concat(VARIANTS).filter(q=>q.ovr>=VBIG_OVR&&q.pos[0]!=="COACH"&&q.v!=="xm"&&q.v!=="tf").map(q=>q.id).filter((id,i,a)=>a.indexOf(id)===i);
     const pick=wpick(L,id=>Math.pow(.8,BY_ID[id].ovr-VBIG_OVR)); if(pick){ ids[lowest()]=pick; setTimeout(()=>toast(`🍀 Garantie : une carte ${VBIG_OVR}+ après ${VBIG_N} Packs Légende !`),2600); } c.vbigN=0; } }
-  // 🍀 malchance : packs payants sans carte ≥ 86
-  if(lucky&&!gold){ if(ids.some(id=>BY_ID[id].ovr>=BIG_OVR)) c.luckN=0; else c.luckN=(c.luckN||0)+1; }
+  // 🍀 malchance : Packs Épique et Légende sans carte ≥ 86 (les Classiques ne comptent pas)
+  if(lucky&&pack!=="bronze"&&!gold){ if(ids.some(id=>BY_ID[id].ovr>=BIG_OVR)) c.luckN=0; else c.luckN=(c.luckN||0)+1; }
   LUCK=1;
   if(pack!=="starter") ids.sort((a,b)=>rank[cardTier(BY_ID[a])]-rank[cardTier(BY_ID[b])]||BY_ID[a].ovr-BY_ID[b].ovr);
   c.coll=c.coll||{}; const isNew=ids.map(id=>!c.coll[id]);
@@ -7426,7 +7426,7 @@ function cgTeaser(){ const M=$("#cardModal"); M.innerHTML=`<div class="cm-box" s
   <button class="btn" id="cgTzX" style="margin-top:10px">J'ai hâte !</button></div>`; M.classList.add("open"); $("#cgTzX").onclick=()=>M.classList.remove("open"); M.onclick=e=>{ if(e.target===M) M.classList.remove("open"); }; cgCdTick(); }
 function openCards(from){ if(!cgLive()){ cgTeaser(); return; } cgBack=from==="online"?"online":"solo"; NAV_OF.cards=cgBack==="online"?"nOnline":"nSolo"; if(!(cgCur&&cgSel==="game")) cgSel=null; setMode("cards"); }
 
-const APP_V="2026-12-03b"; // affichage seulement : la détection des mises à jour est automatique
+const APP_V="2026-12-03c"; // affichage seulement : la détection des mises à jour est automatique
 let updShown=false, lastUpdCheck=0, pageTag=null;
 // Demande seulement l'en-tête de la page (requête HEAD, quelques octets) : si GitHub a publié une nouvelle
 // version, son ETag / date de modification change. Rien à mettre à jour à la main.
