@@ -238,7 +238,7 @@ html:has(.modal.open),body:has(.modal.open){overflow:hidden}
 .mkp{font-weight:900;color:#ffd970;font-size:14px;white-space:nowrap}
 #cTrades h4{margin:12px 0 6px;font-size:13px;color:var(--mute)}
 .trow{display:grid;grid-template-columns:1fr auto 1fr;gap:6px;align-items:center;background:#0f1d40;border-radius:10px;padding:10px;margin-bottom:8px;font-size:13px}
-.trow small{display:block;color:var(--mute);font-size:11px}
+.trow small{display:block;color:var(--mute);font-size:11px}.trow .tch{margin-top:4px}
 .tarrow{font-size:20px;color:#ffd970}
 .tpts{grid-column:1/-1;font-size:11px;color:var(--mute)}
 .tbtns{grid-column:1/-1;display:flex;gap:6px;flex-wrap:wrap;align-items:center}
@@ -3810,6 +3810,8 @@ let trades={}, tradeSeen=null, tdraft=null;
 const ptsOf=m=>Object.entries(m||{}).reduce((s,[id,n])=>s+(BY_ID[id]?TPTS[cardTier(BY_ID[id])]*n:0),0);
 function dupesOf(w){ const c=C(w).coll||{}; return Object.entries(c).filter(([id,n])=>n>1&&BY_ID[id]).map(([id,n])=>({id,n:n-1})).sort(byStr(w)); }
 const listTxt=m=>Object.entries(m).map(([id,n])=>`${n>1?n+"× ":""}${BY_ID[id]?.name||"?"}`).join(", ");
+// 🃏 mini-cartes d'un échange (touchables pour agrandir)
+const tradeCards=m=>{ const L=Object.entries(m||{}).filter(([id])=>BY_ID[id]); return L.length?`<div class="ltch tch">${L.map(([id,n])=>`<span class="ltc" data-zoom="${id}">${cardHTML(id,{w:46,mini:true})}${n>1?`<i>×${n}</i>`:""}<small>${esc(short(BY_ID[id].name))}</small></span>`).join("")}</div>`:esc(listTxt(m||{})); };
 function onTrades(all){
   trades=all; const mine=Object.entries(trades);
   // réglement côté proposeur
@@ -3830,7 +3832,7 @@ function renderTrades(){
   const el=$("#cTrades"); if(!el) return;
   const mine=Object.entries(trades).filter(([id,t])=>t.from===me||t.to===me).sort((a,b)=>b[1].at-a[1].at);
   const inc=mine.filter(([i,t])=>t.to===me&&t.status==="pending"), out=mine.filter(([i,t])=>t.from===me&&t.status==="pending"), done=mine.filter(([i,t])=>t.status!=="pending").slice(0,6);
-  const row=(id,t,btns)=>`<div class="trow"><div class="tcol"><small>${t.from===me?"Tu donnes":esc(NAMES[t.from]||"?")+" donne"}</small>${esc(listTxt(t.give))}</div><div class="tarrow">⇄</div><div class="tcol"><small>${t.from===me?"Tu reçois":"Tu donnes"}</small>${esc(listTxt(t.want))}</div><div class="tpts">${ptsOf(t.give)} pts ⇄ ${ptsOf(t.want)} pts${ptsOf(t.give)===ptsOf(t.want)?" · équilibré":t.to===me&&ptsOf(t.want)>ptsOf(t.give)?` · <b style="color:#ffb38a">tu donnerais ${ptsOf(t.want)-ptsOf(t.give)} pts de plus</b>`:t.to===me?` · <b style="color:#7ee2a0">tu gagnes ${ptsOf(t.give)-ptsOf(t.want)} pts</b>`:""}</div>${btns}</div>`;
+  const row=(id,t,btns)=>`<div class="trow"><div class="tcol"><small>${t.from===me?"Tu donnes":esc(NAMES[t.from]||"?")+" donne"}</small>${tradeCards((t.give))}</div><div class="tarrow">⇄</div><div class="tcol"><small>${t.from===me?"Tu reçois":"Tu donnes"}</small>${tradeCards((t.want))}</div><div class="tpts">${ptsOf(t.give)} pts ⇄ ${ptsOf(t.want)} pts${ptsOf(t.give)===ptsOf(t.want)?" · équilibré":t.to===me&&ptsOf(t.want)>ptsOf(t.give)?` · <b style="color:#ffb38a">tu donnerais ${ptsOf(t.want)-ptsOf(t.give)} pts de plus</b>`:t.to===me?` · <b style="color:#7ee2a0">tu gagnes ${ptsOf(t.give)-ptsOf(t.want)} pts</b>`:""}</div>${btns}</div>`;
   el.innerHTML=`<h3>🔄 Échanges <small>doublons uniquement</small></h3>
    <button class="btn big" id="tLive" style="margin-top:0;background:linear-gradient(135deg,#d43c3c,#7c1d1d)">🔴 Échange en direct</button>
    <button class="btn ghost" id="tNew" style="width:100%;margin-top:6px">Proposer un échange (sans attendre)</button>
@@ -7396,7 +7398,7 @@ function cgTeaser(){ const M=$("#cardModal"); M.innerHTML=`<div class="cm-box" s
   <button class="btn" id="cgTzX" style="margin-top:10px">J'ai hâte !</button></div>`; M.classList.add("open"); $("#cgTzX").onclick=()=>M.classList.remove("open"); M.onclick=e=>{ if(e.target===M) M.classList.remove("open"); }; cgCdTick(); }
 function openCards(from){ if(!cgLive()){ cgTeaser(); return; } cgBack=from==="online"?"online":"solo"; NAV_OF.cards=cgBack==="online"?"nOnline":"nSolo"; if(!(cgCur&&cgSel==="game")) cgSel=null; setMode("cards"); }
 
-const APP_V="2026-11-29i"; // affichage seulement : la détection des mises à jour est automatique
+const APP_V="2026-12-03a"; // affichage seulement : la détection des mises à jour est automatique
 let updShown=false, lastUpdCheck=0, pageTag=null;
 // Demande seulement l'en-tête de la page (requête HEAD, quelques octets) : si GitHub a publié une nouvelle
 // version, son ETag / date de modification change. Rien à mettre à jour à la main.
