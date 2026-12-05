@@ -1,5 +1,5 @@
 {
-  "updated": "04/12/2026",
+  "updated": "05/12/2026",
   "matches": "OL 0-0 Lillestrøm (26/11, C3), OL 1-3 Monaco (29/11, L1, but de Nakamura) — notes Maxifoot",
   "rules": "Blessé -3 à -6 selon la durée, suspendu -2 ; moyenne des 2 derniers matchs : >=7.5 +3, >=7 +2, >=6.5 +1, <=4 -2, <=5 -1",
   "players": {
@@ -16,22 +16,22 @@
     "clinton-mata": {
       "st": "inj",
       "mod": -3,
-      "note": "Gêne musculaire, absent du groupe contre Monaco"
+      "note": "Touché musculairement depuis plusieurs semaines, forfait à Troyes"
     },
     "mads-bidstrup": {
       "st": "inj",
-      "mod": -3,
-      "note": "Touché au pied, absent contre Lillestrøm et Monaco ; récupération plus lente que prévu, incertain pour Troyes"
+      "mod": -4,
+      "note": "Inflammation persistante au pied, forfait à Troyes ; « a besoin de temps » selon Vicens"
     },
     "julien-duranville": {
       "st": "inj",
       "mod": -3,
-      "note": "Gêne ressentie contre Lillestrøm, absent contre Monaco"
+      "note": "Gêne depuis Lillestrøm, toujours absent de l'entraînement, forfait à Troyes"
     },
     "lois-openda": {
       "st": "inj",
       "mod": -3,
-      "note": "Coup reçu contre Lillestrøm, ménagé contre Monaco ; incertain pour Troyes"
+      "note": "Douleurs et petite inflammation au péroné, forfait à Troyes ; retour pas imminent"
     },
     "keito-nakamura": {
       "st": "up",
@@ -151,8 +151,40 @@
       "score": null
     }
   ],
-  "newsUpdated": "04/12/2026",
+  "newsUpdated": "05/12/2026",
   "news": [
+    {
+      "d": "2026-12-05T08:06",
+      "tag": "infirmerie",
+      "t": "Openda et Bidstrup forfaits à Troyes",
+      "s": "La guérison du péroné d'Openda avance moins vite que prévu et Bidstrup souffre toujours du pied : les deux manqueront le déplacement dans l'Aube, comme cinq autres Lyonnais.",
+      "src": "Befoot",
+      "url": "https://www.befoot.net/ol-lois-openda-inquietude-troyes/"
+    },
+    {
+      "d": "2026-12-04T17:45",
+      "tag": "match",
+      "t": "Vicens se méfie des centres troyens",
+      "s": "Avant la 13e journée, l'entraîneur lyonnais met en garde contre les nombreux centres et les projections des milieux de l'ESTAC, et réclame un pressing plus efficace pour réagir après Monaco.",
+      "src": "Olympique-et-Lyonnais",
+      "url": "https://www.olympique-et-lyonnais.com/ol-carlos-vicens-troyes,416046.html"
+    },
+    {
+      "d": "2026-12-04T13:35",
+      "tag": "feminines",
+      "t": "OL Lyonnes - Fleury déplacé au GOLTC",
+      "s": "Le match du 19 décembre ne se jouera pas au Parc OL afin de préserver la pelouse, dans un calendrier chargé entre Ligue des champions et Coupe de France.",
+      "src": "Olympique-et-Lyonnais",
+      "url": "https://www.olympique-et-lyonnais.com/ol-lyonnes-fleury-ne-se-jouera-pas-au-parc-ol-le-19-decembre,415999.html"
+    },
+    {
+      "d": "2026-12-04T10:15",
+      "tag": "mercato",
+      "t": "Fonseca a eu au Sporting une cible lyonnaise",
+      "s": "L'ancien coach de l'OL, désormais au Sporting, a retrouvé le milieu danois Silas Andersen, recruté 7,5 M€ à Häcken alors que Lyon s'y intéressait.",
+      "src": "Olympique-et-Lyonnais",
+      "url": "https://www.olympique-et-lyonnais.com/mercato-au-sporting-fonseca-a-retrouve-un-joueur-quil-ciblait-a-lol,415988.html"
+    },
     {
       "d": "2026-12-04T08:00",
       "tag": "match",
@@ -168,6 +200,14 @@
       "s": "La rencontre de la 13e journée au stade de l'Aube débutera à 15h et sera diffusée sur Ligue 1+.",
       "src": "Foot01",
       "url": "https://www.foot01.com/ligue1/tv-troyes-ol-a-quelle-heure-et-sur-quelle-chaine"
+    },
+    {
+      "d": "2026-12-03T17:35",
+      "tag": "mercato",
+      "t": "Clinton Njie cherche un club en France",
+      "s": "Libre depuis l'été 2025, l'ex-attaquant lyonnais s'entretient à Abidjan et aimerait rebondir dans l'Hexagone, éventuellement en Ligue 2.",
+      "src": "Olympique-et-Lyonnais",
+      "url": "https://www.olympique-et-lyonnais.com/mercato-clinton-njie-ex-ol-aimerait-retrouver-un-club-en-france,415953.html"
     },
     {
       "d": "2026-12-03T16:00",
@@ -352,60 +392,20 @@
       "s": "Le parcage des supporters lyonnais à Troyes fera l'objet d'un dispositif d'encadrement particulier.",
       "src": "Olympique-et-Lyonnais",
       "url": "https://www.olympique-et-lyonnais.com/troyes-ol-deplacement-encadre-pour-les-supporters-lyonnais,415632.html"
-    },
-    {
-      "d": "2026-12-01T08:00",
-      "tag": "match",
-      "t": "But refusé contre Monaco : la main de Tagliafico confirmée",
-      "s": "Les images et l'instance arbitrale valident la décision : il y avait bien main du Lyonnais sur l'égalisation refusée.",
-      "src": "Olympique-et-Lyonnais",
-      "url": "https://www.olympique-et-lyonnais.com/ol-monaco-1-3-il-y-avait-bien-main-de-tagliafico-sur-le-but-egalisateur,415619.html"
-    },
-    {
-      "d": "2026-12-01T07:30",
-      "tag": "feminines",
-      "t": "OL Lyonnes : huit internationales sur le pont ce mardi",
-      "s": "Hegerberg, Engen, Chawinga, Lawrence ou encore Yohannes jouent avec leur sélection, tout comme cinq jeunes de l'Académie avec les U19.",
-      "src": "Olympique-et-Lyonnais",
-      "url": "https://www.olympique-et-lyonnais.com/ol-lyonnes-international-programme,415594.html"
-    },
-    {
-      "d": "2026-12-01T06:30",
-      "tag": "club",
-      "t": "Le canapé Emirates de l'OL fait peau neuve",
-      "s": "Le banc de touche sponsorisé par Emirates, fabriqué à partir de sièges d'avion, a été renouvelé au Groupama Stadium.",
-      "src": "LyonFoot",
-      "url": "https://www.lyonfoot.com/article/15013/du-fuselage-a-la-pelouse-le-canape-emirates-de-l-ol-fait-peau-neuve"
-    },
-    {
-      "d": "2026-11-30T19:53",
-      "tag": "match",
-      "t": "Coupe de France : l'OL recevra Nancy en 32es",
-      "s": "Le tirage effectué à Lens offre à Lyon la réception de l'AS Nancy-Lorraine (Ligue 2) le week-end des 19 et 20 décembre.",
-      "src": "Olympique-et-Lyonnais",
-      "url": "https://www.olympique-et-lyonnais.com/coupe-de-france-lol-affrontera-las-nancy-lorraine-en-32es-de-finale,415581.html"
-    },
-    {
-      "d": "2026-11-30T16:50",
-      "tag": "academie",
-      "t": "Week-end difficile pour les U17 et les U19",
-      "s": "Les deux équipes de l'Académie n'ont pas réussi à s'imposer ce week-end.",
-      "src": "Olympique-et-Lyonnais",
-      "url": "https://www.olympique-et-lyonnais.com/ol-academie-un-week-end-complique-pour-les-u17-et-les-u19,415560.html"
     }
   ],
   "table": {
-    "updated": "03/12/2026",
-    "round": "J12",
+    "updated": "05/12/2026",
+    "round": "J13 (en cours)",
     "rows": [
       {
         "t": "Paris SG",
-        "pts": 29,
-        "j": 12,
-        "g": 9,
+        "pts": 32,
+        "j": 13,
+        "g": 10,
         "n": 2,
         "p": 1,
-        "bp": 27,
+        "bp": 29,
         "bc": 12
       },
       {
@@ -491,12 +491,12 @@
       {
         "t": "Toulouse",
         "pts": 17,
-        "j": 12,
+        "j": 13,
         "g": 4,
         "n": 5,
-        "p": 3,
+        "p": 4,
         "bp": 19,
-        "bc": 17
+        "bc": 19
       },
       {
         "t": "Rennes",
