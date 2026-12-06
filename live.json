@@ -1,5 +1,5 @@
 {
-  "updated": "05/12/2026",
+  "updated": "06/12/2026",
   "matches": "OL 0-0 Lillestrøm (26/11, C3), OL 1-3 Monaco (29/11, L1, but de Nakamura) — notes Maxifoot",
   "rules": "Blessé -3 à -6 selon la durée, suspendu -2 ; moyenne des 2 derniers matchs : >=7.5 +3, >=7 +2, >=6.5 +1, <=4 -2, <=5 -1",
   "players": {
@@ -16,7 +16,7 @@
     "clinton-mata": {
       "st": "inj",
       "mod": -3,
-      "note": "Touché musculairement depuis plusieurs semaines, forfait à Troyes"
+      "note": "Touché musculairement, forfait à Troyes ; espéré pour OL-Nancy (20/12)"
     },
     "mads-bidstrup": {
       "st": "inj",
@@ -151,8 +151,72 @@
       "score": null
     }
   ],
-  "newsUpdated": "05/12/2026",
+  "newsUpdated": "06/12/2026",
   "news": [
+    {
+      "d": "2026-12-06T09:00",
+      "tag": "infirmerie",
+      "t": "Troyes-OL : 21 Lyonnais retenus, sans Openda ni Bidstrup",
+      "s": "Carlos Vicens part à Troyes avec un groupe de 21 joueurs. Openda et Bidstrup manquent toujours à l'appel, comme Mata, Duranville, Morton et Šulc.",
+      "src": "LyonFoot",
+      "url": "https://www.lyonfoot.com/article/15063/troyes-ol-sans-openda-ni-bidstrup-le-groupe-de-21-joueurs-retenu-par-carlos-vicens"
+    },
+    {
+      "d": "2026-12-06T07:30",
+      "tag": "club",
+      "t": "Plus d'abonnés français à l'OL, une Ligue 1 moins suivie",
+      "s": "Le club voit progresser le nombre de ses abonnés en France, alors que les audiences du championnat sont en recul.",
+      "src": "Olympique-et-Lyonnais",
+      "url": "https://www.olympique-et-lyonnais.com/ol-plus-de-francais-abonnes-mais-une-ligue-1-moins-regardee,416150.html"
+    },
+    {
+      "d": "2026-12-05T17:30",
+      "tag": "academie",
+      "t": "Un Gone appelé en équipe de France U15",
+      "s": "Un jeune de l'Académie lyonnaise rejoindra les Bleuets U15 lors du rassemblement de mi-décembre.",
+      "src": "Olympique-et-Lyonnais",
+      "url": "https://www.olympique-et-lyonnais.com/ol-academie-un-gone-avec-lequipe-de-france-u15-mi-decembre,416129.html"
+    },
+    {
+      "d": "2026-12-05T16:00",
+      "tag": "joueurs",
+      "t": "Niakhaté face à un calendrier surchargé",
+      "s": "Le défenseur sénégalais enchaîne les matchs avec l'OL et sa sélection, et la question de sa gestion se pose.",
+      "src": "Olympique-et-Lyonnais",
+      "url": "https://www.olympique-et-lyonnais.com/ol-moussa-niakhate-face-a-la-surcharge-du-calendrier,416011.html"
+    },
+    {
+      "d": "2026-12-05T15:10",
+      "tag": "match",
+      "t": "L'Union Saint-Gilloise, prochain adversaire en C3, ne s'arrête plus",
+      "s": "Avant de venir à Décines jeudi, le club belge prolonge sa série de bons résultats en championnat.",
+      "src": "Olympique-et-Lyonnais",
+      "url": "https://www.olympique-et-lyonnais.com/futur-adversaire-de-lol-lunion-saint-gilloise-poursuit-sa-folle-serie,416112.html"
+    },
+    {
+      "d": "2026-12-05T14:20",
+      "tag": "joueurs",
+      "t": "Nartey ravi d'avoir retrouvé Bidstrup à Lyon",
+      "s": "Le jeune milieu danois se réjouit de la présence de son compatriote dans le vestiaire lyonnais.",
+      "src": "Olympique-et-Lyonnais",
+      "url": "https://www.olympique-et-lyonnais.com/ol-noah-nartey-heureux-de-larrivee-de-mads-bidstrup,416106.html"
+    },
+    {
+      "d": "2026-12-05T12:40",
+      "tag": "feminines",
+      "t": "Brand et Paralluelo brillent avec leur sélection",
+      "s": "Les deux attaquantes d'OL Lyonnes ont signé de larges victoires avec l'Allemagne et l'Espagne.",
+      "src": "Olympique-et-Lyonnais",
+      "url": "https://www.olympique-et-lyonnais.com/ol-lyonnes-de-larges-succes-pour-jule-brand-allemagne-et-salma-paralluelo-espagne,416097.html"
+    },
+    {
+      "d": "2026-12-05T10:10",
+      "tag": "club",
+      "t": "Kang et Gerlinger à l'ouverture de la Fête des Lumières",
+      "s": "La propriétaire et le directeur général de l'OL étaient présents pour le lancement de la Fête des Lumières.",
+      "src": "Olympique-et-Lyonnais",
+      "url": "https://www.olympique-et-lyonnais.com/ol-michele-kang-et-michael-gerlinger-ont-assiste-au-lancement-de-la-fete-des-lumieres,416088.html"
+    },
     {
       "d": "2026-12-05T08:06",
       "tag": "infirmerie",
@@ -168,6 +232,14 @@
       "s": "Avant la 13e journée, l'entraîneur lyonnais met en garde contre les nombreux centres et les projections des milieux de l'ESTAC, et réclame un pressing plus efficace pour réagir après Monaco.",
       "src": "Olympique-et-Lyonnais",
       "url": "https://www.olympique-et-lyonnais.com/ol-carlos-vicens-troyes,416046.html"
+    },
+    {
+      "d": "2026-12-04T17:00",
+      "tag": "infirmerie",
+      "t": "Mata espéré pour la Coupe de France contre Nancy",
+      "s": "Forfait à Troyes, le latéral angolais pourrait faire son retour pour le 32e de finale contre Nancy le 20 décembre.",
+      "src": "Olympique-et-Lyonnais",
+      "url": "https://www.olympique-et-lyonnais.com/clinton-mata-espere-en-coupe-de-france-pour-ol-nancy,416052.html"
     },
     {
       "d": "2026-12-04T13:35",
@@ -320,82 +392,10 @@
       "s": "Aucun club de Ligue 1 n'a vu autant de buts ou de penalties annulés par l'assistance vidéo que Lyon, dernier épisode en date contre Monaco.",
       "src": "Olympique-et-Lyonnais",
       "url": "https://www.olympique-et-lyonnais.com/lol-et-la-var-episode-neuf-cette-saison,415701.html"
-    },
-    {
-      "d": "2026-12-02T08:40",
-      "tag": "infirmerie",
-      "t": "Sept absents : l'OL serre les dents avant Troyes",
-      "s": "Openda et Bidstrup semblent les plus proches d'un retour, alors que Mata et Duranville restent gênés et que Ouedraogo, Morton et Šulc sont out pour longtemps.",
-      "src": "Olympique-et-Lyonnais",
-      "url": "https://www.olympique-et-lyonnais.com/lol-contraint-de-serrer-les-dents-face-aux-blessures,415724.html"
-    },
-    {
-      "d": "2026-12-02T08:15",
-      "tag": "joueurs",
-      "t": "Tolisso, Nakamura et Athekame en dédicaces",
-      "s": "Les trois Lyonnais rencontrent les supporters ce mercredi après-midi à l'OL Store du Groupama Stadium.",
-      "src": "LyonFoot",
-      "url": "https://www.lyonfoot.com/article/15024/ou-et-a-quelle-heure-rencontrer-les-joueurs-de-l-ol-en-dedicaces-ce-mercredi"
-    },
-    {
-      "d": "2026-12-02T08:00",
-      "tag": "joueurs",
-      "t": "Niakhaté franchit la barre des 100 matchs",
-      "s": "Le défenseur a fêté sa centième apparition avec l'OL lors de la défaite face à Monaco, quelques jours après son titre africain avec le Sénégal.",
-      "src": "Olympique-et-Lyonnais",
-      "url": "https://www.olympique-et-lyonnais.com/ol-moussa-niakhate-a-integre-le-cercle-des-100,415706.html"
-    },
-    {
-      "d": "2026-12-02T06:10",
-      "tag": "club",
-      "t": "Ligue Europa : l'OL sur beIN Sports dès janvier",
-      "s": "Le diffuseur des matchs européens de Lyon change en début d'année 2027.",
-      "src": "LyonFoot",
-      "url": "https://www.lyonfoot.com/article/15023/ligue-europa-les-matchs-de-l-ol-passent-sur-bein-sports-en-janvier"
-    },
-    {
-      "d": "2026-12-01T17:40",
-      "tag": "joueurs",
-      "t": "Toko-Ekambi dément toute brouille avec Barcola",
-      "s": "L'ancien attaquant lyonnais assure n'avoir jamais eu de conflit avec Bradley Barcola lors de leur passage commun à l'OL.",
-      "src": "Olympique-et-Lyonnais",
-      "url": "https://www.olympique-et-lyonnais.com/toko-ekambi-revient-sur-les-rumeurs-lors-de-son-passage-a-lol,415670.html"
-    },
-    {
-      "d": "2026-12-01T16:50",
-      "tag": "match",
-      "t": "Décembre : trois matchs à Décines pour finir 2026",
-      "s": "Après Troyes, l'OL reçoit l'Union Saint-Gilloise, Marseille puis Nancy en Coupe de France, avec l'obligation de redresser ses résultats à domicile.",
-      "src": "Olympique-et-Lyonnais",
-      "url": "https://www.olympique-et-lyonnais.com/ol-trois-receptions-a-decines-pour-finir-lannee-2026,415679.html"
-    },
-    {
-      "d": "2026-12-01T14:20",
-      "tag": "feminines",
-      "t": "Motyka buteuse, les Bleuettes U19 qualifiées",
-      "s": "La jeune Lyonnaise a ouvert le score très tôt contre la Croatie, envoyant la France au deuxième tour qualificatif de l'Euro U19.",
-      "src": "Olympique-et-Lyonnais",
-      "url": "https://www.olympique-et-lyonnais.com/motyka-ol-lyonnes-buteuse-et-la-france-u19-qualifiee-pour-le-2e-tour-de-qualification,415684.html"
-    },
-    {
-      "d": "2026-12-01T10:00",
-      "tag": "match",
-      "t": "Troyes-OL : Kubler au sifflet, Millot à la VAR",
-      "s": "Geoffrey Kubler arbitrera le déplacement à Troyes dimanche, avec Benoît Millot en charge de l'assistance vidéo.",
-      "src": "LyonFoot",
-      "url": "https://www.lyonfoot.com/article/15018/troyes-ol-geoffrey-kubler-au-sifflet-benoit-millot-a-la-var"
-    },
-    {
-      "d": "2026-12-01T09:30",
-      "tag": "club",
-      "t": "Troyes-OL : un déplacement encadré pour les supporters",
-      "s": "Le parcage des supporters lyonnais à Troyes fera l'objet d'un dispositif d'encadrement particulier.",
-      "src": "Olympique-et-Lyonnais",
-      "url": "https://www.olympique-et-lyonnais.com/troyes-ol-deplacement-encadre-pour-les-supporters-lyonnais,415632.html"
     }
   ],
   "table": {
-    "updated": "05/12/2026",
+    "updated": "06/12/2026",
     "round": "J13 (en cours)",
     "rows": [
       {
@@ -410,12 +410,32 @@
       },
       {
         "t": "Paris FC",
-        "pts": 23,
-        "j": 12,
+        "pts": 24,
+        "j": 13,
         "g": 7,
-        "n": 2,
+        "n": 3,
         "p": 3,
         "bp": 21,
+        "bc": 11
+      },
+      {
+        "t": "Monaco",
+        "pts": 23,
+        "j": 13,
+        "g": 6,
+        "n": 5,
+        "p": 2,
+        "bp": 19,
+        "bc": 14
+      },
+      {
+        "t": "Lille",
+        "pts": 22,
+        "j": 13,
+        "g": 6,
+        "n": 4,
+        "p": 3,
+        "bp": 16,
         "bc": 11
       },
       {
@@ -439,16 +459,6 @@
         "bc": 12
       },
       {
-        "t": "Lille",
-        "pts": 21,
-        "j": 12,
-        "g": 6,
-        "n": 3,
-        "p": 3,
-        "bp": 15,
-        "bc": 10
-      },
-      {
         "t": "Nice",
         "pts": 20,
         "j": 12,
@@ -469,24 +479,24 @@
         "bc": 12
       },
       {
-        "t": "Monaco",
-        "pts": 20,
-        "j": 12,
+        "t": "Lorient",
+        "pts": 19,
+        "j": 13,
         "g": 5,
-        "n": 5,
-        "p": 2,
-        "bp": 17,
-        "bc": 13
+        "n": 4,
+        "p": 4,
+        "bp": 12,
+        "bc": 11
       },
       {
         "t": "Lens",
         "pts": 17,
-        "j": 12,
+        "j": 13,
         "g": 5,
         "n": 2,
-        "p": 5,
+        "p": 6,
         "bp": 23,
-        "bc": 18
+        "bc": 19
       },
       {
         "t": "Toulouse",
@@ -509,21 +519,11 @@
         "bc": 25
       },
       {
-        "t": "Lorient",
-        "pts": 16,
-        "j": 12,
-        "g": 4,
-        "n": 4,
-        "p": 4,
-        "bp": 10,
-        "bc": 11
-      },
-      {
         "t": "Le Mans",
-        "pts": 14,
-        "j": 12,
+        "pts": 15,
+        "j": 13,
         "g": 3,
-        "n": 5,
+        "n": 6,
         "p": 4,
         "bp": 17,
         "bc": 22
@@ -531,12 +531,22 @@
       {
         "t": "Strasbourg",
         "pts": 13,
-        "j": 12,
+        "j": 13,
         "g": 4,
         "n": 1,
-        "p": 7,
+        "p": 8,
         "bp": 21,
-        "bc": 24
+        "bc": 26
+      },
+      {
+        "t": "Auxerre",
+        "pts": 12,
+        "j": 13,
+        "g": 3,
+        "n": 3,
+        "p": 7,
+        "bp": 15,
+        "bc": 28
       },
       {
         "t": "Troyes",
@@ -549,33 +559,23 @@
         "bc": 22
       },
       {
-        "t": "Auxerre",
-        "pts": 11,
-        "j": 12,
-        "g": 3,
-        "n": 2,
-        "p": 7,
-        "bp": 14,
-        "bc": 27
-      },
-      {
         "t": "Angers",
         "pts": 8,
-        "j": 12,
+        "j": 13,
         "g": 2,
         "n": 2,
-        "p": 8,
-        "bp": 11,
-        "bc": 28
+        "p": 9,
+        "bp": 12,
+        "bc": 30
       },
       {
         "t": "Le Havre",
-        "pts": 2,
-        "j": 12,
-        "g": 0,
+        "pts": 5,
+        "j": 13,
+        "g": 1,
         "n": 2,
         "p": 10,
-        "bp": 11,
+        "bp": 12,
         "bc": 28
       }
     ]
