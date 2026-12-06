@@ -124,7 +124,10 @@
       "home": "Troyes",
       "away": "OL",
       "comp": "Ligue 1 · J13",
-      "score": null
+      "score": [
+        1,
+        2
+      ]
     },
     {
       "id": "2026-12-10-ol-union-saint-gilloise",
@@ -153,6 +156,30 @@
   ],
   "newsUpdated": "06/12/2026",
   "news": [
+    {
+      "d": "2026-12-06T18:05",
+      "tag": "match",
+      "t": "Vicens savoure les trois points mais regrette la fin de match",
+      "s": "L'entraîneur lyonnais aurait voulu mieux gérer la seconde période après le 2-0. Il retient surtout une victoire précieuse après deux contre-performances à domicile, avec un 4-3-3 et deux jeunes attaquants titulaires.",
+      "src": "Olympique-et-Lyonnais",
+      "url": "https://www.olympique-et-lyonnais.com/troyes-ol-1-2-carlos-vicens-pas-content-de-la-fin-de-match,416220.html"
+    },
+    {
+      "d": "2026-12-06T17:35",
+      "tag": "match",
+      "t": "Gomes Rodriguez buteur puis blessé à la cuisse",
+      "s": "Auteur de l'ouverture du score, Alejandro Gomes Rodriguez n'est pas revenu après la pause, touché à la cuisse. Le staff ne connaît pas encore la gravité, mais son retour avant la fin de l'année paraît compromis.",
+      "src": "Olympique-et-Lyonnais",
+      "url": "https://www.olympique-et-lyonnais.com/troyes-ol-1-2-la-joie-puis-la-tuile-pour-alejandro-gomes-rodriguez,416215.html"
+    },
+    {
+      "d": "2026-12-06T16:55",
+      "tag": "match",
+      "t": "L'OL s'impose 2-1 à Troyes et grimpe au 4e rang",
+      "s": "Gomes Rodriguez (23e) puis Himbert (49e) ont mis Lyon à l'abri avant la réduction du score de Maronnier (71e). Les Gones ont ensuite subi la pression troyenne, tandis que le gardien Greif a évité une addition plus lourde.",
+      "src": "Olympique-et-Lyonnais",
+      "url": "https://www.olympique-et-lyonnais.com/en-souffrance-sur-la-fin-de-match-lol-gagne-sans-briller-a-troyes-1-2,416200.html"
+    },
     {
       "d": "2026-12-06T09:00",
       "tag": "infirmerie",
@@ -396,7 +423,7 @@
   ],
   "table": {
     "updated": "06/12/2026",
-    "round": "J13 (en cours)",
+    "round": "J13",
     "rows": [
       {
         "t": "Paris SG",
@@ -409,6 +436,16 @@
         "bc": 12
       },
       {
+        "t": "Marseille",
+        "pts": 24,
+        "j": 13,
+        "g": 8,
+        "n": 0,
+        "p": 5,
+        "bp": 27,
+        "bc": 17
+      },
+      {
         "t": "Paris FC",
         "pts": 24,
         "j": 13,
@@ -417,6 +454,16 @@
         "p": 3,
         "bp": 21,
         "bc": 11
+      },
+      {
+        "t": "Lyon",
+        "pts": 23,
+        "j": 13,
+        "g": 7,
+        "n": 2,
+        "p": 4,
+        "bp": 19,
+        "bc": 13
       },
       {
         "t": "Monaco",
@@ -439,44 +486,34 @@
         "bc": 11
       },
       {
-        "t": "Marseille",
-        "pts": 21,
-        "j": 12,
-        "g": 7,
-        "n": 0,
-        "p": 5,
-        "bp": 26,
-        "bc": 17
-      },
-      {
         "t": "Brest",
         "pts": 21,
-        "j": 12,
+        "j": 13,
         "g": 6,
         "n": 3,
-        "p": 3,
-        "bp": 20,
-        "bc": 12
+        "p": 4,
+        "bp": 23,
+        "bc": 16
       },
       {
         "t": "Nice",
         "pts": 20,
-        "j": 12,
+        "j": 13,
         "g": 6,
         "n": 2,
-        "p": 4,
+        "p": 5,
         "bp": 21,
-        "bc": 16
+        "bc": 17
       },
       {
-        "t": "Lyon",
+        "t": "Rennes",
         "pts": 20,
-        "j": 12,
+        "j": 13,
         "g": 6,
         "n": 2,
-        "p": 4,
-        "bp": 17,
-        "bc": 12
+        "p": 5,
+        "bp": 28,
+        "bc": 28
       },
       {
         "t": "Lorient",
@@ -507,16 +544,6 @@
         "p": 4,
         "bp": 19,
         "bc": 19
-      },
-      {
-        "t": "Rennes",
-        "pts": 17,
-        "j": 12,
-        "g": 5,
-        "n": 2,
-        "p": 5,
-        "bp": 24,
-        "bc": 25
       },
       {
         "t": "Le Mans",
@@ -551,12 +578,12 @@
       {
         "t": "Troyes",
         "pts": 11,
-        "j": 12,
+        "j": 13,
         "g": 3,
         "n": 2,
-        "p": 7,
-        "bp": 11,
-        "bc": 22
+        "p": 8,
+        "bp": 12,
+        "bc": 24
       },
       {
         "t": "Angers",
