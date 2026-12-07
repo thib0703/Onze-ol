@@ -1,6 +1,6 @@
 {
-  "updated": "06/12/2026",
-  "matches": "OL 0-0 Lillestrøm (26/11, C3), OL 1-3 Monaco (29/11, L1, but de Nakamura) — notes Maxifoot",
+  "updated": "07/12/2026",
+  "matches": "OL 1-3 Monaco (29/11, L1, but de Nakamura), Troyes 1-2 OL (06/12, L1, buts de Gomes Rodriguez et Himbert) — notes Maxifoot",
   "rules": "Blessé -3 à -6 selon la durée, suspendu -2 ; moyenne des 2 derniers matchs : >=7.5 +3, >=7 +2, >=6.5 +1, <=4 -2, <=5 -1",
   "players": {
     "pavel-sulc": {
@@ -33,41 +33,6 @@
       "mod": -3,
       "note": "Douleurs et petite inflammation au péroné, forfait à Troyes ; retour pas imminent"
     },
-    "keito-nakamura": {
-      "st": "up",
-      "mod": 1,
-      "note": "6/10 contre Lillestrøm, 7/10 et buteur contre Monaco"
-    },
-    "dominik-greif": {
-      "st": "down",
-      "mod": -1,
-      "note": "5/10 contre Lillestrøm, 4/10 contre Monaco"
-    },
-    "felix-bacher": {
-      "st": "down",
-      "mod": -1,
-      "note": "6/10 contre Lillestrøm, 3/10 contre Monaco"
-    },
-    "ruben-kluivert": {
-      "st": "down",
-      "mod": -1,
-      "note": "6/10 contre Lillestrøm, 4/10 contre Monaco"
-    },
-    "zachary-athekame": {
-      "st": "down",
-      "mod": -1,
-      "note": "5/10 contre Monaco, entré contre Lillestrøm"
-    },
-    "abner-vinicius": {
-      "st": "down",
-      "mod": -1,
-      "note": "5/10 et passeur contre Monaco"
-    },
-    "remi-himbert": {
-      "st": "down",
-      "mod": -1,
-      "note": "4,5/10 contre Lillestrøm, but refusé"
-    },
     "noah-nartey": {
       "st": "down",
       "mod": -2,
@@ -78,10 +43,35 @@
       "mod": -2,
       "note": "4/10 contre Lillestrøm, entré contre Monaco"
     },
+    "keito-nakamura": {
+      "st": "up",
+      "mod": 1,
+      "note": "7/10 et buteur contre Monaco, 6/10 et passeur à Troyes"
+    },
+    "felix-bacher": {
+      "st": "down",
+      "mod": -1,
+      "note": "3/10 contre Monaco, 6/10 à Troyes"
+    },
+    "ruben-kluivert": {
+      "st": "down",
+      "mod": -1,
+      "note": "6/10 contre Lillestrøm, 4/10 contre Monaco, absent à Troyes"
+    },
+    "zachary-athekame": {
+      "st": "down",
+      "mod": -1,
+      "note": "5/10 contre Monaco, 5/10 à Troyes"
+    },
+    "abner-vinicius": {
+      "st": "down",
+      "mod": -1,
+      "note": "5/10 contre Monaco, 5/10 à Troyes"
+    },
     "ernest-nuamah": {
       "st": "down",
-      "mod": -2,
-      "note": "3/10 contre Monaco, entré contre Lillestrøm"
+      "mod": -1,
+      "note": "3/10 contre Monaco, 6/10 à Troyes"
     }
   },
   "fixtures": [
@@ -154,8 +144,56 @@
       "score": null
     }
   ],
-  "newsUpdated": "06/12/2026",
+  "newsUpdated": "07/12/2026",
   "news": [
+    {
+      "d": "2026-12-07T09:30",
+      "tag": "match",
+      "t": "Himbert reconnaît que l'OL « s'est fait peur » à Troyes",
+      "s": "Buteur à Troyes, Rémi Himbert admet que la réduction du score troyenne a semé le doute chez les Lyonnais. Un dernier arrêt de Greif a permis de conserver la victoire 2-1.",
+      "src": "Olympique-et-Lyonnais",
+      "url": "https://www.olympique-et-lyonnais.com/lol-sest-fait-peur-en-voyant-troyes-revenir-a-2-1,416251.html"
+    },
+    {
+      "d": "2026-12-07T09:20",
+      "tag": "match",
+      "t": "Lyon à un point du podium avant de recevoir l'OM",
+      "s": "Quatrième avec 23 points, l'OL peut dépasser Marseille en cas de victoire dimanche à Décines. Les Gones pourraient même remonter à la 2e place selon le résultat du Paris FC.",
+      "src": "LyonFoot",
+      "url": "https://www.lyonfoot.com/article/15072/l-ol-revient-a-un-point-du-podium-et-peut-doubler-l-om-dimanche"
+    },
+    {
+      "d": "2026-12-07T08:45",
+      "tag": "infirmerie",
+      "t": "Gomes Rodriguez sorti à la pause par précaution ?",
+      "s": "Buteur pour sa première titularisation, le jeune attaquant a quitté Troyes à la mi-temps avec une gêne aux ischio-jambiers. Un point est prévu ce lundi pour savoir s'il pourra jouer contre l'Union et l'OM.",
+      "src": "Olympique-et-Lyonnais",
+      "url": "https://www.olympique-et-lyonnais.com/troyes-ol-1-2-une-sortie-par-precaution-pour-gomes-rodriguez,416248.html"
+    },
+    {
+      "d": "2026-12-07T07:30",
+      "tag": "club",
+      "t": "Disparition de Robert Nouzaret, ancien joueur formé au club",
+      "s": "L'OL rend hommage à Robert Nouzaret, passé par le club comme joueur avant une longue carrière d'entraîneur. Il s'est éteint à 83 ans.",
+      "src": "Olympique-et-Lyonnais",
+      "url": "https://www.olympique-et-lyonnais.com/lol-pleure-la-disparition-de-robert-nouzaret,416238.html"
+    },
+    {
+      "d": "2026-12-07T07:04",
+      "tag": "mercato",
+      "t": "Un avant-centre toujours à l'étude pour janvier",
+      "s": "Malgré les buts des deux attaquants de 18 ans à Troyes, la direction lyonnaise réfléchirait à recruter un numéro 9 d'expérience cet hiver, en rotation avec les jeunes, vu les absences d'Openda et de Šulc.",
+      "src": "DailyMercato",
+      "url": "https://dailymercato.com/news/mercato-ol-alejandro-gomes-rodriguez-remi-himbert-buteurs-troyes-attaquant-janvier"
+    },
+    {
+      "d": "2026-12-06T20:36",
+      "tag": "joueurs",
+      "t": "Gomes Rodriguez et Himbert, la jeunesse au pouvoir",
+      "s": "Après la défaite contre Monaco, ce sont deux attaquants de 18 ans qui ont offert la victoire à Troyes : une frappe lointaine pour l'un, une tête pour l'autre.",
+      "src": "Foot Mercato",
+      "url": "https://www.footmercato.net/a514175528654579230-ol-gomes-rodriguez-himbert-les-jeunes-ont-pris-le-pouvoir"
+    },
     {
       "d": "2026-12-06T18:05",
       "tag": "match",
@@ -165,12 +203,12 @@
       "url": "https://www.olympique-et-lyonnais.com/troyes-ol-1-2-carlos-vicens-pas-content-de-la-fin-de-match,416220.html"
     },
     {
-      "d": "2026-12-06T17:35",
+      "d": "2026-12-06T16:59",
       "tag": "match",
-      "t": "Gomes Rodriguez buteur puis blessé à la cuisse",
-      "s": "Auteur de l'ouverture du score, Alejandro Gomes Rodriguez n'est pas revenu après la pause, touché à la cuisse. Le staff ne connaît pas encore la gravité, mais son retour avant la fin de l'année paraît compromis.",
-      "src": "Olympique-et-Lyonnais",
-      "url": "https://www.olympique-et-lyonnais.com/troyes-ol-1-2-la-joie-puis-la-tuile-pour-alejandro-gomes-rodriguez,416215.html"
+      "t": "Troyes-OL : Greif et Tolisso parmi les tops",
+      "s": "Le gardien slovaque a sauvé la victoire en fin de match et Tolisso a délivré la passe du premier but. Nuamah, irrégulier et averti, fait partie des déceptions.",
+      "src": "But! Football Club",
+      "url": "https://www.butfootballclub.fr/1719483-troyes-ol-1-2-lyon-se-reprend-et-grimpe-sur-le-podium-les-tops-et-flops/"
     },
     {
       "d": "2026-12-06T16:55",
@@ -179,6 +217,22 @@
       "s": "Gomes Rodriguez (23e) puis Himbert (49e) ont mis Lyon à l'abri avant la réduction du score de Maronnier (71e). Les Gones ont ensuite subi la pression troyenne, tandis que le gardien Greif a évité une addition plus lourde.",
       "src": "Olympique-et-Lyonnais",
       "url": "https://www.olympique-et-lyonnais.com/en-souffrance-sur-la-fin-de-match-lol-gagne-sans-briller-a-troyes-1-2,416200.html"
+    },
+    {
+      "d": "2026-12-06T16:54",
+      "tag": "match",
+      "t": "Les notes de Troyes-OL : Gomes Rodriguez homme du match",
+      "s": "Maxifoot donne 7/10 au jeune buteur, devant Greif, Niakhaté, Merah, Tolisso et Himbert (6,5). Athekame et Abner sont les moins bien notés (5).",
+      "src": "Maxifoot",
+      "url": "https://www.maxifoot.fr/football/article-66778.htm"
+    },
+    {
+      "d": "2026-12-06T15:00",
+      "tag": "feminines",
+      "t": "Hegerberg qualifiée pour le Mondial, Lawrence sacrée avec le Canada",
+      "s": "Plusieurs Lyonnaises ont validé leur billet pour la Coupe du monde 2027 avec leur sélection. Ashley Lawrence a remporté le tournoi de la CONCACAF.",
+      "src": "Olympique-et-Lyonnais",
+      "url": "https://www.olympique-et-lyonnais.com/ol-lyonnes-les-europeennes-au-mondial-lawrence-titree,416183.html"
     },
     {
       "d": "2026-12-06T09:00",
@@ -331,98 +385,10 @@
       "s": "L'appel d'offres de la LFP pour 2027-2032 a reçu deux offres ; la Ligue les étudie avant d'éventuelles négociations de gré à gré.",
       "src": "Olympique-et-Lyonnais",
       "url": "https://www.olympique-et-lyonnais.com/ol-droits-tv-ligue-1-bein-sports-et-disney-font-des-offres-pas-canal,415907.html"
-    },
-    {
-      "d": "2026-12-03T12:40",
-      "tag": "match",
-      "t": "L'Union Saint-Gilloise arrivera reposée à Décines",
-      "s": "Leader invaincu en Belgique, l'adversaire de l'OL en Ligue Europa joue vendredi et bénéficiera de près d'une semaine pour préparer le choc du 10 décembre.",
-      "src": "Olympique-et-Lyonnais",
-      "url": "https://www.olympique-et-lyonnais.com/lunion-saint-gilloise-aura-le-temps-de-preparer-le-match-face-a-lol,415898.html"
-    },
-    {
-      "d": "2026-12-03T11:00",
-      "tag": "club",
-      "t": "Florian Maurice, de Lyon à Troyes",
-      "s": "L'ancien directeur sportif lyonnais a pris ses fonctions de responsable sportif de l'ESTAC le 1er décembre et retrouvera l'OL dès dimanche.",
-      "src": "Olympique-et-Lyonnais",
-      "url": "https://www.olympique-et-lyonnais.com/troyes-ol-des-sa-premiere-semaine-florian-maurice-retrouve-les-lyonnais,415884.html"
-    },
-    {
-      "d": "2026-12-03T10:10",
-      "tag": "joueurs",
-      "t": "Niakhaté dans le onze CAF de l'année",
-      "s": "Le capitaine lyonnais, champion d'Afrique avec le Sénégal, est retenu dans l'équipe-type 2026 de la Confédération africaine.",
-      "src": "Olympique-et-Lyonnais",
-      "url": "https://www.olympique-et-lyonnais.com/senegal-moussa-niakhate-ol-dans-le-11-de-lannee-de-la-caf,415877.html"
-    },
-    {
-      "d": "2026-12-02T18:20",
-      "tag": "academie",
-      "t": "Mondial U17 : fin de parcours pour Nechab et l'Algérie",
-      "s": "Les jeunes Algériens ont été sortis en 16es par le Venezuela (2-0) ; l'attaquant de l'OL Académie n'aura joué que quelques minutes au Qatar.",
-      "src": "Olympique-et-Lyonnais",
-      "url": "https://www.olympique-et-lyonnais.com/fin-du-mondial-u17-pour-walid-nechab-et-lalgerie-ol-academie,415819.html"
-    },
-    {
-      "d": "2026-12-02T17:05",
-      "tag": "club",
-      "t": "Arbitrage : l'OL regrette le mot « vol » mais charge le SAFE",
-      "s": "Le club soutient Matthieu Louis-Jean tout en prenant ses distances avec son expression, et s'en prend au syndicat des arbitres en listant une dizaine de décisions contestées.",
-      "src": "LyonMag",
-      "url": "https://www.lyonmag.com/article/155243/polemique-sur-l-arbitrage-l-ol-recule-sur-un-mot-mais-attaque-frontalement-le-syndicat-des-arbitres"
-    },
-    {
-      "d": "2026-12-02T15:50",
-      "tag": "feminines",
-      "t": "Dumornay et Haïti s'accrochent au rêve mondial",
-      "s": "Battue par le Mexique, la sélection de la milieu des OL Lyonnes doit s'imposer face au Panama en play-in pour rester en course vers les barrages du Mondial 2027.",
-      "src": "Olympique-et-Lyonnais",
-      "url": "https://www.olympique-et-lyonnais.com/ol-lyonnes-haiti-et-dumornay-veulent-encore-croire-au-mondial,415599.html"
-    },
-    {
-      "d": "2026-12-02T15:29",
-      "tag": "match",
-      "t": "OL-Nancy le dimanche 20 décembre à 14h45, en clair",
-      "s": "La FFF a fixé le 32e de finale de Coupe de France au Groupama Stadium, avec une diffusion gratuite sur France 3.",
-      "src": "LyonFoot",
-      "url": "https://www.lyonfoot.com/article/15034/coupe-de-france-l-ol-diffuse-sur-france-3-face-a-nancy-limonest-le-samedi-contre-annecy"
-    },
-    {
-      "d": "2026-12-02T15:00",
-      "tag": "joueurs",
-      "t": "Cartons jaunes : pas encore d'alerte à l'OL",
-      "s": "Athekame, Tolisso, Boudache et Nuamah comptent deux avertissements chacun, encore loin du seuil de cinq qui vaut une suspension.",
-      "src": "Olympique-et-Lyonnais",
-      "url": "https://www.olympique-et-lyonnais.com/ol-encore-de-la-marge-avec-les-cartons-jaunes,415799.html"
-    },
-    {
-      "d": "2026-12-02T13:30",
-      "tag": "match",
-      "t": "Troyes privé de trois joueurs face à l'OL",
-      "s": "L'ESTAC devra faire sans ses latéraux Titi et Gozzi ni le jeune attaquant Koné, touché au genou, dimanche contre Lyon.",
-      "src": "Olympique-et-Lyonnais",
-      "url": "https://www.olympique-et-lyonnais.com/troyes-ol-plusieurs-forfaits-dans-les-rangs-de-lestac,415775.html"
-    },
-    {
-      "d": "2026-12-02T11:00",
-      "tag": "club",
-      "t": "OL-OM : pas de supporters marseillais à Décines",
-      "s": "La préfecture du Rhône interdit le déplacement des fans de l'OM pour le choc du 13 décembre, comme pour chaque affiche entre les deux clubs depuis 2024.",
-      "src": "Olympique-et-Lyonnais",
-      "url": "https://www.olympique-et-lyonnais.com/les-supporters-de-lom-ne-pourront-pas-venir-au-parc-ol,415749.html"
-    },
-    {
-      "d": "2026-12-02T09:25",
-      "tag": "match",
-      "t": "VAR : déjà neuf décisions contre l'OL cette saison",
-      "s": "Aucun club de Ligue 1 n'a vu autant de buts ou de penalties annulés par l'assistance vidéo que Lyon, dernier épisode en date contre Monaco.",
-      "src": "Olympique-et-Lyonnais",
-      "url": "https://www.olympique-et-lyonnais.com/lol-et-la-var-episode-neuf-cette-saison,415701.html"
     }
   ],
   "table": {
-    "updated": "06/12/2026",
+    "updated": "07/12/2026",
     "round": "J13",
     "rows": [
       {
