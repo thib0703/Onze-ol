@@ -1,5 +1,5 @@
 {
-  "updated": "07/12/2026",
+  "updated": "08/12/2026",
   "matches": "OL 1-3 Monaco (29/11, L1, but de Nakamura), Troyes 1-2 OL (06/12, L1, buts de Gomes Rodriguez et Himbert) — notes Maxifoot",
   "rules": "Blessé -3 à -6 selon la durée, suspendu -2 ; moyenne des 2 derniers matchs : >=7.5 +3, >=7 +2, >=6.5 +1, <=4 -2, <=5 -1",
   "players": {
@@ -144,8 +144,56 @@
       "score": null
     }
   ],
-  "newsUpdated": "07/12/2026",
+  "newsUpdated": "08/12/2026",
   "news": [
+    {
+      "d": "2026-12-08T06:46",
+      "tag": "match",
+      "t": "L'Union Saint-Gilloise fait tourner son attaque sans perdre en efficacité",
+      "s": "Avant de venir à Décines jeudi, le club bruxellois change de duo offensif à chaque match mais marque en moyenne 2,5 buts par rencontre, avec Mofokeng comme repère principal.",
+      "src": "La DH/Les Sports+",
+      "url": "https://dhnet.be/sports/football/division-1a/union-saint-gilloise/2026/12/08/mofokeng-florucz-aquino-ou-rodriguez-comment-lunion-arrive-a-ne-pas-avoir-de-hierarchie-en-attaque-et-empiler-les-buts-malgre-tout-QSQWSRIGMVEC3JGHRFW6XEEZJM"
+    },
+    {
+      "d": "2026-12-08T06:06",
+      "tag": "match",
+      "t": "Clément Turpin désigné pour arbitrer OL-OM",
+      "s": "L'arbitre international dirigera l'Olympico de dimanche soir à Décines, dernier match de l'OL avant la trêve.",
+      "src": "LyonFoot",
+      "url": "https://www.lyonfoot.com/article/15095/ol-om-clement-turpin-au-sifflet-de-l-olympico"
+    },
+    {
+      "d": "2026-12-07T17:01",
+      "tag": "feminines",
+      "t": "Premier contrat pro pour Yasmine Benseba",
+      "s": "L'avant-centre de 16 ans, formée au club, s'engage avec OL Lyonnes pour trois saisons, jusqu'en juin 2029.",
+      "src": "Olympique-et-Lyonnais",
+      "url": "https://www.olympique-et-lyonnais.com/yasmine-benseba-signe-son-premier-contrat-pro-avec-ol-lyonnes,416311.html"
+    },
+    {
+      "d": "2026-12-07T16:49",
+      "tag": "club",
+      "t": "Tentative d'intrusion sur l'appli Groupama Stadium",
+      "s": "Le club a prévenu les utilisateurs de son application après avoir détecté une tentative d'accès malveillant.",
+      "src": "LyonFoot",
+      "url": "https://www.lyonfoot.com/article/15094/l-ol-alerte-des-utilisateurs-de-l-application-groupama-stadium-apres-une-tentative-d-intrusion"
+    },
+    {
+      "d": "2026-12-07T16:00",
+      "tag": "joueurs",
+      "t": "Tolisso franchit la barre des 100 buts impliqués avec l'OL",
+      "s": "Sa passe pour Gomes Rodriguez à Troyes lui fait atteindre 61 buts et 39 passes décisives sous le maillot lyonnais.",
+      "src": "Olympique-et-Lyonnais",
+      "url": "https://www.olympique-et-lyonnais.com/corentin-tolisso-implique-dans-100-buts-avec-lol,416277.html"
+    },
+    {
+      "d": "2026-12-07T14:20",
+      "tag": "joueurs",
+      "t": "Himbert et Gomes Rodriguez, un record vieux de plus de 60 ans",
+      "s": "Jamais depuis 1962 deux Lyonnais de moins de 19 ans n'avaient marqué lors du même match, comme ils l'ont fait à Troyes.",
+      "src": "Olympique-et-Lyonnais",
+      "url": "https://www.olympique-et-lyonnais.com/ol-himbert-gomes-rodriguez-un-record-de-precocite-vieux-de-plus-de-60-ans,416284.html"
+    },
     {
       "d": "2026-12-07T09:30",
       "tag": "match",
@@ -169,6 +217,14 @@
       "s": "Buteur pour sa première titularisation, le jeune attaquant a quitté Troyes à la mi-temps avec une gêne aux ischio-jambiers. Un point est prévu ce lundi pour savoir s'il pourra jouer contre l'Union et l'OM.",
       "src": "Olympique-et-Lyonnais",
       "url": "https://www.olympique-et-lyonnais.com/troyes-ol-1-2-une-sortie-par-precaution-pour-gomes-rodriguez,416248.html"
+    },
+    {
+      "d": "2026-12-07T08:20",
+      "tag": "match",
+      "t": "Vicens veut que l'OL progresse malgré la victoire",
+      "s": "L'entraîneur estime que son équipe doit mieux garder le ballon et corriger ses erreurs, Troyes étant revenu au score en fin de match.",
+      "src": "LyonFoot",
+      "url": "https://lyonfoot.com/article/15071/on-a-beaucoup-de-choses-a-ameliorer-carlos-vicens-exige-plus-de-l-ol"
     },
     {
       "d": "2026-12-07T07:30",
@@ -329,62 +385,6 @@
       "s": "Le match du 19 décembre ne se jouera pas au Parc OL afin de préserver la pelouse, dans un calendrier chargé entre Ligue des champions et Coupe de France.",
       "src": "Olympique-et-Lyonnais",
       "url": "https://www.olympique-et-lyonnais.com/ol-lyonnes-fleury-ne-se-jouera-pas-au-parc-ol-le-19-decembre,415999.html"
-    },
-    {
-      "d": "2026-12-04T10:15",
-      "tag": "mercato",
-      "t": "Fonseca a eu au Sporting une cible lyonnaise",
-      "s": "L'ancien coach de l'OL, désormais au Sporting, a retrouvé le milieu danois Silas Andersen, recruté 7,5 M€ à Häcken alors que Lyon s'y intéressait.",
-      "src": "Olympique-et-Lyonnais",
-      "url": "https://www.olympique-et-lyonnais.com/mercato-au-sporting-fonseca-a-retrouve-un-joueur-quil-ciblait-a-lol,415988.html"
-    },
-    {
-      "d": "2026-12-04T08:00",
-      "tag": "match",
-      "t": "Troyes, Union, OM : un triptyque sous pression",
-      "s": "Avec deux points pris sur neuf, l'OL doit relancer sa machine à Troyes avant d'enchaîner la réception de l'Union Saint-Gilloise en C3 puis celle de Marseille.",
-      "src": "Olympique-et-Lyonnais",
-      "url": "https://www.olympique-et-lyonnais.com/apres-ses-rates-de-la-semaine-passee-lol-savance-devant-un-triptyque-dimportance,415976.html"
-    },
-    {
-      "d": "2026-12-04T07:00",
-      "tag": "match",
-      "t": "Troyes-OL dimanche à 15h sur Ligue 1+",
-      "s": "La rencontre de la 13e journée au stade de l'Aube débutera à 15h et sera diffusée sur Ligue 1+.",
-      "src": "Foot01",
-      "url": "https://www.foot01.com/ligue1/tv-troyes-ol-a-quelle-heure-et-sur-quelle-chaine"
-    },
-    {
-      "d": "2026-12-03T17:35",
-      "tag": "mercato",
-      "t": "Clinton Njie cherche un club en France",
-      "s": "Libre depuis l'été 2025, l'ex-attaquant lyonnais s'entretient à Abidjan et aimerait rebondir dans l'Hexagone, éventuellement en Ligue 2.",
-      "src": "Olympique-et-Lyonnais",
-      "url": "https://www.olympique-et-lyonnais.com/mercato-clinton-njie-ex-ol-aimerait-retrouver-un-club-en-france,415953.html"
-    },
-    {
-      "d": "2026-12-03T16:00",
-      "tag": "feminines",
-      "t": "Chawinga dans l'équipe-type africaine de l'année",
-      "s": "L'ailière des OL Lyonnes figure dans le onze CAF 2026, une soirée où sa sœur Temwa a été sacrée meilleure joueuse africaine.",
-      "src": "Olympique-et-Lyonnais",
-      "url": "https://www.olympique-et-lyonnais.com/caf-awards-2026-tabitha-chawinga-ol-lyonnes-dans-le-11-de-lannee,415944.html"
-    },
-    {
-      "d": "2026-12-03T15:10",
-      "tag": "club",
-      "t": "Louis-Jean fixé sur son sort mercredi prochain ?",
-      "s": "La commission de discipline de la LFP n'a pas encore examiné les propos du directeur sportif après Monaco ; le dossier devrait passer le 9 décembre, avec une amende ou une suspension en ligne de mire.",
-      "src": "Olympique-et-Lyonnais",
-      "url": "https://www.olympique-et-lyonnais.com/ol-pas-encore-de-sanction-contre-matthieu-louis-jean-en-attendant-mercredi-prochain,415928.html"
-    },
-    {
-      "d": "2026-12-03T13:30",
-      "tag": "club",
-      "t": "Droits TV : beIN et Disney+ candidats, Canal+ absent",
-      "s": "L'appel d'offres de la LFP pour 2027-2032 a reçu deux offres ; la Ligue les étudie avant d'éventuelles négociations de gré à gré.",
-      "src": "Olympique-et-Lyonnais",
-      "url": "https://www.olympique-et-lyonnais.com/ol-droits-tv-ligue-1-bein-sports-et-disney-font-des-offres-pas-canal,415907.html"
     }
   ],
   "table": {
