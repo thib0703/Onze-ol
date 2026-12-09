@@ -3770,7 +3770,7 @@ let colFilter="all", colQ="", colPos="all", colOwn=false, colSel="shop";
 const COL_SEGS=[["shop","🛒 Boutique",["#cAdvent","#cShop"]],["album","📖 Album",["#cAlbum"]],["sbc","🧩 Défis",["#cSbc"]],["market","🏪 Marché",["#cMarket","#cAuct","#cTrades"]],["troph","🏆 Trophées",["#cTroph"]]];
 function renderColSegs(){ const S=$("#colSegs"); if(!S) return; const c=W();
   const badge=k=>{ try{ if(k==="shop"){ const n=(c.daily!==today()?1:0)+Object.values(c.freePacks||{}).reduce((a,x)=>a+(x>0?x:0),0); return n; }
-    if(k==="sbc") return SBCS.filter(x=>!(!x.rep&&(c.sbcDone||{})[x.id])&&sbcPick(x)).length;
+    if(k==="sbc") return sbcList().filter(x=>!sbcIsDone(c,x)&&sbcPick(x)).length;
     if(k==="album") return SETS.filter(st=>!(c.albumDone||[]).includes(st.id)&&(g=>g.have>=g.tot)(setProg(st))).length; }catch(e){} return 0; };
   S.innerHTML=COL_SEGS.map(([k,l])=>{ const n=badge(k); return `<button class="${k===colSel?"on":""}" data-cs="${k}">${l}${n?`<i class="num">${n}</i>`:""}</button>`; }).join("");
   S.querySelectorAll("[data-cs]").forEach(b=>b.onclick=()=>{ colSel=b.dataset.cs; renderColSegs(); window.scrollTo({top:0}); });
@@ -3827,7 +3827,8 @@ function renderCollec(){
   document.querySelectorAll("[data-hero]").forEach(b=>b.onclick=()=>showCard(b.dataset.hero,null));
   // défis
   c.sbcDone=c.sbcDone||{};
-  $("#cSbc").innerHTML=`<h3>🧩 Défis d'équipes <small>avec tes doublons</small></h3>${SBCS.map(x=>{ const done=!x.rep&&c.sbcDone[x.id]; const ok=!done&&sbcPick(x);
+  const dl=sbcDaysLeft();
+  $("#cSbc").innerHTML=`<h3>🧩 Défis d'équipes <small>avec tes doublons</small></h3><div class="mute" style="font-size:12px;margin:-4px 0 8px">🔄 Défis de la semaine : nouveaux défis ${dl===1?"demain (lundi)":"dans "+dl+" jours (lundi)"} · chacun faisable 1 fois par semaine</div>${sbcList().map(x=>{ const done=sbcIsDone(c,x); const ok=!done&&sbcPick(x);
     const pr=done?null:sbcProg(x), tot=pr&&pr.reduce((a,g)=>a+g.n,0), got=pr&&pr.reduce((a,g)=>a+g.have,0);
     const prog=pr?`<div style="margin-top:4px">${pr.map(g=>`<div style="font-size:12px;display:flex;justify-content:space-between;gap:6px"><span>${g.have>=g.n?"✅":"⬜"} ${g.l.replace(/^\+ ?/,"")}</span><b style="color:${g.have>=g.n?"#7ee2a0":g.have?"#ffd970":"#ff8a8a"}">${g.have}/${g.n}</b></div>${g.have?`<div class="mute" style="font-size:11px;margin:0 0 2px 18px">${Object.entries(g.used).map(([id,n])=>esc(short(BY_ID[id].name))+(n>1?" ×"+n:"")).join(", ")}</div>`:""}`).join("")}
       <div style="height:5px;border-radius:3px;background:#ffffff1a;margin-top:4px;overflow:hidden"><div style="height:100%;width:${Math.round(got/tot*100)}%;background:${got>=tot?"#7ee2a0":"#ffd970"}"></div></div></div>`:"";
@@ -4884,10 +4885,15 @@ function drawFrom(filter,w,force){
 }
 
 // ---------- Défis d'équipes (SBC) ----------
-const SBCS=[
+// Les 3 défis « répétables » restent toujours là. Les autres tournent : chaque lundi, une nouvelle
+// sélection de SBC_WEEK_N défis est tirée dans SBC_POOL (même tirage pour tout le monde), faisable 1 fois par semaine.
+const SBC_REP=[
   {id:"recyc",t:"Recyclage",req:[{n:5,f:p=>cardTier(p)==="bronze",l:"5 Communes"}],r:{card:"silver"},rep:true},
   {id:"montee",t:"Montée en gamme",req:[{n:4,f:p=>cardTier(p)==="silver",l:"4 Rares"}],r:{card:"gold"},rep:true},
   {id:"elite",t:"Élite",req:[{n:4,f:p=>cardTier(p)==="gold",l:"4 Épiques"}],r:{card:"icon"},rep:true},
+];
+const isMid=p=>["MDC","MC","MOC"].includes(p.pos[0]), isWing=p=>["AG","AD"].includes(p.pos[0]);
+const SBC_POOL=[
   {id:"aulas",t:"L'ère Aulas",req:[{n:4,f:p=>p.year>=2000&&p.year<=2008,l:"4 joueurs arrivés entre 2000 et 2008"}],r:{pack:"or"}},
   {id:"bresil",t:"Samba lyonnaise",req:[{n:3,f:p=>NAT[p.id]==="BR",l:"3 Brésiliens"}],r:{coins:600}},
   {id:"jeunes",t:"Génération actuelle",req:[{n:3,f:p=>CURRENT.has(p.id),l:"3 joueurs de l'effectif actuel"}],r:{pack:"bronze",n:2}},
@@ -4895,7 +4901,34 @@ const SBCS=[
   {id:"mur",t:"Le mur lyonnais",req:[{n:3,f:p=>isDef(p),l:"3 défenseurs"},{n:1,f:p=>isDef(p)&&["gold","icon","myth"].includes(cardTier(p)),l:"+ 1 défenseur Épique ou mieux"}],r:{pack:"or"}},
   {id:"banc",t:"Le banc",req:[{n:2,f:p=>p.pos[0]==="COACH",l:"2 entraîneurs"}],r:{coins:400}},
   {id:"septuple",t:"Légende du septuplé",req:[{n:1,f:p=>cardTier(p)==="icon",l:"1 Légendaire"},{n:2,f:p=>cardTier(p)==="gold",l:"+ 2 Épiques"}],r:{pack:"legende"}},
+  {id:"gants",t:"Les derniers remparts",req:[{n:2,f:p=>p.pos[0]==="GB",l:"2 gardiens"}],r:{coins:450}},
+  {id:"buteurs",t:"Renards des surfaces",req:[{n:3,f:p=>p.pos[0]==="BU",l:"3 avant-centres"}],r:{pack:"or"}},
+  {id:"ailes",t:"Ça déborde",req:[{n:3,f:p=>isWing(p),l:"3 ailiers"}],r:{coins:500}},
+  {id:"entrejeu",t:"Maîtres de l'entrejeu",req:[{n:4,f:p=>isMid(p),l:"4 milieux"}],r:{pack:"bronze",n:2}},
+  {id:"bleus",t:"Made in France",req:[{n:5,f:p=>NAT[p.id]==="FR",l:"5 Français"}],r:{coins:550}},
+  {id:"monde",t:"Tour du monde",req:[{n:4,f:p=>NAT[p.id]&&NAT[p.id]!=="FR",l:"4 joueurs étrangers"}],r:{coins:550}},
+  {id:"annees10",t:"Les années 2010",req:[{n:4,f:p=>p.year>=2010&&p.year<=2019,l:"4 joueurs arrivés entre 2010 et 2019"}],r:{pack:"or"}},
+  {id:"lusitanos",t:"Saveurs du Sud",req:[{n:2,f:p=>["PT","ES","IT","AR"].includes(NAT[p.id]),l:"2 Portugais, Espagnols, Italiens ou Argentins"}],r:{coins:450}},
+  {id:"lourds",t:"Gros calibres",req:[{n:2,f:p=>p.pos[0]!=="COACH"&&p.ovr>=84,l:"2 joueurs notés 84+"}],r:{pack:"or",n:2}},
+  {id:"colonne",t:"Colonne vertébrale",req:[{n:1,f:p=>p.pos[0]==="GB",l:"1 gardien"},{n:1,f:p=>p.pos[0]==="DC",l:"+ 1 défenseur central"},{n:1,f:p=>isMid(p),l:"+ 1 milieu"},{n:1,f:p=>p.pos[0]==="BU",l:"+ 1 avant-centre"}],r:{coins:700}},
+  {id:"pepites",t:"Pépites du centre",req:[{n:3,f:p=>p.year>=2015&&cardTier(p)!=="bronze",l:"3 joueurs arrivés depuis 2015, Rares ou mieux"}],r:{pack:"or"}},
 ];
+const SBC_WEEK_N=6;
+// clé de semaine = date du lundi (heure locale)
+function sbcWeek(){ const d=new Date(); d.setHours(12,0,0,0); d.setDate(d.getDate()-((d.getDay()+6)%7)); return d.toLocaleDateString("fr-CA"); }
+function sbcDaysLeft(){ const d=new Date(); return 7-((d.getDay()+6)%7); }
+let _sbcWkCache=null;
+function sbcWeekly(){ const wk=sbcWeek(); if(_sbcWkCache&&_sbcWkCache.wk===wk) return _sbcWkCache.list;
+  let h=0; for(const ch of "sbc"+wk) h=(h*31+ch.charCodeAt(0))>>>0;
+  const rnd=()=>{ h=(h*1664525+1013904223)>>>0; return h/4294967296; };
+  const arr=SBC_POOL.slice(); for(let i=arr.length-1;i>0;i--){ const j=Math.floor(rnd()*(i+1)); [arr[i],arr[j]]=[arr[j],arr[i]]; }
+  // un seul défi à Pack Légende max par semaine
+  const list=[]; let leg=0; for(const x of arr){ if(list.length>=SBC_WEEK_N) break; if(x.r.pack==="legende"){ if(leg) continue; leg++; } list.push(x); }
+  _sbcWkCache={wk,list}; return list; }
+const sbcList=()=>[...SBC_REP,...sbcWeekly()];
+// défi déjà fait cette semaine ?
+function sbcIsDone(c,x){ if(x.rep) return false; const w=c.sbcWk; return !!(w&&w.wk===sbcWeek()&&w.done&&w.done[x.id]); }
+const SBCS=[...SBC_REP,...SBC_POOL];
 // progression : combien de doublons en stock pour chaque condition (même logique que sbcPick)
 function sbcProg(s){ const avail=Object.fromEntries(dupesOf(me).map(x=>[x.id,x.n]));
   return s.req.map(g=>{ let have=0; const used={}; Object.keys(avail).filter(id=>avail[id]>0&&g.f(BY_ID[id])).sort((a,b)=>TPTS[cardTier(BY_ID[a])]-TPTS[cardTier(BY_ID[b])]||BY_ID[a].ovr-BY_ID[b].ovr)
@@ -4910,8 +4943,9 @@ function sbcPick(s){
 }
 function doSbc(id){
   const s=SBCS.find(x=>x.id===id); const pick=sbcPick(s); if(!pick){ toast("Tu n'as pas assez de doublons pour ce défi",true); return; }
-  openModal(`Défi « ${s.t} » : tu donnes ${listTxt(pick)}`,null,[["Valider le défi",()=>{ const c=W(); for(const [pid,n] of Object.entries(pick)) c.coll[pid]-=n;
-    c.sbcDone=c.sbcDone||{}; c.sbcDone[id]=(c.sbcDone[id]||0)+1; track("sbc"); grant(s.r,`Défi « ${s.t} » réussi`); post(`🧩 ${NAMES[me]} a réussi le défi « ${s.t} »`); renderLigue(); renderCollec(); }],["Annuler",null,true]]);
+  openModal(`Défi « ${s.t} » : tu donnes ${listTxt(pick)}`,null,[["Valider le défi",()=>{ const c=W();
+    if(!s.rep&&sbcIsDone(c,s)){ toast("Défi déjà réussi cette semaine",true); return; } for(const [pid,n] of Object.entries(pick)) c.coll[pid]-=n;
+    c.sbcDone=c.sbcDone||{}; c.sbcDone[id]=(c.sbcDone[id]||0)+1; if(!s.rep){ const wk=sbcWeek(); if(!c.sbcWk||c.sbcWk.wk!==wk) c.sbcWk={wk,done:{}}; c.sbcWk.done[id]=1; } track("sbc"); grant(s.r,`Défi « ${s.t} » réussi`); post(`🧩 ${NAMES[me]} a réussi le défi « ${s.t} »`); renderLigue(); renderCollec(); }],["Annuler",null,true]]);
 }
 
 // ---------- Récompenses d'album ----------
@@ -7430,7 +7464,7 @@ function cgTeaser(){ const M=$("#cardModal"); M.innerHTML=`<div class="cm-box" s
   <button class="btn" id="cgTzX" style="margin-top:10px">J'ai hâte !</button></div>`; M.classList.add("open"); $("#cgTzX").onclick=()=>M.classList.remove("open"); M.onclick=e=>{ if(e.target===M) M.classList.remove("open"); }; cgCdTick(); }
 function openCards(from){ if(!cgLive()){ cgTeaser(); return; } cgBack=from==="online"?"online":"solo"; NAV_OF.cards=cgBack==="online"?"nOnline":"nSolo"; if(!(cgCur&&cgSel==="game")) cgSel=null; setMode("cards"); }
 
-const APP_V="2026-12-03c"; // affichage seulement : la détection des mises à jour est automatique
+const APP_V="2026-12-09a"; // affichage seulement : la détection des mises à jour est automatique
 let updShown=false, lastUpdCheck=0, pageTag=null;
 // Demande seulement l'en-tête de la page (requête HEAD, quelques octets) : si GitHub a publié une nouvelle
 // version, son ETag / date de modification change. Rien à mettre à jour à la main.
