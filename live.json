@@ -1,5 +1,5 @@
 {
-  "updated": "08/12/2026",
+  "updated": "09/12/2026",
   "matches": "OL 1-3 Monaco (29/11, L1, but de Nakamura), Troyes 1-2 OL (06/12, L1, buts de Gomes Rodriguez et Himbert) — notes Maxifoot",
   "rules": "Blessé -3 à -6 selon la durée, suspendu -2 ; moyenne des 2 derniers matchs : >=7.5 +3, >=7 +2, >=6.5 +1, <=4 -2, <=5 -1",
   "players": {
@@ -31,7 +31,7 @@
     "lois-openda": {
       "st": "inj",
       "mod": -3,
-      "note": "Douleurs et petite inflammation au péroné, forfait à Troyes ; retour pas imminent"
+      "note": "Inflammation au péroné, forfait à Troyes et incertain contre l'USG ; retour pas imminent"
     },
     "noah-nartey": {
       "st": "down",
@@ -72,6 +72,11 @@
       "st": "down",
       "mod": -1,
       "note": "3/10 contre Monaco, 6/10 à Troyes"
+    },
+    "alejandro-rodriguez": {
+      "st": "inj",
+      "mod": -4,
+      "note": "Lésion à la cuisse à Troyes, forfait contre l'USG, l'OM et Nancy ; retour attendu après la trêve"
     }
   },
   "fixtures": [
@@ -144,8 +149,88 @@
       "score": null
     }
   ],
-  "newsUpdated": "08/12/2026",
+  "newsUpdated": "09/12/2026",
   "news": [
+    {
+      "d": "2026-12-09T08:05",
+      "tag": "club",
+      "t": "Matthieu Louis-Jean devant la commission de discipline",
+      "s": "Le directeur sportif lyonnais est convoqué ce mercredi par la LFP pour ses propos sur le but refusé contre Monaco ; il risque une amende, voire une suspension.",
+      "src": "LyonFoot",
+      "url": "https://www.lyonfoot.com/article/15055/ol-que-risque-matthieu-louis-jean-devant-la-commission-ce-mercredi"
+    },
+    {
+      "d": "2026-12-09T07:10",
+      "tag": "match",
+      "t": "Un arbitre slovène pour OL-Union Saint-Gilloise",
+      "s": "Martin Matoša, 31 ans, dirigera le match de Ligue Europa jeudi à 21h au Groupama Stadium.",
+      "src": "LyonFoot",
+      "url": "https://www.lyonfoot.com/article/15113/ol-union-saint-gilloise-martin-mato-a-jeune-arbitre-slovene-au-sifflet"
+    },
+    {
+      "d": "2026-12-08T19:25",
+      "tag": "infirmerie",
+      "t": "Coup dur pour l'attaque avant l'OM",
+      "s": "Touché à la cuisse à Troyes, Alejandro Gomes Rodriguez ne devrait pas rejouer avant la trêve et manquera l'USG, l'OM et Nancy.",
+      "src": "But! Football Club",
+      "url": "https://www.butfootballclub.fr/1720093-ol-un-nouveau-coup-dur-frappe-lattaque-avant-le-choc-contre-lom/"
+    },
+    {
+      "d": "2026-12-08T19:13",
+      "tag": "infirmerie",
+      "t": "Fin d'année pour Gomes Rodriguez",
+      "s": "Le buteur de Troyes souffre d'une blessure à la cuisse ; selon L'Équipe, son retour est prévu en 2027.",
+      "src": "Foot Mercato",
+      "url": "https://www.footmercato.net/a5643300978575224461-ol-fin-dannee-pour-alejandro-gomes-rodriguez"
+    },
+    {
+      "d": "2026-12-08T18:20",
+      "tag": "joueurs",
+      "t": "La meilleure défense lyonnaise depuis 2020-2021",
+      "s": "Avec 13 buts encaissés en 13 journées, l'OL signe sa meilleure entame défensive depuis cinq ans, et seulement quatre buts concédés en quatre matchs sous Vicens.",
+      "src": "Olympique-et-Lyonnais",
+      "url": "https://www.olympique-et-lyonnais.com/ol-le-meilleur-debut-de-saison-defensif-en-ligue-1-depuis-2020-2021,416308.html"
+    },
+    {
+      "d": "2026-12-08T16:00",
+      "tag": "match",
+      "t": "Ligue Europa : quel total pour le top 8 ?",
+      "s": "14e avec 8 points, à deux longueurs du 8e, l'OL doit au moins prendre six points sur ses trois derniers matchs, sans garantie de qualification directe.",
+      "src": "Olympique-et-Lyonnais",
+      "url": "https://www.olympique-et-lyonnais.com/ol-ligue-europa-combien-de-points-faut-il-pour-etre-dans-le-top-8,416425.html"
+    },
+    {
+      "d": "2026-12-08T15:10",
+      "tag": "club",
+      "t": "28 000 billets vendus pour la venue de l'USG",
+      "s": "À deux jours du match, le club espère faire mieux que la faible affluence de la réception de Lillestrøm.",
+      "src": "Olympique-et-Lyonnais",
+      "url": "https://www.olympique-et-lyonnais.com/ol-union-saint-gilloise-28-000-billets-ecoules-a-48-heures-du-match,416414.html"
+    },
+    {
+      "d": "2026-12-08T11:40",
+      "tag": "match",
+      "t": "Genesio de retour à Décines avec l'OM",
+      "s": "L'ancien coach lyonnais, désormais à Marseille, retrouve le Groupama Stadium dimanche ; il y compte une victoire et trois défaites depuis son départ.",
+      "src": "LyonFoot",
+      "url": "https://www.lyonfoot.com/article/15096/ol-om-quand-bruno-genesio-revient-a-lyon-que-se-passe-t-il"
+    },
+    {
+      "d": "2026-12-08T10:10",
+      "tag": "academie",
+      "t": "Partenariat entre l'OL et Bourg-en-Bresse Péronnas",
+      "s": "Après Annemasse, le club noue un nouveau lien avec le FBBP01 : échanges d'éducateurs et séances pour les jeunes Gones.",
+      "src": "Olympique-et-Lyonnais",
+      "url": "https://www.olympique-et-lyonnais.com/lol-et-bourg-en-bresse-peronnas-deviennent-partenaires,416360.html"
+    },
+    {
+      "d": "2026-12-08T08:40",
+      "tag": "joueurs",
+      "t": "Khalis Merah, pièce maîtresse au milieu ?",
+      "s": "Replacé dans l'entrejeu contre Lillestrøm et Troyes, le jeune Gone y a brillé techniquement, mais les blessures en attaque pourraient pousser Vicens à le déplacer.",
+      "src": "Olympique-et-Lyonnais",
+      "url": "https://www.olympique-et-lyonnais.com/ol-khalis-merah-indispensable-au-milieu,416343.html"
+    },
     {
       "d": "2026-12-08T06:46",
       "tag": "match",
@@ -305,86 +390,6 @@
       "s": "Le club voit progresser le nombre de ses abonnés en France, alors que les audiences du championnat sont en recul.",
       "src": "Olympique-et-Lyonnais",
       "url": "https://www.olympique-et-lyonnais.com/ol-plus-de-francais-abonnes-mais-une-ligue-1-moins-regardee,416150.html"
-    },
-    {
-      "d": "2026-12-05T17:30",
-      "tag": "academie",
-      "t": "Un Gone appelé en équipe de France U15",
-      "s": "Un jeune de l'Académie lyonnaise rejoindra les Bleuets U15 lors du rassemblement de mi-décembre.",
-      "src": "Olympique-et-Lyonnais",
-      "url": "https://www.olympique-et-lyonnais.com/ol-academie-un-gone-avec-lequipe-de-france-u15-mi-decembre,416129.html"
-    },
-    {
-      "d": "2026-12-05T16:00",
-      "tag": "joueurs",
-      "t": "Niakhaté face à un calendrier surchargé",
-      "s": "Le défenseur sénégalais enchaîne les matchs avec l'OL et sa sélection, et la question de sa gestion se pose.",
-      "src": "Olympique-et-Lyonnais",
-      "url": "https://www.olympique-et-lyonnais.com/ol-moussa-niakhate-face-a-la-surcharge-du-calendrier,416011.html"
-    },
-    {
-      "d": "2026-12-05T15:10",
-      "tag": "match",
-      "t": "L'Union Saint-Gilloise, prochain adversaire en C3, ne s'arrête plus",
-      "s": "Avant de venir à Décines jeudi, le club belge prolonge sa série de bons résultats en championnat.",
-      "src": "Olympique-et-Lyonnais",
-      "url": "https://www.olympique-et-lyonnais.com/futur-adversaire-de-lol-lunion-saint-gilloise-poursuit-sa-folle-serie,416112.html"
-    },
-    {
-      "d": "2026-12-05T14:20",
-      "tag": "joueurs",
-      "t": "Nartey ravi d'avoir retrouvé Bidstrup à Lyon",
-      "s": "Le jeune milieu danois se réjouit de la présence de son compatriote dans le vestiaire lyonnais.",
-      "src": "Olympique-et-Lyonnais",
-      "url": "https://www.olympique-et-lyonnais.com/ol-noah-nartey-heureux-de-larrivee-de-mads-bidstrup,416106.html"
-    },
-    {
-      "d": "2026-12-05T12:40",
-      "tag": "feminines",
-      "t": "Brand et Paralluelo brillent avec leur sélection",
-      "s": "Les deux attaquantes d'OL Lyonnes ont signé de larges victoires avec l'Allemagne et l'Espagne.",
-      "src": "Olympique-et-Lyonnais",
-      "url": "https://www.olympique-et-lyonnais.com/ol-lyonnes-de-larges-succes-pour-jule-brand-allemagne-et-salma-paralluelo-espagne,416097.html"
-    },
-    {
-      "d": "2026-12-05T10:10",
-      "tag": "club",
-      "t": "Kang et Gerlinger à l'ouverture de la Fête des Lumières",
-      "s": "La propriétaire et le directeur général de l'OL étaient présents pour le lancement de la Fête des Lumières.",
-      "src": "Olympique-et-Lyonnais",
-      "url": "https://www.olympique-et-lyonnais.com/ol-michele-kang-et-michael-gerlinger-ont-assiste-au-lancement-de-la-fete-des-lumieres,416088.html"
-    },
-    {
-      "d": "2026-12-05T08:06",
-      "tag": "infirmerie",
-      "t": "Openda et Bidstrup forfaits à Troyes",
-      "s": "La guérison du péroné d'Openda avance moins vite que prévu et Bidstrup souffre toujours du pied : les deux manqueront le déplacement dans l'Aube, comme cinq autres Lyonnais.",
-      "src": "Befoot",
-      "url": "https://www.befoot.net/ol-lois-openda-inquietude-troyes/"
-    },
-    {
-      "d": "2026-12-04T17:45",
-      "tag": "match",
-      "t": "Vicens se méfie des centres troyens",
-      "s": "Avant la 13e journée, l'entraîneur lyonnais met en garde contre les nombreux centres et les projections des milieux de l'ESTAC, et réclame un pressing plus efficace pour réagir après Monaco.",
-      "src": "Olympique-et-Lyonnais",
-      "url": "https://www.olympique-et-lyonnais.com/ol-carlos-vicens-troyes,416046.html"
-    },
-    {
-      "d": "2026-12-04T17:00",
-      "tag": "infirmerie",
-      "t": "Mata espéré pour la Coupe de France contre Nancy",
-      "s": "Forfait à Troyes, le latéral angolais pourrait faire son retour pour le 32e de finale contre Nancy le 20 décembre.",
-      "src": "Olympique-et-Lyonnais",
-      "url": "https://www.olympique-et-lyonnais.com/clinton-mata-espere-en-coupe-de-france-pour-ol-nancy,416052.html"
-    },
-    {
-      "d": "2026-12-04T13:35",
-      "tag": "feminines",
-      "t": "OL Lyonnes - Fleury déplacé au GOLTC",
-      "s": "Le match du 19 décembre ne se jouera pas au Parc OL afin de préserver la pelouse, dans un calendrier chargé entre Ligue des champions et Coupe de France.",
-      "src": "Olympique-et-Lyonnais",
-      "url": "https://www.olympique-et-lyonnais.com/ol-lyonnes-fleury-ne-se-jouera-pas-au-parc-ol-le-19-decembre,415999.html"
     }
   ],
   "table": {
