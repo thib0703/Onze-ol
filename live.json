@@ -130,7 +130,10 @@
       "home": "OL",
       "away": "Union Saint-Gilloise",
       "comp": "Ligue Europa · J6",
-      "score": null
+      "score": [
+        2,
+        2
+      ]
     },
     {
       "id": "2026-12-13-ol-marseille",
@@ -151,6 +154,30 @@
   ],
   "newsUpdated": "10/12/2026",
   "news": [
+    {
+      "d": "2026-12-10T23:05",
+      "tag": "match",
+      "t": "L'OL rejoint à la 83e par l'Union Saint-Gilloise (2-2)",
+      "s": "Menés après une erreur de relance, les Lyonnais ont renversé la situation grâce aux têtes de Boudache et Tolisso, avant qu'une frappe lointaine de Sylla ne prive le Groupama Stadium de la victoire.",
+      "src": "LyonFoot",
+      "url": "https://www.lyonfoot.com/article/15114/ol-une-frappe-venue-de-nulle-part-prive-lyon-de-la-victoire-avant-l-olympico-2-2"
+    },
+    {
+      "d": "2026-12-10T23:00",
+      "tag": "match",
+      "t": "Kaïl Boudache, premier but et passe décisive",
+      "s": "Le jeune attaquant a égalisé de la tête sur un centre d'Abner pour son premier but avec l'OL, puis a servi Tolisso sur corner pour le 2-1.",
+      "src": "Olympique-et-Lyonnais",
+      "url": "https://www.olympique-et-lyonnais.com/lol-bute-sur-lunion-saint-gilloise-et-navance-pas-en-ligue-europa,416687.html"
+    },
+    {
+      "d": "2026-12-10T22:55",
+      "tag": "match",
+      "t": "La qualification européenne devra attendre",
+      "s": "Ce nul frustrant laisse l'OL dans le top 24 mais loin du top 8, et prolonge sa série sans victoire à trois jours de l'Olympico face à Marseille.",
+      "src": "Made in Foot (Ouest-France)",
+      "url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-europa-les-notes-de-ol-union-saint-gilloise-repris-dans-les-dernieres-minutes-lyon-peut-s-en-vouloir-mais-reste-installe-dans-le-top-24-548743.html"
+    },
     {
       "d": "2026-12-10T08:45",
       "tag": "match",
