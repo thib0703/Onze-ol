@@ -1,5 +1,5 @@
 {
-  "updated": "09/12/2026",
+  "updated": "10/12/2026",
   "matches": "OL 1-3 Monaco (29/11, L1, but de Nakamura), Troyes 1-2 OL (06/12, L1, buts de Gomes Rodriguez et Himbert) — notes Maxifoot",
   "rules": "Blessé -3 à -6 selon la durée, suspendu -2 ; moyenne des 2 derniers matchs : >=7.5 +3, >=7 +2, >=6.5 +1, <=4 -2, <=5 -1",
   "players": {
@@ -16,22 +16,22 @@
     "clinton-mata": {
       "st": "inj",
       "mod": -3,
-      "note": "Touché musculairement, forfait à Troyes ; espéré pour OL-Nancy (20/12)"
+      "note": "Touché musculairement, forfait contre l'USG ; retour sans date précise"
     },
     "mads-bidstrup": {
       "st": "inj",
       "mod": -4,
-      "note": "Inflammation persistante au pied, forfait à Troyes ; « a besoin de temps » selon Vicens"
+      "note": "Inflammation persistante au pied, ne s'entraîne pas avec le groupe ; forfait contre l'USG, pas de date de retour"
     },
     "julien-duranville": {
       "st": "inj",
       "mod": -3,
-      "note": "Gêne depuis Lillestrøm, toujours absent de l'entraînement, forfait à Troyes"
+      "note": "Gêne depuis Lillestrøm, ne s'entraîne pas avec le groupe ; forfait contre l'USG, pas de date de retour"
     },
     "lois-openda": {
       "st": "inj",
       "mod": -3,
-      "note": "Inflammation au péroné, forfait à Troyes et incertain contre l'USG ; retour pas imminent"
+      "note": "Inflammation au péroné, toujours absent de l'entraînement collectif ; forfait contre l'USG et très incertain contre l'OM"
     },
     "noah-nartey": {
       "st": "down",
@@ -149,15 +149,55 @@
       "score": null
     }
   ],
-  "newsUpdated": "09/12/2026",
+  "newsUpdated": "10/12/2026",
   "news": [
     {
-      "d": "2026-12-09T08:05",
+      "d": "2026-12-10T08:45",
+      "tag": "match",
+      "t": "Un banc très jeune face à l'Union Saint-Gilloise",
+      "s": "Privé de nombreux cadres, Carlos Vicens devra composer ce jeudi soir avec des remplaçants presque tous âgés d'une vingtaine d'années, Kluivert faisant figure d'ancien à 25 ans.",
+      "src": "Olympique-et-Lyonnais",
+      "url": "https://www.olympique-et-lyonnais.com/ol-union-saint-gilloise-des-cartouches-en-moins-et-un-banc-classe-biberon,416628.html"
+    },
+    {
+      "d": "2026-12-09T21:32",
       "tag": "club",
-      "t": "Matthieu Louis-Jean devant la commission de discipline",
-      "s": "Le directeur sportif lyonnais est convoqué ce mercredi par la LFP pour ses propos sur le but refusé contre Monaco ; il risque une amende, voire une suspension.",
+      "t": "Quatre matchs de suspension pour Matthieu Louis-Jean",
+      "s": "La commission de discipline de la LFP sanctionne le directeur sportif pour ses propos sur l'arbitrage d'OL-Monaco : quatre matchs (dont deux par révocation d'un sursis) et 3 000 euros d'amende.",
+      "src": "Foot01",
+      "url": "https://www.foot01.com/ol/ol-matthieu-louis-jean-suspendu-4-matchs-avec-une-amende-en-plus"
+    },
+    {
+      "d": "2026-12-09T21:09",
+      "tag": "infirmerie",
+      "t": "Huit forfaits, deux jeunes appelés pour l'Europe",
+      "s": "Avec huit absents contre l'USG, le latéral Angel Garcia (18 ans) et le milieu offensif Tiago Gonçalves (19 ans) intègrent le groupe pour la Ligue Europa.",
+      "src": "But! Football Club",
+      "url": "https://www.butfootballclub.fr/1720387-ol-huit-forfaits-deux-jeunes-europeen/"
+    },
+    {
+      "d": "2026-12-09T18:58",
+      "tag": "mercato",
+      "t": "Vicens espère un renfort offensif cet hiver",
+      "s": "En conférence de presse, l'entraîneur a confirmé que la cellule de recrutement travaille sur des renforts pour janvier, avec un attaquant en priorité, dans un cadre financier contraint.",
+      "src": "Foot Sur 7",
+      "url": "https://www.foot-sur7.fr/800027-mercato-ol-carlos-vicens-fait-sa-demande-pour-lhiver"
+    },
+    {
+      "d": "2026-12-09T18:52",
+      "tag": "infirmerie",
+      "t": "Openda très incertain pour l'Olympico",
+      "s": "Loïs Openda ne s'entraîne toujours pas avec le groupe, tout comme Duranville et Bidstrup ; Gomes Rodriguez est forfait jusqu'à la trêve.",
       "src": "LyonFoot",
-      "url": "https://www.lyonfoot.com/article/15055/ol-que-risque-matthieu-louis-jean-devant-la-commission-ce-mercredi"
+      "url": "https://www.lyonfoot.com/article/15122/ol-union-saint-gilloise-gomes-rodriguez-out-jusqu-a-la-treve-openda-incertain-pour-l-om"
+    },
+    {
+      "d": "2026-12-09T08:40",
+      "tag": "club",
+      "t": "beIN Sports récupère la Ligue 1 à partir de 2027",
+      "s": "Le diffuseur qatari a remporté les droits du championnat pour le cycle 2027-2032 avec une offre moyenne d'environ 300 millions d'euros par saison.",
+      "src": "Olympique-et-Lyonnais",
+      "url": "https://www.olympique-et-lyonnais.com/ol-bein-sport-diffusera-la-ligue-1-a-partir-daout-2027,416487.html"
     },
     {
       "d": "2026-12-09T07:10",
@@ -296,14 +336,6 @@
       "url": "https://www.lyonfoot.com/article/15072/l-ol-revient-a-un-point-du-podium-et-peut-doubler-l-om-dimanche"
     },
     {
-      "d": "2026-12-07T08:45",
-      "tag": "infirmerie",
-      "t": "Gomes Rodriguez sorti à la pause par précaution ?",
-      "s": "Buteur pour sa première titularisation, le jeune attaquant a quitté Troyes à la mi-temps avec une gêne aux ischio-jambiers. Un point est prévu ce lundi pour savoir s'il pourra jouer contre l'Union et l'OM.",
-      "src": "Olympique-et-Lyonnais",
-      "url": "https://www.olympique-et-lyonnais.com/troyes-ol-1-2-une-sortie-par-precaution-pour-gomes-rodriguez,416248.html"
-    },
-    {
       "d": "2026-12-07T08:20",
       "tag": "match",
       "t": "Vicens veut que l'OL progresse malgré la victoire",
@@ -328,28 +360,12 @@
       "url": "https://dailymercato.com/news/mercato-ol-alejandro-gomes-rodriguez-remi-himbert-buteurs-troyes-attaquant-janvier"
     },
     {
-      "d": "2026-12-06T20:36",
-      "tag": "joueurs",
-      "t": "Gomes Rodriguez et Himbert, la jeunesse au pouvoir",
-      "s": "Après la défaite contre Monaco, ce sont deux attaquants de 18 ans qui ont offert la victoire à Troyes : une frappe lointaine pour l'un, une tête pour l'autre.",
-      "src": "Foot Mercato",
-      "url": "https://www.footmercato.net/a514175528654579230-ol-gomes-rodriguez-himbert-les-jeunes-ont-pris-le-pouvoir"
-    },
-    {
       "d": "2026-12-06T18:05",
       "tag": "match",
       "t": "Vicens savoure les trois points mais regrette la fin de match",
       "s": "L'entraîneur lyonnais aurait voulu mieux gérer la seconde période après le 2-0. Il retient surtout une victoire précieuse après deux contre-performances à domicile, avec un 4-3-3 et deux jeunes attaquants titulaires.",
       "src": "Olympique-et-Lyonnais",
       "url": "https://www.olympique-et-lyonnais.com/troyes-ol-1-2-carlos-vicens-pas-content-de-la-fin-de-match,416220.html"
-    },
-    {
-      "d": "2026-12-06T16:59",
-      "tag": "match",
-      "t": "Troyes-OL : Greif et Tolisso parmi les tops",
-      "s": "Le gardien slovaque a sauvé la victoire en fin de match et Tolisso a délivré la passe du premier but. Nuamah, irrégulier et averti, fait partie des déceptions.",
-      "src": "But! Football Club",
-      "url": "https://www.butfootballclub.fr/1719483-troyes-ol-1-2-lyon-se-reprend-et-grimpe-sur-le-podium-les-tops-et-flops/"
     },
     {
       "d": "2026-12-06T16:55",
@@ -374,22 +390,6 @@
       "s": "Plusieurs Lyonnaises ont validé leur billet pour la Coupe du monde 2027 avec leur sélection. Ashley Lawrence a remporté le tournoi de la CONCACAF.",
       "src": "Olympique-et-Lyonnais",
       "url": "https://www.olympique-et-lyonnais.com/ol-lyonnes-les-europeennes-au-mondial-lawrence-titree,416183.html"
-    },
-    {
-      "d": "2026-12-06T09:00",
-      "tag": "infirmerie",
-      "t": "Troyes-OL : 21 Lyonnais retenus, sans Openda ni Bidstrup",
-      "s": "Carlos Vicens part à Troyes avec un groupe de 21 joueurs. Openda et Bidstrup manquent toujours à l'appel, comme Mata, Duranville, Morton et Šulc.",
-      "src": "LyonFoot",
-      "url": "https://www.lyonfoot.com/article/15063/troyes-ol-sans-openda-ni-bidstrup-le-groupe-de-21-joueurs-retenu-par-carlos-vicens"
-    },
-    {
-      "d": "2026-12-06T07:30",
-      "tag": "club",
-      "t": "Plus d'abonnés français à l'OL, une Ligue 1 moins suivie",
-      "s": "Le club voit progresser le nombre de ses abonnés en France, alors que les audiences du championnat sont en recul.",
-      "src": "Olympique-et-Lyonnais",
-      "url": "https://www.olympique-et-lyonnais.com/ol-plus-de-francais-abonnes-mais-une-ligue-1-moins-regardee,416150.html"
     }
   ],
   "table": {
