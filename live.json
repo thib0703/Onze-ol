@@ -1,6 +1,6 @@
 {
-  "updated": "10/12/2026",
-  "matches": "OL 1-3 Monaco (29/11, L1, but de Nakamura), Troyes 1-2 OL (06/12, L1, buts de Gomes Rodriguez et Himbert) — notes Maxifoot",
+  "updated": "11/12/2026",
+  "matches": "Troyes 1-2 OL (06/12, L1, buts de Gomes Rodriguez et Himbert), OL 2-2 Union Saint-Gilloise (10/12, C3, buts de Boudache et Tolisso) — notes Maxifoot",
   "rules": "Blessé -3 à -6 selon la durée, suspendu -2 ; moyenne des 2 derniers matchs : >=7.5 +3, >=7 +2, >=6.5 +1, <=4 -2, <=5 -1",
   "players": {
     "pavel-sulc": {
@@ -21,62 +21,62 @@
     "mads-bidstrup": {
       "st": "inj",
       "mod": -4,
-      "note": "Inflammation persistante au pied, ne s'entraîne pas avec le groupe ; forfait contre l'USG, pas de date de retour"
+      "note": "Inflammation au pied, n'a pas repris l'entraînement ; pas de date de retour"
     },
     "julien-duranville": {
       "st": "inj",
       "mod": -3,
-      "note": "Gêne depuis Lillestrøm, ne s'entraîne pas avec le groupe ; forfait contre l'USG, pas de date de retour"
+      "note": "N'a pas repris l'entraînement collectif ; pas de date de retour"
     },
     "lois-openda": {
       "st": "inj",
       "mod": -3,
-      "note": "Inflammation au péroné, toujours absent de l'entraînement collectif ; forfait contre l'USG et très incertain contre l'OM"
-    },
-    "noah-nartey": {
-      "st": "down",
-      "mod": -2,
-      "note": "4/10 contre Lillestrøm, but refusé contre Monaco"
-    },
-    "kail-boudache": {
-      "st": "down",
-      "mod": -2,
-      "note": "4/10 contre Lillestrøm, entré contre Monaco"
-    },
-    "keito-nakamura": {
-      "st": "up",
-      "mod": 1,
-      "note": "7/10 et buteur contre Monaco, 6/10 et passeur à Troyes"
-    },
-    "felix-bacher": {
-      "st": "down",
-      "mod": -1,
-      "note": "3/10 contre Monaco, 6/10 à Troyes"
-    },
-    "ruben-kluivert": {
-      "st": "down",
-      "mod": -1,
-      "note": "6/10 contre Lillestrøm, 4/10 contre Monaco, absent à Troyes"
-    },
-    "zachary-athekame": {
-      "st": "down",
-      "mod": -1,
-      "note": "5/10 contre Monaco, 5/10 à Troyes"
-    },
-    "abner-vinicius": {
-      "st": "down",
-      "mod": -1,
-      "note": "5/10 contre Monaco, 5/10 à Troyes"
-    },
-    "ernest-nuamah": {
-      "st": "down",
-      "mod": -1,
-      "note": "3/10 contre Monaco, 6/10 à Troyes"
+      "note": "Inflammation au péroné, forfait contre l'USG ; retour très compromis pour l'OM selon Vicens"
     },
     "alejandro-rodriguez": {
       "st": "inj",
       "mod": -4,
-      "note": "Lésion à la cuisse à Troyes, forfait contre l'USG, l'OM et Nancy ; retour attendu après la trêve"
+      "note": "Déchirure à la cuisse à Troyes, pas de reprise collective avant janvier"
+    },
+    "kail-boudache": {
+      "st": "up",
+      "mod": 3,
+      "note": "8/10 et homme du match contre l'USG (but + passe décisive)"
+    },
+    "corentin-tolisso": {
+      "st": "up",
+      "mod": 1,
+      "note": "6,5/10 et passeur à Troyes, 6,5/10 et buteur contre l'USG"
+    },
+    "noah-nartey": {
+      "st": "up",
+      "mod": 1,
+      "note": "6,5/10 contre l'USG"
+    },
+    "dominik-greif": {
+      "st": "up",
+      "mod": 1,
+      "note": "6,5/10 à Troyes, ménagé contre l'USG"
+    },
+    "khalis-merah": {
+      "st": "up",
+      "mod": 1,
+      "note": "6,5/10 à Troyes"
+    },
+    "zachary-athekame": {
+      "st": "down",
+      "mod": -1,
+      "note": "5/10 à Troyes, 4/10 contre l'USG"
+    },
+    "ruben-kluivert": {
+      "st": "down",
+      "mod": -1,
+      "note": "5/10 contre l'USG, fébrile à la relance"
+    },
+    "nicolas-tagliafico": {
+      "st": "down",
+      "mod": -2,
+      "note": "3,5/10 contre l'USG, remplacé à la pause"
     }
   },
   "fixtures": [
@@ -152,8 +152,32 @@
       "score": null
     }
   ],
-  "newsUpdated": "10/12/2026",
+  "newsUpdated": "11/12/2026",
   "news": [
+    {
+      "d": "2026-12-11T08:22",
+      "tag": "match",
+      "t": "Qui sera frais pour l'Olympico ?",
+      "s": "Trois jours seulement séparent le nul européen de la venue de Marseille. Greif a notamment été préservé jeudi, tandis que Nakamura et Nuamah, entrés en cours de jeu, postulent pour une place de titulaire dimanche.",
+      "src": "LyonFoot",
+      "url": "https://www.lyonfoot.com/article/15145/apres-l-europe-qui-a-garde-du-jus-pour-l-olympico"
+    },
+    {
+      "d": "2026-12-11T07:15",
+      "tag": "match",
+      "t": "Vicens retient la réaction de la seconde période",
+      "s": "L'entraîneur lyonnais a regretté une première mi-temps compliquée face à l'USG mais salué le sursaut après la pause. Il a aussi rassuré sur Abner, sorti avec de simples crampes.",
+      "src": "LyonFoot",
+      "url": "https://www.lyonfoot.com/article/15144/deux-mi-temps-deux-visages-ce-que-carlos-vicens-retient-du-nul-de-l-ol"
+    },
+    {
+      "d": "2026-12-10T23:59",
+      "tag": "match",
+      "t": "Descamps : « On n'a pas été récompensés »",
+      "s": "Titulaire dans les buts, Rémy Descamps juge que le deuxième but belge était évitable et qu'un troisième but lyonnais aurait tué le match. Le top 8 reste l'objectif affiché.",
+      "src": "Ferveur Lyonnaise",
+      "url": "https://www.ferveurlyonnaise.fr/ligue-europa-j6-ol-union-saint-gilloise-2-2-boudache-descamps-vicens-les-reactions-de-la-soiree"
+    },
     {
       "d": "2026-12-10T23:05",
       "tag": "match",
@@ -171,12 +195,28 @@
       "url": "https://www.olympique-et-lyonnais.com/lol-bute-sur-lunion-saint-gilloise-et-navance-pas-en-ligue-europa,416687.html"
     },
     {
+      "d": "2026-12-10T22:58",
+      "tag": "match",
+      "t": "Les notes d'OL-USG : Boudache crève l'écran",
+      "s": "Buteur et passeur, Kaïl Boudache décroche un 8/10 et le titre d'homme du match. Descamps a réalisé six arrêts, Tagliafico a vécu une soirée difficile.",
+      "src": "Maxifoot",
+      "url": "https://www.maxifoot.fr/football/article-66829.htm"
+    },
+    {
       "d": "2026-12-10T22:55",
       "tag": "match",
       "t": "La qualification européenne devra attendre",
       "s": "Ce nul frustrant laisse l'OL dans le top 24 mais loin du top 8, et prolonge sa série sans victoire à trois jours de l'Olympico face à Marseille.",
       "src": "Made in Foot (Ouest-France)",
       "url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-europa-les-notes-de-ol-union-saint-gilloise-repris-dans-les-dernieres-minutes-lyon-peut-s-en-vouloir-mais-reste-installe-dans-le-top-24-548743.html"
+    },
+    {
+      "d": "2026-12-10T14:00",
+      "tag": "infirmerie",
+      "t": "Himbert en pointe jusqu'à Noël ?",
+      "s": "Avec Openda très incertain et Gomes Rodriguez absent jusqu'en janvier, le jeune Rémi Himbert apparaît comme la solution la plus probable en attaque d'ici la trêve.",
+      "src": "Score.fr",
+      "url": "https://www.score.fr/football/articles/ol-l-infirmerie-se-remplit-encore-avant-l-olympico-et-ouvre-une-porte-inattendue/"
     },
     {
       "d": "2026-12-10T08:45",
@@ -217,6 +257,14 @@
       "s": "Loïs Openda ne s'entraîne toujours pas avec le groupe, tout comme Duranville et Bidstrup ; Gomes Rodriguez est forfait jusqu'à la trêve.",
       "src": "LyonFoot",
       "url": "https://www.lyonfoot.com/article/15122/ol-union-saint-gilloise-gomes-rodriguez-out-jusqu-a-la-treve-openda-incertain-pour-l-om"
+    },
+    {
+      "d": "2026-12-09T13:00",
+      "tag": "feminines",
+      "t": "Les Lyonnes bouclent 2026 face à Fleury",
+      "s": "OL Lyonnes reçoit Fleury le samedi 19 décembre à 21h au Groupama OL Training Center, pour lancer la phase retour de la Première Ligue et terminer l'année.",
+      "src": "LyonFoot",
+      "url": "https://www.lyonfoot.com/article/15100/ol-lyonnes-noel-avant-l-heure-pour-la-derniere-de-2026-face-a-fleury"
     },
     {
       "d": "2026-12-09T08:40",
@@ -345,78 +393,6 @@
       "s": "Jamais depuis 1962 deux Lyonnais de moins de 19 ans n'avaient marqué lors du même match, comme ils l'ont fait à Troyes.",
       "src": "Olympique-et-Lyonnais",
       "url": "https://www.olympique-et-lyonnais.com/ol-himbert-gomes-rodriguez-un-record-de-precocite-vieux-de-plus-de-60-ans,416284.html"
-    },
-    {
-      "d": "2026-12-07T09:30",
-      "tag": "match",
-      "t": "Himbert reconnaît que l'OL « s'est fait peur » à Troyes",
-      "s": "Buteur à Troyes, Rémi Himbert admet que la réduction du score troyenne a semé le doute chez les Lyonnais. Un dernier arrêt de Greif a permis de conserver la victoire 2-1.",
-      "src": "Olympique-et-Lyonnais",
-      "url": "https://www.olympique-et-lyonnais.com/lol-sest-fait-peur-en-voyant-troyes-revenir-a-2-1,416251.html"
-    },
-    {
-      "d": "2026-12-07T09:20",
-      "tag": "match",
-      "t": "Lyon à un point du podium avant de recevoir l'OM",
-      "s": "Quatrième avec 23 points, l'OL peut dépasser Marseille en cas de victoire dimanche à Décines. Les Gones pourraient même remonter à la 2e place selon le résultat du Paris FC.",
-      "src": "LyonFoot",
-      "url": "https://www.lyonfoot.com/article/15072/l-ol-revient-a-un-point-du-podium-et-peut-doubler-l-om-dimanche"
-    },
-    {
-      "d": "2026-12-07T08:20",
-      "tag": "match",
-      "t": "Vicens veut que l'OL progresse malgré la victoire",
-      "s": "L'entraîneur estime que son équipe doit mieux garder le ballon et corriger ses erreurs, Troyes étant revenu au score en fin de match.",
-      "src": "LyonFoot",
-      "url": "https://lyonfoot.com/article/15071/on-a-beaucoup-de-choses-a-ameliorer-carlos-vicens-exige-plus-de-l-ol"
-    },
-    {
-      "d": "2026-12-07T07:30",
-      "tag": "club",
-      "t": "Disparition de Robert Nouzaret, ancien joueur formé au club",
-      "s": "L'OL rend hommage à Robert Nouzaret, passé par le club comme joueur avant une longue carrière d'entraîneur. Il s'est éteint à 83 ans.",
-      "src": "Olympique-et-Lyonnais",
-      "url": "https://www.olympique-et-lyonnais.com/lol-pleure-la-disparition-de-robert-nouzaret,416238.html"
-    },
-    {
-      "d": "2026-12-07T07:04",
-      "tag": "mercato",
-      "t": "Un avant-centre toujours à l'étude pour janvier",
-      "s": "Malgré les buts des deux attaquants de 18 ans à Troyes, la direction lyonnaise réfléchirait à recruter un numéro 9 d'expérience cet hiver, en rotation avec les jeunes, vu les absences d'Openda et de Šulc.",
-      "src": "DailyMercato",
-      "url": "https://dailymercato.com/news/mercato-ol-alejandro-gomes-rodriguez-remi-himbert-buteurs-troyes-attaquant-janvier"
-    },
-    {
-      "d": "2026-12-06T18:05",
-      "tag": "match",
-      "t": "Vicens savoure les trois points mais regrette la fin de match",
-      "s": "L'entraîneur lyonnais aurait voulu mieux gérer la seconde période après le 2-0. Il retient surtout une victoire précieuse après deux contre-performances à domicile, avec un 4-3-3 et deux jeunes attaquants titulaires.",
-      "src": "Olympique-et-Lyonnais",
-      "url": "https://www.olympique-et-lyonnais.com/troyes-ol-1-2-carlos-vicens-pas-content-de-la-fin-de-match,416220.html"
-    },
-    {
-      "d": "2026-12-06T16:55",
-      "tag": "match",
-      "t": "L'OL s'impose 2-1 à Troyes et grimpe au 4e rang",
-      "s": "Gomes Rodriguez (23e) puis Himbert (49e) ont mis Lyon à l'abri avant la réduction du score de Maronnier (71e). Les Gones ont ensuite subi la pression troyenne, tandis que le gardien Greif a évité une addition plus lourde.",
-      "src": "Olympique-et-Lyonnais",
-      "url": "https://www.olympique-et-lyonnais.com/en-souffrance-sur-la-fin-de-match-lol-gagne-sans-briller-a-troyes-1-2,416200.html"
-    },
-    {
-      "d": "2026-12-06T16:54",
-      "tag": "match",
-      "t": "Les notes de Troyes-OL : Gomes Rodriguez homme du match",
-      "s": "Maxifoot donne 7/10 au jeune buteur, devant Greif, Niakhaté, Merah, Tolisso et Himbert (6,5). Athekame et Abner sont les moins bien notés (5).",
-      "src": "Maxifoot",
-      "url": "https://www.maxifoot.fr/football/article-66778.htm"
-    },
-    {
-      "d": "2026-12-06T15:00",
-      "tag": "feminines",
-      "t": "Hegerberg qualifiée pour le Mondial, Lawrence sacrée avec le Canada",
-      "s": "Plusieurs Lyonnaises ont validé leur billet pour la Coupe du monde 2027 avec leur sélection. Ashley Lawrence a remporté le tournoi de la CONCACAF.",
-      "src": "Olympique-et-Lyonnais",
-      "url": "https://www.olympique-et-lyonnais.com/ol-lyonnes-les-europeennes-au-mondial-lawrence-titree,416183.html"
     }
   ],
   "table": {
