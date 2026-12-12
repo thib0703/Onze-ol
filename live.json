@@ -1,5 +1,5 @@
 {
-  "updated": "11/12/2026",
+  "updated": "12/12/2026",
   "matches": "Troyes 1-2 OL (06/12, L1, buts de Gomes Rodriguez et Himbert), OL 2-2 Union Saint-Gilloise (10/12, C3, buts de Boudache et Tolisso) — notes Maxifoot",
   "rules": "Blessé -3 à -6 selon la durée, suspendu -2 ; moyenne des 2 derniers matchs : >=7.5 +3, >=7 +2, >=6.5 +1, <=4 -2, <=5 -1",
   "players": {
@@ -16,7 +16,7 @@
     "clinton-mata": {
       "st": "inj",
       "mod": -3,
-      "note": "Touché musculairement, forfait contre l'USG ; retour sans date précise"
+      "note": "Blessé, absent du groupe avant l'OM ; pas de date de retour"
     },
     "mads-bidstrup": {
       "st": "inj",
@@ -30,8 +30,8 @@
     },
     "lois-openda": {
       "st": "inj",
-      "mod": -3,
-      "note": "Inflammation au péroné, forfait contre l'USG ; retour très compromis pour l'OM selon Vicens"
+      "mod": -4,
+      "note": "Fissure au péroné aggravée, forfait contre l'OM ; pas de date de retour"
     },
     "alejandro-rodriguez": {
       "st": "inj",
@@ -150,10 +150,74 @@
       "away": "Nancy",
       "comp": "Coupe de France · 32es",
       "score": null
+    },
+    {
+      "id": "2027-01-03-le-mans-ol",
+      "date": "2027-01-03T15:00:00+01:00",
+      "home": "Le Mans",
+      "away": "OL",
+      "comp": "Ligue 1 · J15",
+      "score": null
     }
   ],
-  "newsUpdated": "11/12/2026",
+  "newsUpdated": "12/12/2026",
   "news": [
+    {
+      "d": "2026-12-12T09:07",
+      "tag": "infirmerie",
+      "t": "Openda forfait pour l'Olympico",
+      "s": "Toujours gêné par sa fissure au péroné, qui s'est aggravée ces derniers jours, l'attaquant belge ne sera pas apte pour recevoir Marseille dimanche. Aucun délai de retour n'est communiqué.",
+      "src": "But! Football Club",
+      "url": "https://butfootballclub.fr/1721091-ol-om-openda-forfait-vicens"
+    },
+    {
+      "d": "2026-12-12T06:00",
+      "tag": "feminines",
+      "t": "Les Lyonnes visent une 11e victoire de rang à Nantes",
+      "s": "Invaincues et sans faute en Première Ligue, les joueuses de Giráldez se rendent à la Beaujoire samedi soir avec un groupe remanié avant la réception de Häcken en Ligue des champions.",
+      "src": "LyonFoot",
+      "url": "https://www.lyonfoot.com/article/15166/ol-lyonnes-la-meilleure-equipe-du-monde-veut-poursuivre-son-incroyable-serie-a-nantes"
+    },
+    {
+      "d": "2026-12-11T15:00",
+      "tag": "match",
+      "t": "Gouiri, l'ancien Gone à surveiller",
+      "s": "Formé à l'OL, Amine Gouiri revient à Décines avec l'OM et neuf buts en Ligue 1 au compteur. Il a déjà fait mal à Lyon sous d'autres maillots.",
+      "src": "LyonFoot",
+      "url": "https://www.lyonfoot.com/article/15149/amine-gouiri-l-ancien-gone-dont-l-ol-doit-se-mefier"
+    },
+    {
+      "d": "2026-12-11T14:20",
+      "tag": "match",
+      "t": "Højbjerg incertain côté marseillais",
+      "s": "Le milieu danois de l'OM a manqué un entraînement en milieu de semaine et sa présence dimanche au Parc OL sera tranchée après la séance de samedi.",
+      "src": "Olympique-et-Lyonnais",
+      "url": "https://www.olympique-et-lyonnais.com/ligue-1-lom-prive-dhojbjerg-contre-lol,416739.html"
+    },
+    {
+      "d": "2026-12-11T14:00",
+      "tag": "joueurs",
+      "t": "Nakamura veut être à 100 % contre l'OM",
+      "s": "Le Japonais reconnaît qu'il ne se sentait pas au mieux physiquement face à l'USG. Il espère arriver frais pour l'Olympico, une victoire pouvant relancer Lyon.",
+      "src": "LyonFoot",
+      "url": "https://www.lyonfoot.com/article/15158/je-n-avais-pas-de-bonnes-sensations-keito-nakamura-se-confie-avant-l-om"
+    },
+    {
+      "d": "2026-12-11T12:40",
+      "tag": "academie",
+      "t": "Bojan Zekovic quitte l'Académie",
+      "s": "L'attaquant de 16 ans, meilleur buteur des U17 en 2024-25, a officialisé son départ après une procédure engagée par le club pour des manquements disciplinaires répétés.",
+      "src": "Olympique-et-Lyonnais",
+      "url": "https://www.olympique-et-lyonnais.com/ol-bojan-zekovic-officialise-depart-club,416667.html"
+    },
+    {
+      "d": "2026-12-11T11:50",
+      "tag": "infirmerie",
+      "t": "Vicens n'attend aucun retour pour l'OM",
+      "s": "En conférence de presse, l'entraîneur lyonnais a indiqué ne pas avoir de bonne nouvelle sur l'infirmerie : Mata, Morton, Sulc, Gomes Rodriguez, Bidstrup, Duranville et Openda restent indisponibles ou très incertains.",
+      "src": "Olympique-et-Lyonnais",
+      "url": "https://www.olympique-et-lyonnais.com/des-retours-pour-ol-om-vicens-plus-que-pessimiste,416729.html"
+    },
     {
       "d": "2026-12-11T08:22",
       "tag": "match",
@@ -169,6 +233,14 @@
       "s": "L'entraîneur lyonnais a regretté une première mi-temps compliquée face à l'USG mais salué le sursaut après la pause. Il a aussi rassuré sur Abner, sorti avec de simples crampes.",
       "src": "LyonFoot",
       "url": "https://www.lyonfoot.com/article/15144/deux-mi-temps-deux-visages-ce-que-carlos-vicens-retient-du-nul-de-l-ol"
+    },
+    {
+      "d": "2026-12-11T00:26",
+      "tag": "match",
+      "t": "Ligue Europa : l'OL glisse au 18e rang",
+      "s": "Avec 9 points après six journées et un troisième nul de suite, Lyon pointe à trois longueurs du top 8. Restent un déplacement à Białystok puis la réception de Leverkusen en janvier.",
+      "src": "Olympique-et-Lyonnais",
+      "url": "https://www.olympique-et-lyonnais.com/ligue-europa-lol-recule-a-la-18e-place-et-voit-le-top-8-seloigner,416696.html"
     },
     {
       "d": "2026-12-10T23:59",
@@ -251,14 +323,6 @@
       "url": "https://www.foot-sur7.fr/800027-mercato-ol-carlos-vicens-fait-sa-demande-pour-lhiver"
     },
     {
-      "d": "2026-12-09T18:52",
-      "tag": "infirmerie",
-      "t": "Openda très incertain pour l'Olympico",
-      "s": "Loïs Openda ne s'entraîne toujours pas avec le groupe, tout comme Duranville et Bidstrup ; Gomes Rodriguez est forfait jusqu'à la trêve.",
-      "src": "LyonFoot",
-      "url": "https://www.lyonfoot.com/article/15122/ol-union-saint-gilloise-gomes-rodriguez-out-jusqu-a-la-treve-openda-incertain-pour-l-om"
-    },
-    {
       "d": "2026-12-09T13:00",
       "tag": "feminines",
       "t": "Les Lyonnes bouclent 2026 face à Fleury",
@@ -273,14 +337,6 @@
       "s": "Le diffuseur qatari a remporté les droits du championnat pour le cycle 2027-2032 avec une offre moyenne d'environ 300 millions d'euros par saison.",
       "src": "Olympique-et-Lyonnais",
       "url": "https://www.olympique-et-lyonnais.com/ol-bein-sport-diffusera-la-ligue-1-a-partir-daout-2027,416487.html"
-    },
-    {
-      "d": "2026-12-09T07:10",
-      "tag": "match",
-      "t": "Un arbitre slovène pour OL-Union Saint-Gilloise",
-      "s": "Martin Matoša, 31 ans, dirigera le match de Ligue Europa jeudi à 21h au Groupama Stadium.",
-      "src": "LyonFoot",
-      "url": "https://www.lyonfoot.com/article/15113/ol-union-saint-gilloise-martin-mato-a-jeune-arbitre-slovene-au-sifflet"
     },
     {
       "d": "2026-12-08T19:25",
@@ -307,36 +363,12 @@
       "url": "https://www.olympique-et-lyonnais.com/ol-le-meilleur-debut-de-saison-defensif-en-ligue-1-depuis-2020-2021,416308.html"
     },
     {
-      "d": "2026-12-08T16:00",
-      "tag": "match",
-      "t": "Ligue Europa : quel total pour le top 8 ?",
-      "s": "14e avec 8 points, à deux longueurs du 8e, l'OL doit au moins prendre six points sur ses trois derniers matchs, sans garantie de qualification directe.",
-      "src": "Olympique-et-Lyonnais",
-      "url": "https://www.olympique-et-lyonnais.com/ol-ligue-europa-combien-de-points-faut-il-pour-etre-dans-le-top-8,416425.html"
-    },
-    {
-      "d": "2026-12-08T15:10",
-      "tag": "club",
-      "t": "28 000 billets vendus pour la venue de l'USG",
-      "s": "À deux jours du match, le club espère faire mieux que la faible affluence de la réception de Lillestrøm.",
-      "src": "Olympique-et-Lyonnais",
-      "url": "https://www.olympique-et-lyonnais.com/ol-union-saint-gilloise-28-000-billets-ecoules-a-48-heures-du-match,416414.html"
-    },
-    {
       "d": "2026-12-08T11:40",
       "tag": "match",
       "t": "Genesio de retour à Décines avec l'OM",
       "s": "L'ancien coach lyonnais, désormais à Marseille, retrouve le Groupama Stadium dimanche ; il y compte une victoire et trois défaites depuis son départ.",
       "src": "LyonFoot",
       "url": "https://www.lyonfoot.com/article/15096/ol-om-quand-bruno-genesio-revient-a-lyon-que-se-passe-t-il"
-    },
-    {
-      "d": "2026-12-08T10:10",
-      "tag": "academie",
-      "t": "Partenariat entre l'OL et Bourg-en-Bresse Péronnas",
-      "s": "Après Annemasse, le club noue un nouveau lien avec le FBBP01 : échanges d'éducateurs et séances pour les jeunes Gones.",
-      "src": "Olympique-et-Lyonnais",
-      "url": "https://www.olympique-et-lyonnais.com/lol-et-bourg-en-bresse-peronnas-deviennent-partenaires,416360.html"
     },
     {
       "d": "2026-12-08T08:40",
@@ -347,36 +379,12 @@
       "url": "https://www.olympique-et-lyonnais.com/ol-khalis-merah-indispensable-au-milieu,416343.html"
     },
     {
-      "d": "2026-12-08T06:46",
-      "tag": "match",
-      "t": "L'Union Saint-Gilloise fait tourner son attaque sans perdre en efficacité",
-      "s": "Avant de venir à Décines jeudi, le club bruxellois change de duo offensif à chaque match mais marque en moyenne 2,5 buts par rencontre, avec Mofokeng comme repère principal.",
-      "src": "La DH/Les Sports+",
-      "url": "https://dhnet.be/sports/football/division-1a/union-saint-gilloise/2026/12/08/mofokeng-florucz-aquino-ou-rodriguez-comment-lunion-arrive-a-ne-pas-avoir-de-hierarchie-en-attaque-et-empiler-les-buts-malgre-tout-QSQWSRIGMVEC3JGHRFW6XEEZJM"
-    },
-    {
-      "d": "2026-12-08T06:06",
-      "tag": "match",
-      "t": "Clément Turpin désigné pour arbitrer OL-OM",
-      "s": "L'arbitre international dirigera l'Olympico de dimanche soir à Décines, dernier match de l'OL avant la trêve.",
-      "src": "LyonFoot",
-      "url": "https://www.lyonfoot.com/article/15095/ol-om-clement-turpin-au-sifflet-de-l-olympico"
-    },
-    {
       "d": "2026-12-07T17:01",
       "tag": "feminines",
       "t": "Premier contrat pro pour Yasmine Benseba",
       "s": "L'avant-centre de 16 ans, formée au club, s'engage avec OL Lyonnes pour trois saisons, jusqu'en juin 2029.",
       "src": "Olympique-et-Lyonnais",
       "url": "https://www.olympique-et-lyonnais.com/yasmine-benseba-signe-son-premier-contrat-pro-avec-ol-lyonnes,416311.html"
-    },
-    {
-      "d": "2026-12-07T16:49",
-      "tag": "club",
-      "t": "Tentative d'intrusion sur l'appli Groupama Stadium",
-      "s": "Le club a prévenu les utilisateurs de son application après avoir détecté une tentative d'accès malveillant.",
-      "src": "LyonFoot",
-      "url": "https://www.lyonfoot.com/article/15094/l-ol-alerte-des-utilisateurs-de-l-application-groupama-stadium-apres-une-tentative-d-intrusion"
     },
     {
       "d": "2026-12-07T16:00",
@@ -396,8 +404,8 @@
     }
   ],
   "table": {
-    "updated": "07/12/2026",
-    "round": "J13",
+    "updated": "12/12/2026",
+    "round": "J14 (en cours)",
     "rows": [
       {
         "t": "Paris SG",
@@ -500,6 +508,16 @@
         "bc": 11
       },
       {
+        "t": "Toulouse",
+        "pts": 18,
+        "j": 14,
+        "g": 4,
+        "n": 6,
+        "p": 4,
+        "bp": 20,
+        "bc": 20
+      },
+      {
         "t": "Lens",
         "pts": 17,
         "j": 13,
@@ -507,16 +525,6 @@
         "n": 2,
         "p": 6,
         "bp": 23,
-        "bc": 19
-      },
-      {
-        "t": "Toulouse",
-        "pts": 17,
-        "j": 13,
-        "g": 4,
-        "n": 5,
-        "p": 4,
-        "bp": 19,
         "bc": 19
       },
       {
@@ -541,13 +549,13 @@
       },
       {
         "t": "Auxerre",
-        "pts": 12,
-        "j": 13,
+        "pts": 13,
+        "j": 14,
         "g": 3,
-        "n": 3,
+        "n": 4,
         "p": 7,
-        "bp": 15,
-        "bc": 28
+        "bp": 16,
+        "bc": 29
       },
       {
         "t": "Troyes",
