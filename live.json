@@ -1,5 +1,5 @@
 {
-  "updated": "12/12/2026",
+  "updated": "13/12/2026",
   "matches": "Troyes 1-2 OL (06/12, L1, buts de Gomes Rodriguez et Himbert), OL 2-2 Union Saint-Gilloise (10/12, C3, buts de Boudache et Tolisso) — notes Maxifoot",
   "rules": "Blessé -3 à -6 selon la durée, suspendu -2 ; moyenne des 2 derniers matchs : >=7.5 +3, >=7 +2, >=6.5 +1, <=4 -2, <=5 -1",
   "players": {
@@ -160,8 +160,64 @@
       "score": null
     }
   ],
-  "newsUpdated": "12/12/2026",
+  "newsUpdated": "13/12/2026",
   "news": [
+    {
+      "d": "2026-12-12T22:55",
+      "tag": "feminines",
+      "t": "Les Lyonnes championnes d'automne après un 6-0 à Nantes",
+      "s": "Avec une équipe largement remaniée, OL Lyonnes s'impose à la Beaujoire et boucle la phase aller sur onze victoires en onze matchs. Ada Hegerberg signe un triplé en fin de rencontre et atteint les 300 buts avec le club.",
+      "src": "Olympique-et-Lyonnais",
+      "url": "https://www.olympique-et-lyonnais.com/porte-par-un-triple-dhegerberg-ol-lyonnes-finit-champion-dautomne,416875.html"
+    },
+    {
+      "d": "2026-12-12T19:01",
+      "tag": "match",
+      "t": "OL-OM : un groupe de 21 quasi inchangé",
+      "s": "Vicens reconduit le groupe de jeudi, seul Angel Garcia en sort. Openda, Bidstrup, Mata et Duranville restent à l'infirmerie.",
+      "src": "Olympique-et-Lyonnais",
+      "url": "https://www.olympique-et-lyonnais.com/ol-om-un-seul-changement-dans-le-groupe-de-vicens,416835.html"
+    },
+    {
+      "d": "2026-12-12T17:35",
+      "tag": "joueurs",
+      "t": "Hamdani vers un premier contrat pro ?",
+      "s": "Lié à l'OL par un contrat aspirant jusqu'en 2027, le jeune attaquant a découvert la Ligue 1. Matthieu Louis-Jean se montre confiant sur un accord rapide.",
+      "src": "Olympique-et-Lyonnais",
+      "url": "https://www.olympique-et-lyonnais.com/ol-adil-hamdani-premieres-minutes-saison,416778.html"
+    },
+    {
+      "d": "2026-12-12T17:07",
+      "tag": "match",
+      "t": "Tolisso veut battre Genesio, son ancien coach",
+      "s": "Le capitaine lyonnais dit garder beaucoup d'affection pour l'entraîneur marseillais mais promet une opposition totale dimanche. Il se dit prêt à dépanner à n'importe quel poste, même en pointe.",
+      "src": "Radio Scoop",
+      "url": "https://www.radioscoop.com/sport/corentin-tolisso-avant-ol-om-personne-ne-va-douter-que-j-ai-envie-de-battre-bruno-genesio-a-un-milliard-de_369662"
+    },
+    {
+      "d": "2026-12-12T15:17",
+      "tag": "match",
+      "t": "Vicens rêve de sa première victoire à Décines",
+      "s": "L'entraîneur refuse de faire du calendrier chargé une excuse et insiste sur la récupération avant l'Olympico. Son onze n'était pas encore arrêté samedi.",
+      "src": "Olympique-et-Lyonnais",
+      "url": "https://www.olympique-et-lyonnais.com/vicens-avant-ol-om-envie-de-vivre-ma-premiere-victoire-a-decines,416828.html"
+    },
+    {
+      "d": "2026-12-12T13:52",
+      "tag": "club",
+      "t": "L'OL attendu devant la DNCG le 17 décembre",
+      "s": "Le rendez-vous de mi-saison avec le gendarme financier aurait lieu jeudi prochain, en présence de Michele Kang. Un nouvel encadrement de la masse salariale semble l'issue la plus probable.",
+      "src": "Olympique-et-Lyonnais",
+      "url": "https://www.olympique-et-lyonnais.com/lol-devant-la-dncg-le-17-decembre,416820.html"
+    },
+    {
+      "d": "2026-12-12T10:15",
+      "tag": "mercato",
+      "t": "Louis-Jean : un attaquant en priorité cet hiver",
+      "s": "Le directeur sportif assure que l'OL n'est pas obligé de vendre. Avec Šulc absent jusqu'en mars, le club cherche un renfort offensif, éventuellement sous forme de prêt.",
+      "src": "Olympique-et-Lyonnais",
+      "url": "https://www.olympique-et-lyonnais.com/louis-jean-en-dit-plus-sur-le-mercato-hivernal-de-lol,416797.html"
+    },
     {
       "d": "2026-12-12T09:07",
       "tag": "infirmerie",
@@ -171,28 +227,12 @@
       "url": "https://butfootballclub.fr/1721091-ol-om-openda-forfait-vicens"
     },
     {
-      "d": "2026-12-12T06:00",
-      "tag": "feminines",
-      "t": "Les Lyonnes visent une 11e victoire de rang à Nantes",
-      "s": "Invaincues et sans faute en Première Ligue, les joueuses de Giráldez se rendent à la Beaujoire samedi soir avec un groupe remanié avant la réception de Häcken en Ligue des champions.",
-      "src": "LyonFoot",
-      "url": "https://www.lyonfoot.com/article/15166/ol-lyonnes-la-meilleure-equipe-du-monde-veut-poursuivre-son-incroyable-serie-a-nantes"
-    },
-    {
       "d": "2026-12-11T15:00",
       "tag": "match",
       "t": "Gouiri, l'ancien Gone à surveiller",
       "s": "Formé à l'OL, Amine Gouiri revient à Décines avec l'OM et neuf buts en Ligue 1 au compteur. Il a déjà fait mal à Lyon sous d'autres maillots.",
       "src": "LyonFoot",
       "url": "https://www.lyonfoot.com/article/15149/amine-gouiri-l-ancien-gone-dont-l-ol-doit-se-mefier"
-    },
-    {
-      "d": "2026-12-11T14:20",
-      "tag": "match",
-      "t": "Højbjerg incertain côté marseillais",
-      "s": "Le milieu danois de l'OM a manqué un entraînement en milieu de semaine et sa présence dimanche au Parc OL sera tranchée après la séance de samedi.",
-      "src": "Olympique-et-Lyonnais",
-      "url": "https://www.olympique-et-lyonnais.com/ligue-1-lom-prive-dhojbjerg-contre-lol,416739.html"
     },
     {
       "d": "2026-12-11T14:00",
@@ -217,14 +257,6 @@
       "s": "En conférence de presse, l'entraîneur lyonnais a indiqué ne pas avoir de bonne nouvelle sur l'infirmerie : Mata, Morton, Sulc, Gomes Rodriguez, Bidstrup, Duranville et Openda restent indisponibles ou très incertains.",
       "src": "Olympique-et-Lyonnais",
       "url": "https://www.olympique-et-lyonnais.com/des-retours-pour-ol-om-vicens-plus-que-pessimiste,416729.html"
-    },
-    {
-      "d": "2026-12-11T08:22",
-      "tag": "match",
-      "t": "Qui sera frais pour l'Olympico ?",
-      "s": "Trois jours seulement séparent le nul européen de la venue de Marseille. Greif a notamment été préservé jeudi, tandis que Nakamura et Nuamah, entrés en cours de jeu, postulent pour une place de titulaire dimanche.",
-      "src": "LyonFoot",
-      "url": "https://www.lyonfoot.com/article/15145/apres-l-europe-qui-a-garde-du-jus-pour-l-olympico"
     },
     {
       "d": "2026-12-11T07:15",
@@ -363,58 +395,26 @@
       "url": "https://www.olympique-et-lyonnais.com/ol-le-meilleur-debut-de-saison-defensif-en-ligue-1-depuis-2020-2021,416308.html"
     },
     {
-      "d": "2026-12-08T11:40",
-      "tag": "match",
-      "t": "Genesio de retour à Décines avec l'OM",
-      "s": "L'ancien coach lyonnais, désormais à Marseille, retrouve le Groupama Stadium dimanche ; il y compte une victoire et trois défaites depuis son départ.",
-      "src": "LyonFoot",
-      "url": "https://www.lyonfoot.com/article/15096/ol-om-quand-bruno-genesio-revient-a-lyon-que-se-passe-t-il"
-    },
-    {
       "d": "2026-12-08T08:40",
       "tag": "joueurs",
       "t": "Khalis Merah, pièce maîtresse au milieu ?",
       "s": "Replacé dans l'entrejeu contre Lillestrøm et Troyes, le jeune Gone y a brillé techniquement, mais les blessures en attaque pourraient pousser Vicens à le déplacer.",
       "src": "Olympique-et-Lyonnais",
       "url": "https://www.olympique-et-lyonnais.com/ol-khalis-merah-indispensable-au-milieu,416343.html"
-    },
-    {
-      "d": "2026-12-07T17:01",
-      "tag": "feminines",
-      "t": "Premier contrat pro pour Yasmine Benseba",
-      "s": "L'avant-centre de 16 ans, formée au club, s'engage avec OL Lyonnes pour trois saisons, jusqu'en juin 2029.",
-      "src": "Olympique-et-Lyonnais",
-      "url": "https://www.olympique-et-lyonnais.com/yasmine-benseba-signe-son-premier-contrat-pro-avec-ol-lyonnes,416311.html"
-    },
-    {
-      "d": "2026-12-07T16:00",
-      "tag": "joueurs",
-      "t": "Tolisso franchit la barre des 100 buts impliqués avec l'OL",
-      "s": "Sa passe pour Gomes Rodriguez à Troyes lui fait atteindre 61 buts et 39 passes décisives sous le maillot lyonnais.",
-      "src": "Olympique-et-Lyonnais",
-      "url": "https://www.olympique-et-lyonnais.com/corentin-tolisso-implique-dans-100-buts-avec-lol,416277.html"
-    },
-    {
-      "d": "2026-12-07T14:20",
-      "tag": "joueurs",
-      "t": "Himbert et Gomes Rodriguez, un record vieux de plus de 60 ans",
-      "s": "Jamais depuis 1962 deux Lyonnais de moins de 19 ans n'avaient marqué lors du même match, comme ils l'ont fait à Troyes.",
-      "src": "Olympique-et-Lyonnais",
-      "url": "https://www.olympique-et-lyonnais.com/ol-himbert-gomes-rodriguez-un-record-de-precocite-vieux-de-plus-de-60-ans,416284.html"
     }
   ],
   "table": {
-    "updated": "12/12/2026",
+    "updated": "13/12/2026",
     "round": "J14 (en cours)",
     "rows": [
       {
         "t": "Paris SG",
-        "pts": 32,
-        "j": 13,
-        "g": 10,
+        "pts": 35,
+        "j": 14,
+        "g": 11,
         "n": 2,
         "p": 1,
-        "bp": 29,
+        "bp": 31,
         "bc": 12
       },
       {
@@ -430,12 +430,12 @@
       {
         "t": "Paris FC",
         "pts": 24,
-        "j": 13,
+        "j": 14,
         "g": 7,
         "n": 3,
-        "p": 3,
+        "p": 4,
         "bp": 21,
-        "bc": 11
+        "bc": 13
       },
       {
         "t": "Lyon",
@@ -470,22 +470,32 @@
       {
         "t": "Brest",
         "pts": 21,
-        "j": 13,
+        "j": 14,
         "g": 6,
         "n": 3,
-        "p": 4,
+        "p": 5,
         "bp": 23,
-        "bc": 16
+        "bc": 17
+      },
+      {
+        "t": "Lens",
+        "pts": 20,
+        "j": 14,
+        "g": 6,
+        "n": 2,
+        "p": 6,
+        "bp": 25,
+        "bc": 20
       },
       {
         "t": "Nice",
         "pts": 20,
-        "j": 13,
+        "j": 14,
         "g": 6,
         "n": 2,
-        "p": 5,
-        "bp": 21,
-        "bc": 17
+        "p": 6,
+        "bp": 22,
+        "bc": 19
       },
       {
         "t": "Rennes",
@@ -518,34 +528,34 @@
         "bc": 20
       },
       {
-        "t": "Lens",
-        "pts": 17,
-        "j": 13,
-        "g": 5,
-        "n": 2,
-        "p": 6,
-        "bp": 23,
-        "bc": 19
-      },
-      {
         "t": "Le Mans",
         "pts": 15,
-        "j": 13,
+        "j": 14,
         "g": 3,
         "n": 6,
-        "p": 4,
+        "p": 5,
         "bp": 17,
-        "bc": 22
+        "bc": 24
+      },
+      {
+        "t": "Troyes",
+        "pts": 14,
+        "j": 14,
+        "g": 4,
+        "n": 2,
+        "p": 8,
+        "bp": 13,
+        "bc": 24
       },
       {
         "t": "Strasbourg",
         "pts": 13,
-        "j": 13,
+        "j": 14,
         "g": 4,
         "n": 1,
-        "p": 8,
+        "p": 9,
         "bp": 21,
-        "bc": 26
+        "bc": 27
       },
       {
         "t": "Auxerre",
@@ -558,33 +568,23 @@
         "bc": 29
       },
       {
-        "t": "Troyes",
+        "t": "Angers",
         "pts": 11,
-        "j": 13,
+        "j": 14,
         "g": 3,
         "n": 2,
-        "p": 8,
-        "bp": 12,
-        "bc": 24
-      },
-      {
-        "t": "Angers",
-        "pts": 8,
-        "j": 13,
-        "g": 2,
-        "n": 2,
         "p": 9,
-        "bp": 12,
+        "bp": 13,
         "bc": 30
       },
       {
         "t": "Le Havre",
-        "pts": 5,
-        "j": 13,
-        "g": 1,
+        "pts": 8,
+        "j": 14,
+        "g": 2,
         "n": 2,
         "p": 10,
-        "bp": 12,
+        "bp": 14,
         "bc": 28
       }
     ]
