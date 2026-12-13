@@ -141,7 +141,10 @@
       "home": "OL",
       "away": "Marseille",
       "comp": "Ligue 1 · J14",
-      "score": null
+      "score": [
+        1,
+        2
+      ]
     },
     {
       "id": "2026-12-19-ol-nancy",
@@ -162,6 +165,30 @@
   ],
   "newsUpdated": "13/12/2026",
   "news": [
+    {
+      "d": "2026-12-13T22:50",
+      "tag": "match",
+      "t": "L'OL cède l'Olympico face à l'OM (1-2)",
+      "s": "Malgré une large domination au Groupama Stadium, les Lyonnais s'inclinent : Amine Gouiri a marqué deux fois, dont un penalty, avant la pause, Zachary Athekame ayant brièvement remis les deux équipes à égalité.",
+      "src": "Foot Mercato",
+      "url": "https://www.footmercato.net/a4592973181489132003-ol-om-les-notes-du-match"
+    },
+    {
+      "d": "2026-12-13T22:44",
+      "tag": "match",
+      "t": "Des erreurs individuelles qui coûtent cher",
+      "s": "L'OL a eu le ballon et les occasions mais a payé ses fautes défensives, notamment une soirée compliquée de Felix Bacher face à Gouiri. Athekame a frôlé le doublé juste avant la mi-temps.",
+      "src": "Olympique-et-Lyonnais",
+      "url": "https://www.olympique-et-lyonnais.com/ol-om-1-2-le-barometre-du-match-ce-quil-faut-retenir,416913.html"
+    },
+    {
+      "d": "2026-12-13T22:40",
+      "tag": "match",
+      "t": "Lyon passe la trêve 4e, à un point du podium",
+      "s": "Boudache a trouvé le poteau en fin de match, mais les Gones n'ont pas réussi à revenir. Place maintenant à la réception de Nancy en 32es de finale de la Coupe de France.",
+      "src": "Radio Scoop",
+      "url": "https://www.radioscoop.com/sport/ol-om-1-2-les-gones-auront-pousse-jusqu-au-bout-mais-s-inclinent_369716"
+    },
     {
       "d": "2026-12-12T22:55",
       "tag": "feminines",
@@ -405,7 +432,7 @@
   ],
   "table": {
     "updated": "13/12/2026",
-    "round": "J14 (en cours)",
+    "round": "J14",
     "rows": [
       {
         "t": "Paris SG",
@@ -419,13 +446,13 @@
       },
       {
         "t": "Marseille",
-        "pts": 24,
-        "j": 13,
-        "g": 8,
+        "pts": 27,
+        "j": 14,
+        "g": 9,
         "n": 0,
         "p": 5,
-        "bp": 27,
-        "bc": 17
+        "bp": 29,
+        "bc": 18
       },
       {
         "t": "Paris FC",
@@ -440,31 +467,51 @@
       {
         "t": "Lyon",
         "pts": 23,
-        "j": 13,
+        "j": 14,
         "g": 7,
         "n": 2,
-        "p": 4,
-        "bp": 19,
-        "bc": 13
+        "p": 5,
+        "bp": 20,
+        "bc": 15
       },
       {
         "t": "Monaco",
         "pts": 23,
-        "j": 13,
+        "j": 14,
         "g": 6,
         "n": 5,
-        "p": 2,
-        "bp": 19,
-        "bc": 14
+        "p": 3,
+        "bp": 21,
+        "bc": 18
+      },
+      {
+        "t": "Rennes",
+        "pts": 23,
+        "j": 14,
+        "g": 7,
+        "n": 2,
+        "p": 5,
+        "bp": 32,
+        "bc": 30
       },
       {
         "t": "Lille",
         "pts": 22,
-        "j": 13,
+        "j": 14,
         "g": 6,
         "n": 4,
-        "p": 3,
+        "p": 4,
         "bp": 16,
+        "bc": 13
+      },
+      {
+        "t": "Lorient",
+        "pts": 22,
+        "j": 14,
+        "g": 6,
+        "n": 4,
+        "p": 4,
+        "bp": 14,
         "bc": 11
       },
       {
@@ -496,26 +543,6 @@
         "p": 6,
         "bp": 22,
         "bc": 19
-      },
-      {
-        "t": "Rennes",
-        "pts": 20,
-        "j": 13,
-        "g": 6,
-        "n": 2,
-        "p": 5,
-        "bp": 28,
-        "bc": 28
-      },
-      {
-        "t": "Lorient",
-        "pts": 19,
-        "j": 13,
-        "g": 5,
-        "n": 4,
-        "p": 4,
-        "bp": 12,
-        "bc": 11
       },
       {
         "t": "Toulouse",
