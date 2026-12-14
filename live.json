@@ -1,6 +1,6 @@
 {
-  "updated": "13/12/2026",
-  "matches": "Troyes 1-2 OL (06/12, L1, buts de Gomes Rodriguez et Himbert), OL 2-2 Union Saint-Gilloise (10/12, C3, buts de Boudache et Tolisso) — notes Maxifoot",
+  "updated": "14/12/2026",
+  "matches": "OL 2-2 Union Saint-Gilloise (10/12, C3, buts de Boudache et Tolisso), OL 1-2 Marseille (13/12, L1, but d'Athekame) — notes Maxifoot",
   "rules": "Blessé -3 à -6 selon la durée, suspendu -2 ; moyenne des 2 derniers matchs : >=7.5 +3, >=7 +2, >=6.5 +1, <=4 -2, <=5 -1",
   "players": {
     "pavel-sulc": {
@@ -41,42 +41,37 @@
     "kail-boudache": {
       "st": "up",
       "mod": 3,
-      "note": "8/10 et homme du match contre l'USG (but + passe décisive)"
-    },
-    "corentin-tolisso": {
-      "st": "up",
-      "mod": 1,
-      "note": "6,5/10 et passeur à Troyes, 6,5/10 et buteur contre l'USG"
+      "note": "8/10 et homme du match contre l'USG (but + passe), entré contre l'OM (poteau)"
     },
     "noah-nartey": {
       "st": "up",
       "mod": 1,
-      "note": "6,5/10 contre l'USG"
+      "note": "6,5/10 contre l'USG, entré en jeu contre l'OM"
     },
     "dominik-greif": {
-      "st": "up",
-      "mod": 1,
-      "note": "6,5/10 à Troyes, ménagé contre l'USG"
-    },
-    "khalis-merah": {
-      "st": "up",
-      "mod": 1,
-      "note": "6,5/10 à Troyes"
-    },
-    "zachary-athekame": {
       "st": "down",
       "mod": -1,
-      "note": "5/10 à Troyes, 4/10 contre l'USG"
+      "note": "Ménagé contre l'USG, 4,5/10 contre l'OM"
     },
     "ruben-kluivert": {
       "st": "down",
       "mod": -1,
-      "note": "5/10 contre l'USG, fébrile à la relance"
+      "note": "5/10 contre l'USG, entré en jeu contre l'OM"
     },
     "nicolas-tagliafico": {
       "st": "down",
       "mod": -2,
-      "note": "3,5/10 contre l'USG, remplacé à la pause"
+      "note": "3,5/10 contre l'USG, 3,5/10 et penalty concédé contre l'OM"
+    },
+    "remi-himbert": {
+      "st": "down",
+      "mod": -2,
+      "note": "4/10 contre l'USG, entré en fin de match contre l'OM"
+    },
+    "felix-bacher": {
+      "st": "down",
+      "mod": -1,
+      "note": "5/10 contre l'OM, en difficulté face à Gouiri"
     }
   },
   "fixtures": [
@@ -163,8 +158,24 @@
       "score": null
     }
   ],
-  "newsUpdated": "13/12/2026",
+  "newsUpdated": "14/12/2026",
   "news": [
+    {
+      "d": "2026-12-14T08:30",
+      "tag": "joueurs",
+      "t": "Merah pointe le manque de réalisme",
+      "s": "Après la défaite face à l'OM malgré 27 tirs, Khalis Merah estime que l'OL a surtout manqué de justesse devant le but et appelle le groupe à rester soudé jusqu'à la reprise en 2027.",
+      "src": "LyonFoot",
+      "url": "https://www.lyonfoot.com/article/15194/ol-om-il-nous-manque-le-dernier-geste-constate-khalis-merah"
+    },
+    {
+      "d": "2026-12-14T00:21",
+      "tag": "match",
+      "t": "Vicens garde du positif malgré la défaite",
+      "s": "L'entraîneur lyonnais salue l'envie de ses joueurs jusqu'au bout contre Marseille, tout en regrettant des buts encaissés trop facilement. Il rappelle que l'OL reste engagé dans trois compétitions.",
+      "src": "Olympique-et-Lyonnais",
+      "url": "https://www.olympique-et-lyonnais.com/vicens-apres-ol-om-1-2-je-nai-pas-vu-une-equipe-qui-a-baisse-les-bras,416920.html"
+    },
     {
       "d": "2026-12-13T22:50",
       "tag": "match",
@@ -388,46 +399,6 @@
       "s": "OL Lyonnes reçoit Fleury le samedi 19 décembre à 21h au Groupama OL Training Center, pour lancer la phase retour de la Première Ligue et terminer l'année.",
       "src": "LyonFoot",
       "url": "https://www.lyonfoot.com/article/15100/ol-lyonnes-noel-avant-l-heure-pour-la-derniere-de-2026-face-a-fleury"
-    },
-    {
-      "d": "2026-12-09T08:40",
-      "tag": "club",
-      "t": "beIN Sports récupère la Ligue 1 à partir de 2027",
-      "s": "Le diffuseur qatari a remporté les droits du championnat pour le cycle 2027-2032 avec une offre moyenne d'environ 300 millions d'euros par saison.",
-      "src": "Olympique-et-Lyonnais",
-      "url": "https://www.olympique-et-lyonnais.com/ol-bein-sport-diffusera-la-ligue-1-a-partir-daout-2027,416487.html"
-    },
-    {
-      "d": "2026-12-08T19:25",
-      "tag": "infirmerie",
-      "t": "Coup dur pour l'attaque avant l'OM",
-      "s": "Touché à la cuisse à Troyes, Alejandro Gomes Rodriguez ne devrait pas rejouer avant la trêve et manquera l'USG, l'OM et Nancy.",
-      "src": "But! Football Club",
-      "url": "https://www.butfootballclub.fr/1720093-ol-un-nouveau-coup-dur-frappe-lattaque-avant-le-choc-contre-lom/"
-    },
-    {
-      "d": "2026-12-08T19:13",
-      "tag": "infirmerie",
-      "t": "Fin d'année pour Gomes Rodriguez",
-      "s": "Le buteur de Troyes souffre d'une blessure à la cuisse ; selon L'Équipe, son retour est prévu en 2027.",
-      "src": "Foot Mercato",
-      "url": "https://www.footmercato.net/a5643300978575224461-ol-fin-dannee-pour-alejandro-gomes-rodriguez"
-    },
-    {
-      "d": "2026-12-08T18:20",
-      "tag": "joueurs",
-      "t": "La meilleure défense lyonnaise depuis 2020-2021",
-      "s": "Avec 13 buts encaissés en 13 journées, l'OL signe sa meilleure entame défensive depuis cinq ans, et seulement quatre buts concédés en quatre matchs sous Vicens.",
-      "src": "Olympique-et-Lyonnais",
-      "url": "https://www.olympique-et-lyonnais.com/ol-le-meilleur-debut-de-saison-defensif-en-ligue-1-depuis-2020-2021,416308.html"
-    },
-    {
-      "d": "2026-12-08T08:40",
-      "tag": "joueurs",
-      "t": "Khalis Merah, pièce maîtresse au milieu ?",
-      "s": "Replacé dans l'entrejeu contre Lillestrøm et Troyes, le jeune Gone y a brillé techniquement, mais les blessures en attaque pourraient pousser Vicens à le déplacer.",
-      "src": "Olympique-et-Lyonnais",
-      "url": "https://www.olympique-et-lyonnais.com/ol-khalis-merah-indispensable-au-milieu,416343.html"
     }
   ],
   "table": {
