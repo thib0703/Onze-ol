@@ -1,5 +1,5 @@
 {
-  "updated": "14/12/2026",
+  "updated": "15/12/2026",
   "matches": "OL 2-2 Union Saint-Gilloise (10/12, C3, buts de Boudache et Tolisso), OL 1-2 Marseille (13/12, L1, but d'Athekame) — notes Maxifoot",
   "rules": "Blessé -3 à -6 selon la durée, suspendu -2 ; moyenne des 2 derniers matchs : >=7.5 +3, >=7 +2, >=6.5 +1, <=4 -2, <=5 -1",
   "players": {
@@ -31,7 +31,7 @@
     "lois-openda": {
       "st": "inj",
       "mod": -4,
-      "note": "Fissure au péroné aggravée, forfait contre l'OM ; pas de date de retour"
+      "note": "Fissure au péroné aggravée, Vicens ne donne aucune date ; retour possible seulement en 2027"
     },
     "alejandro-rodriguez": {
       "st": "inj",
@@ -158,8 +158,104 @@
       "score": null
     }
   ],
-  "newsUpdated": "14/12/2026",
+  "newsUpdated": "15/12/2026",
   "news": [
+    {
+      "d": "2026-12-15T09:30",
+      "tag": "match",
+      "t": "Romain Lissorgue au sifflet pour OL-Nancy",
+      "s": "L'arbitre de 35 ans dirigera le 32e de finale de Coupe de France dimanche à 14h45 au Parc OL, sans assistance vidéo. Nancy est actuellement deuxième de Ligue 2.",
+      "src": "Olympique-et-Lyonnais",
+      "url": "https://www.olympique-et-lyonnais.com/coupe-de-france-romain-lissorgue-arbitrera-ol-nancy,416971.html"
+    },
+    {
+      "d": "2026-12-15T08:01",
+      "tag": "joueurs",
+      "t": "Tagliafico, une fin de contrat sous les sifflets",
+      "s": "Titulaire lors des deux derniers matchs, l'Argentin de 34 ans a été chahuté par une partie du public. En fin de contrat l'été prochain, il pourrait partir dès le mercato d'hiver.",
+      "src": "Olympique-et-Lyonnais",
+      "url": "https://www.olympique-et-lyonnais.com/ol-tagliafico-une-fin-daventure-qui-tourne-au-vinaigre,416986.html"
+    },
+    {
+      "d": "2026-12-15T08:00",
+      "tag": "club",
+      "t": "Feu vert pour une augmentation de capital de 80 M€",
+      "s": "Réunis en assemblée générale le 14 décembre, les actionnaires d'OL Groupe ont autorisé une levée de fonds pouvant aller jusqu'à 80 millions d'euros sur 18 mois. Le montant final sera fixé par le conseil d'administration, à trois jours du passage devant la DNCG.",
+      "src": "LyonFoot",
+      "url": "https://www.lyonfoot.com/article/15202/ol-feu-vert-pour-une-augmentation-de-capital-de-80-m"
+    },
+    {
+      "d": "2026-12-15T07:23",
+      "tag": "club",
+      "t": "Michele Kang remanie le conseil d'administration",
+      "s": "Donna-Maria Cullen, ex-dirigeante de Tottenham, et Jeff O'Brien, directeur juridique de Kynisca, font leur entrée au conseil d'OL Groupe. Le conseil compte désormais six membres, dont quatre indépendants.",
+      "src": "LyonFoot",
+      "url": "https://www.lyonfoot.com/article/15203/ol-michele-kang-remanie-le-conseil-d-administration"
+    },
+    {
+      "d": "2026-12-15T06:45",
+      "tag": "infirmerie",
+      "t": "Openda : Vicens refuse de fixer une date",
+      "s": "L'entraîneur espère revoir l'attaquant belge bientôt à l'entraînement collectif mais reste prudent. Openda, Bidstrup et Duranville pourraient ne rejouer qu'en 2027.",
+      "src": "LyonFoot",
+      "url": "https://www.lyonfoot.com/article/15201/lois-openda-bientot-de-retour-carlos-vicens-se-montre-prudent-et-encense-le-staff-medical-de-l-ol"
+    },
+    {
+      "d": "2026-12-15T06:00",
+      "tag": "feminines",
+      "t": "Les Lyonnes peuvent-elles passer devant Barcelone ?",
+      "s": "Le Progrès passe en revue les arguments d'OL Lyonnes dans la course à la première place de son groupe de Ligue des champions face au Barça.",
+      "src": "Le Progrès",
+      "url": "https://www.leprogres.fr/sport/2026/12/15/ol-lyonnes-les-raisons-d-y-croire-pour-doubler-barcelone-en-ligue-des-champions"
+    },
+    {
+      "d": "2026-12-14T18:37",
+      "tag": "club",
+      "t": "Dernier hommage à Robert Nouzaret",
+      "s": "Les obsèques de l'ancien joueur et entraîneur de l'OL, décédé début décembre à 83 ans, ont eu lieu ce lundi. Il était aussi passé par Saint-Étienne et Montpellier.",
+      "src": "Le Progrès",
+      "url": "https://www.leprogres.fr/sport/2026/12/14/le-dernier-au-revoir-a-robert-nouzaret-ancien-joueur-et-entraineur-de-l-ol-et-de-l-asse"
+    },
+    {
+      "d": "2026-12-14T17:43",
+      "tag": "mercato",
+      "t": "L'OL tente un prêt pour la pépite du Barça Abdelkarim",
+      "s": "Selon plusieurs médias, Lyon a sondé le FC Barcelone pour un prêt hivernal du jeune attaquant égyptien Hamza Abdelkarim. Deux autres clubs européens seraient aussi sur le coup.",
+      "src": "Maxifoot",
+      "url": "https://www.maxifoot.fr/barca/l-ol-sur-abdelkarim-foot-469634.htm"
+    },
+    {
+      "d": "2026-12-14T14:22",
+      "tag": "match",
+      "t": "Vicens toujours sans victoire à domicile",
+      "s": "Après la défaite contre l'OM, l'entraîneur espagnol n'a toujours pas gagné au Parc OL, un départ comparable à celui de Fabio Grosso.",
+      "src": "Maxifoot",
+      "url": "https://www.maxifoot.fr/lyon/vicens-demarre-comme-grosso-a-domicile-foot-469612.htm"
+    },
+    {
+      "d": "2026-12-14T13:48",
+      "tag": "mercato",
+      "t": "Athekame : « Je vais rester »",
+      "s": "Le latéral suisse, prêté par l'AC Milan, assure qu'il terminera la saison à Lyon et ferme la porte à un retour anticipé en Italie.",
+      "src": "Daily Mercato",
+      "url": "https://www.dailymercato.com/news/mercato-ol-zachary-athekame-je-vais-rester-finir-saison-lyon-milan"
+    },
+    {
+      "d": "2026-12-14T13:30",
+      "tag": "feminines",
+      "t": "Hegerberg atteint les 300 buts avec Lyon",
+      "s": "La Norvégienne a franchi la barre des 300 réalisations sous le maillot lyonnais et vise désormais le record historique du club.",
+      "src": "Olympique-et-Lyonnais",
+      "url": "https://www.olympique-et-lyonnais.com/ol-lyonnes-hegerberg-300-buts-et-un-record-a-aller-chercher,416955.html"
+    },
+    {
+      "d": "2026-12-14T11:24",
+      "tag": "academie",
+      "t": "Gambardella : le gardien lyonnais évacué à Pontarlier",
+      "s": "Le match des U19 de l'OL en Coupe Gambardella a été interrompu une quarantaine de minutes, le temps de transporter le gardien lyonnais à l'hôpital.",
+      "src": "Foot National",
+      "url": "https://www.foot-national.com/coupe-gambardella/coupe-gambardella-40-minutes-darret-a-pontarlier-le-gardien-de-lol-evacue-a-lhopital-969327"
+    },
     {
       "d": "2026-12-14T08:30",
       "tag": "joueurs",
@@ -167,6 +263,22 @@
       "s": "Après la défaite face à l'OM malgré 27 tirs, Khalis Merah estime que l'OL a surtout manqué de justesse devant le but et appelle le groupe à rester soudé jusqu'à la reprise en 2027.",
       "src": "LyonFoot",
       "url": "https://www.lyonfoot.com/article/15194/ol-om-il-nous-manque-le-dernier-geste-constate-khalis-merah"
+    },
+    {
+      "d": "2026-12-14T07:34",
+      "tag": "club",
+      "t": "Les pertes de l'OL réduites de 114 M€",
+      "s": "Les comptes présentés avant l'assemblée générale montrent une forte baisse des pertes, grâce notamment à une masse salariale allégée et à des plus-values sur les ventes.",
+      "src": "LyonFoot",
+      "url": "https://www.lyonfoot.com/article/15191/ol-les-pertes-financieres-chutent-de-114-millions-d-euros"
+    },
+    {
+      "d": "2026-12-14T06:59",
+      "tag": "club",
+      "t": "OL-OM : une banderole contre le prix des places",
+      "s": "Les supporters ont protesté contre la politique tarifaire du club lors de l'Olympico, joué devant moins de 50 000 spectateurs.",
+      "src": "LyonFoot",
+      "url": "https://www.lyonfoot.com/article/15190/ol-om-une-banderole-contre-les-prix-le-malaise-grandit-au-groupama-stadium"
     },
     {
       "d": "2026-12-14T00:21",
@@ -287,118 +399,6 @@
       "s": "L'attaquant de 16 ans, meilleur buteur des U17 en 2024-25, a officialisé son départ après une procédure engagée par le club pour des manquements disciplinaires répétés.",
       "src": "Olympique-et-Lyonnais",
       "url": "https://www.olympique-et-lyonnais.com/ol-bojan-zekovic-officialise-depart-club,416667.html"
-    },
-    {
-      "d": "2026-12-11T11:50",
-      "tag": "infirmerie",
-      "t": "Vicens n'attend aucun retour pour l'OM",
-      "s": "En conférence de presse, l'entraîneur lyonnais a indiqué ne pas avoir de bonne nouvelle sur l'infirmerie : Mata, Morton, Sulc, Gomes Rodriguez, Bidstrup, Duranville et Openda restent indisponibles ou très incertains.",
-      "src": "Olympique-et-Lyonnais",
-      "url": "https://www.olympique-et-lyonnais.com/des-retours-pour-ol-om-vicens-plus-que-pessimiste,416729.html"
-    },
-    {
-      "d": "2026-12-11T07:15",
-      "tag": "match",
-      "t": "Vicens retient la réaction de la seconde période",
-      "s": "L'entraîneur lyonnais a regretté une première mi-temps compliquée face à l'USG mais salué le sursaut après la pause. Il a aussi rassuré sur Abner, sorti avec de simples crampes.",
-      "src": "LyonFoot",
-      "url": "https://www.lyonfoot.com/article/15144/deux-mi-temps-deux-visages-ce-que-carlos-vicens-retient-du-nul-de-l-ol"
-    },
-    {
-      "d": "2026-12-11T00:26",
-      "tag": "match",
-      "t": "Ligue Europa : l'OL glisse au 18e rang",
-      "s": "Avec 9 points après six journées et un troisième nul de suite, Lyon pointe à trois longueurs du top 8. Restent un déplacement à Białystok puis la réception de Leverkusen en janvier.",
-      "src": "Olympique-et-Lyonnais",
-      "url": "https://www.olympique-et-lyonnais.com/ligue-europa-lol-recule-a-la-18e-place-et-voit-le-top-8-seloigner,416696.html"
-    },
-    {
-      "d": "2026-12-10T23:59",
-      "tag": "match",
-      "t": "Descamps : « On n'a pas été récompensés »",
-      "s": "Titulaire dans les buts, Rémy Descamps juge que le deuxième but belge était évitable et qu'un troisième but lyonnais aurait tué le match. Le top 8 reste l'objectif affiché.",
-      "src": "Ferveur Lyonnaise",
-      "url": "https://www.ferveurlyonnaise.fr/ligue-europa-j6-ol-union-saint-gilloise-2-2-boudache-descamps-vicens-les-reactions-de-la-soiree"
-    },
-    {
-      "d": "2026-12-10T23:05",
-      "tag": "match",
-      "t": "L'OL rejoint à la 83e par l'Union Saint-Gilloise (2-2)",
-      "s": "Menés après une erreur de relance, les Lyonnais ont renversé la situation grâce aux têtes de Boudache et Tolisso, avant qu'une frappe lointaine de Sylla ne prive le Groupama Stadium de la victoire.",
-      "src": "LyonFoot",
-      "url": "https://www.lyonfoot.com/article/15114/ol-une-frappe-venue-de-nulle-part-prive-lyon-de-la-victoire-avant-l-olympico-2-2"
-    },
-    {
-      "d": "2026-12-10T23:00",
-      "tag": "match",
-      "t": "Kaïl Boudache, premier but et passe décisive",
-      "s": "Le jeune attaquant a égalisé de la tête sur un centre d'Abner pour son premier but avec l'OL, puis a servi Tolisso sur corner pour le 2-1.",
-      "src": "Olympique-et-Lyonnais",
-      "url": "https://www.olympique-et-lyonnais.com/lol-bute-sur-lunion-saint-gilloise-et-navance-pas-en-ligue-europa,416687.html"
-    },
-    {
-      "d": "2026-12-10T22:58",
-      "tag": "match",
-      "t": "Les notes d'OL-USG : Boudache crève l'écran",
-      "s": "Buteur et passeur, Kaïl Boudache décroche un 8/10 et le titre d'homme du match. Descamps a réalisé six arrêts, Tagliafico a vécu une soirée difficile.",
-      "src": "Maxifoot",
-      "url": "https://www.maxifoot.fr/football/article-66829.htm"
-    },
-    {
-      "d": "2026-12-10T22:55",
-      "tag": "match",
-      "t": "La qualification européenne devra attendre",
-      "s": "Ce nul frustrant laisse l'OL dans le top 24 mais loin du top 8, et prolonge sa série sans victoire à trois jours de l'Olympico face à Marseille.",
-      "src": "Made in Foot (Ouest-France)",
-      "url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-europa-les-notes-de-ol-union-saint-gilloise-repris-dans-les-dernieres-minutes-lyon-peut-s-en-vouloir-mais-reste-installe-dans-le-top-24-548743.html"
-    },
-    {
-      "d": "2026-12-10T14:00",
-      "tag": "infirmerie",
-      "t": "Himbert en pointe jusqu'à Noël ?",
-      "s": "Avec Openda très incertain et Gomes Rodriguez absent jusqu'en janvier, le jeune Rémi Himbert apparaît comme la solution la plus probable en attaque d'ici la trêve.",
-      "src": "Score.fr",
-      "url": "https://www.score.fr/football/articles/ol-l-infirmerie-se-remplit-encore-avant-l-olympico-et-ouvre-une-porte-inattendue/"
-    },
-    {
-      "d": "2026-12-10T08:45",
-      "tag": "match",
-      "t": "Un banc très jeune face à l'Union Saint-Gilloise",
-      "s": "Privé de nombreux cadres, Carlos Vicens devra composer ce jeudi soir avec des remplaçants presque tous âgés d'une vingtaine d'années, Kluivert faisant figure d'ancien à 25 ans.",
-      "src": "Olympique-et-Lyonnais",
-      "url": "https://www.olympique-et-lyonnais.com/ol-union-saint-gilloise-des-cartouches-en-moins-et-un-banc-classe-biberon,416628.html"
-    },
-    {
-      "d": "2026-12-09T21:32",
-      "tag": "club",
-      "t": "Quatre matchs de suspension pour Matthieu Louis-Jean",
-      "s": "La commission de discipline de la LFP sanctionne le directeur sportif pour ses propos sur l'arbitrage d'OL-Monaco : quatre matchs (dont deux par révocation d'un sursis) et 3 000 euros d'amende.",
-      "src": "Foot01",
-      "url": "https://www.foot01.com/ol/ol-matthieu-louis-jean-suspendu-4-matchs-avec-une-amende-en-plus"
-    },
-    {
-      "d": "2026-12-09T21:09",
-      "tag": "infirmerie",
-      "t": "Huit forfaits, deux jeunes appelés pour l'Europe",
-      "s": "Avec huit absents contre l'USG, le latéral Angel Garcia (18 ans) et le milieu offensif Tiago Gonçalves (19 ans) intègrent le groupe pour la Ligue Europa.",
-      "src": "But! Football Club",
-      "url": "https://www.butfootballclub.fr/1720387-ol-huit-forfaits-deux-jeunes-europeen/"
-    },
-    {
-      "d": "2026-12-09T18:58",
-      "tag": "mercato",
-      "t": "Vicens espère un renfort offensif cet hiver",
-      "s": "En conférence de presse, l'entraîneur a confirmé que la cellule de recrutement travaille sur des renforts pour janvier, avec un attaquant en priorité, dans un cadre financier contraint.",
-      "src": "Foot Sur 7",
-      "url": "https://www.foot-sur7.fr/800027-mercato-ol-carlos-vicens-fait-sa-demande-pour-lhiver"
-    },
-    {
-      "d": "2026-12-09T13:00",
-      "tag": "feminines",
-      "t": "Les Lyonnes bouclent 2026 face à Fleury",
-      "s": "OL Lyonnes reçoit Fleury le samedi 19 décembre à 21h au Groupama OL Training Center, pour lancer la phase retour de la Première Ligue et terminer l'année.",
-      "src": "LyonFoot",
-      "url": "https://www.lyonfoot.com/article/15100/ol-lyonnes-noel-avant-l-heure-pour-la-derniere-de-2026-face-a-fleury"
     }
   ],
   "table": {
