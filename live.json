@@ -1,5 +1,5 @@
 {
- "updated": "16/12/2026",
+ "updated": "17/12/2026",
  "matches": "OL 2-2 Union Saint-Gilloise (10/12, C3, buts de Boudache et Tolisso), OL 1-2 Marseille (13/12, L1, but d'Athekame) — notes Maxifoot",
  "rules": "Blessé -3 à -6 selon la durée, suspendu -2 ; moyenne des 2 derniers matchs : >=7.5 +3, >=7 +2, >=6.5 +1, <=4 -2, <=5 -1",
  "players": {
@@ -158,8 +158,24 @@
    "score": null
   }
  ],
- "newsUpdated": "16/12/2026",
+ "newsUpdated": "17/12/2026",
  "news": [
+  {
+   "d": "2026-12-17T09:00",
+   "tag": "joueurs",
+   "t": "Khalis Merah, futur gros transfert de l'OL ?",
+   "s": "Évalué à près de 34 M€ par le CIES, le milieu de 19 ans figure parmi les jeunes les plus susceptibles de rejoindre un club très riche. Titulaire dans 8 des 10 derniers matchs sous Vicens, il est sous contrat jusqu'en 2029.",
+   "src": "LyonFoot",
+   "url": "https://www.lyonfoot.com/article/15222/ol-khalis-merah-la-prochaine-grosse-vente-de-lyon"
+  },
+  {
+   "d": "2026-12-17T06:08",
+   "tag": "feminines",
+   "t": "Les Lyonnes battent Häcken et finissent 1res de la phase de C1",
+   "s": "Malgré l'expulsion de Melchie Dumornay dès la 18e minute, l'OL Lyonnes s'impose 2-0 (Yohannes, Paralluelo) et profite de la défaite du Barça au Bayern pour terminer en tête. Dumornay devrait manquer les quarts.",
+   "src": "LyonFoot",
+   "url": "https://www.lyonfoot.com/article/15221/ligue-des-champions-feminine-l-ol-lyonnes-s-impose-contre-le-bk-hacken-2-0-et-termine-en-tete"
+  },
   {
    "d": "2026-12-16T09:30",
    "tag": "club",
@@ -175,14 +191,6 @@
    "s": "Sur l'année civile, Lyon a pris 56 points en Ligue 1, derrière le PSG (75) mais devant Rennes, Monaco et Marseille, malgré un changement d'entraîneur et une fin d'année frustrante.",
    "src": "LyonFoot",
    "url": "https://www.lyonfoot.com/article/15214/ligue-1-l-ol-est-la-deuxieme-meilleure-equipe-de-l-annee-2026"
-  },
-  {
-   "d": "2026-12-16T08:00",
-   "tag": "feminines",
-   "t": "OL Lyonnes-Häcken : la 1re place de C1 en ligne de mire",
-   "s": "Déjà qualifiées pour les quarts, les Lyonnes reçoivent Häcken ce mercredi à 21 h au Groupama Stadium. Une victoire leur permettrait de finir à hauteur du Barça en tête de la phase de ligue.",
-   "src": "LyonFoot",
-   "url": "https://www.lyonfoot.com/article/15211/ol-lyonnes-hacken-une-victoire-pour-viser-la-premiere-place-de-la-ligue-des-champions"
   },
   {
    "d": "2026-12-15T19:00",
@@ -391,14 +399,6 @@
    "s": "Le directeur sportif assure que l'OL n'est pas obligé de vendre. Avec Šulc absent jusqu'en mars, le club cherche un renfort offensif, éventuellement sous forme de prêt.",
    "src": "Olympique-et-Lyonnais",
    "url": "https://www.olympique-et-lyonnais.com/louis-jean-en-dit-plus-sur-le-mercato-hivernal-de-lol,416797.html"
-  },
-  {
-   "d": "2026-12-11T12:40",
-   "tag": "academie",
-   "t": "Bojan Zekovic quitte l'Académie",
-   "s": "L'attaquant de 16 ans, meilleur buteur des U17 en 2024-25, a officialisé son départ après une procédure engagée par le club pour des manquements disciplinaires répétés.",
-   "src": "Olympique-et-Lyonnais",
-   "url": "https://www.olympique-et-lyonnais.com/ol-bojan-zekovic-officialise-depart-club,416667.html"
   }
  ],
  "table": {
