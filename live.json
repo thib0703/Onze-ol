@@ -1,5 +1,5 @@
 {
- "updated": "17/12/2026",
+ "updated": "18/12/2026",
  "matches": "OL 2-2 Union Saint-Gilloise (10/12, C3, buts de Boudache et Tolisso), OL 1-2 Marseille (13/12, L1, but d'Athekame) — notes Maxifoot",
  "rules": "Blessé -3 à -6 selon la durée, suspendu -2 ; moyenne des 2 derniers matchs : >=7.5 +3, >=7 +2, >=6.5 +1, <=4 -2, <=5 -1",
  "players": {
@@ -22,11 +22,6 @@
    "st": "inj",
    "mod": -4,
    "note": "Inflammation au pied, n'a pas repris l'entraînement ; pas de date de retour"
-  },
-  "julien-duranville": {
-   "st": "inj",
-   "mod": -3,
-   "note": "N'a pas repris l'entraînement collectif ; pas de date de retour"
   },
   "lois-openda": {
    "st": "inj",
@@ -158,8 +153,48 @@
    "score": null
   }
  ],
- "newsUpdated": "17/12/2026",
+ "newsUpdated": "18/12/2026",
  "news": [
+  {
+   "d": "2026-12-17T19:57",
+   "tag": "club",
+   "t": "DNCG : la masse salariale de l'OL reste encadrée",
+   "s": "Le gendarme financier prolonge le contrôle des salaires lyonnais sans toucher aux indemnités de transfert : l'OL pourra recruter cet hiver, mais dans un cadre strict. L'OM écope d'un point de pénalité.",
+   "src": "Foot01",
+   "url": "https://www.foot01.com/ol/la-dncg-tape-sur-lol-avant-le-mercato"
+  },
+  {
+   "d": "2026-12-17T16:50",
+   "tag": "infirmerie",
+   "t": "Duranville de retour à l'entraînement avant Nancy",
+   "s": "Absent depuis Lillestrøm, l'ailier belge a retrouvé le groupe et pourrait être disponible dimanche. Vicens fera le point vendredi sur Mata, Bidstrup et Openda.",
+   "src": "Olympique-et-Lyonnais",
+   "url": "https://www.olympique-et-lyonnais.com/ol-julien-duranville-a-lentrainement-avant-nancy,417184.html"
+  },
+  {
+   "d": "2026-12-17T15:10",
+   "tag": "feminines",
+   "t": "Ligue des champions : quatre adversaires possibles pour les Lyonnes",
+   "s": "Premières de la phase de ligue, les joueuses de Giráldez connaissent les quatre équipes qu'elles peuvent croiser en quarts de finale.",
+   "src": "Olympique-et-Lyonnais",
+   "url": "https://www.olympique-et-lyonnais.com/ligue-des-champions-les-4-adversaires-possibles-dol-lyonnes,417172.html"
+  },
+  {
+   "d": "2026-12-17T12:40",
+   "tag": "academie",
+   "t": "Gambardella : les U19 de l'OL iront à Troyes",
+   "s": "Le tirage des 32es de finale envoie les jeunes Lyonnais chez le 2e de leur poule, le dimanche 10 janvier.",
+   "src": "Olympique-et-Lyonnais",
+   "url": "https://www.olympique-et-lyonnais.com/coupe-gambardella-lol-voyagera-a-troyes,417163.html"
+  },
+  {
+   "d": "2026-12-17T11:00",
+   "tag": "match",
+   "t": "OL-Nancy : les supporters lorrains autorisés",
+   "s": "Les fans nancéens pourront faire le déplacement à Décines dimanche (14h45), avec des places à 10 € au guichet et un accès encadré.",
+   "src": "Olympique-et-Lyonnais",
+   "url": "https://www.olympique-et-lyonnais.com/ol-les-supporters-de-nancy-autorises-ce-dimanche,417145.html"
+  },
   {
    "d": "2026-12-17T09:00",
    "tag": "joueurs",
@@ -167,6 +202,14 @@
    "s": "Évalué à près de 34 M€ par le CIES, le milieu de 19 ans figure parmi les jeunes les plus susceptibles de rejoindre un club très riche. Titulaire dans 8 des 10 derniers matchs sous Vicens, il est sous contrat jusqu'en 2029.",
    "src": "LyonFoot",
    "url": "https://www.lyonfoot.com/article/15222/ol-khalis-merah-la-prochaine-grosse-vente-de-lyon"
+  },
+  {
+   "d": "2026-12-17T08:00",
+   "tag": "mercato",
+   "t": "Tagliafico tenté par un retour en Argentine ?",
+   "s": "En fin de contrat en juin, le latéral est réclamé par le président d'Independiente, son club formateur ; River et Boca seraient aussi intéressés.",
+   "src": "Olympique-et-Lyonnais",
+   "url": "https://www.olympique-et-lyonnais.com/ol-mercato-nicolas-tagliafico-de-retour-en-argentine-la-saison-prochaine,417091.html"
   },
   {
    "d": "2026-12-17T06:08",
@@ -191,6 +234,14 @@
    "s": "Sur l'année civile, Lyon a pris 56 points en Ligue 1, derrière le PSG (75) mais devant Rennes, Monaco et Marseille, malgré un changement d'entraîneur et une fin d'année frustrante.",
    "src": "LyonFoot",
    "url": "https://www.lyonfoot.com/article/15214/ligue-1-l-ol-est-la-deuxieme-meilleure-equipe-de-l-annee-2026"
+  },
+  {
+   "d": "2026-12-16T08:00",
+   "tag": "mercato",
+   "t": "Nuamah, seul vrai atout à vendre cet hiver ?",
+   "s": "Contraint de vendre avant d'acheter, l'OL dispose de peu de joueurs à forte valeur marchande en janvier, l'ailier ghanéen faisant figure d'exception.",
+   "src": "Olympique-et-Lyonnais",
+   "url": "https://www.olympique-et-lyonnais.com/mercato-nuamah-seule-vraie-valeur-marchande-de-lol-cet-hiver,417029.html"
   },
   {
    "d": "2026-12-15T19:00",
@@ -343,66 +394,10 @@
    "s": "Malgré une large domination au Groupama Stadium, les Lyonnais s'inclinent : Amine Gouiri a marqué deux fois, dont un penalty, avant la pause, Zachary Athekame ayant brièvement remis les deux équipes à égalité.",
    "src": "Foot Mercato",
    "url": "https://www.footmercato.net/a4592973181489132003-ol-om-les-notes-du-match"
-  },
-  {
-   "d": "2026-12-13T22:44",
-   "tag": "match",
-   "t": "Des erreurs individuelles qui coûtent cher",
-   "s": "L'OL a eu le ballon et les occasions mais a payé ses fautes défensives, notamment une soirée compliquée de Felix Bacher face à Gouiri. Athekame a frôlé le doublé juste avant la mi-temps.",
-   "src": "Olympique-et-Lyonnais",
-   "url": "https://www.olympique-et-lyonnais.com/ol-om-1-2-le-barometre-du-match-ce-quil-faut-retenir,416913.html"
-  },
-  {
-   "d": "2026-12-13T22:40",
-   "tag": "match",
-   "t": "Lyon passe la trêve 4e, à un point du podium",
-   "s": "Boudache a trouvé le poteau en fin de match, mais les Gones n'ont pas réussi à revenir. Place maintenant à la réception de Nancy en 32es de finale de la Coupe de France.",
-   "src": "Radio Scoop",
-   "url": "https://www.radioscoop.com/sport/ol-om-1-2-les-gones-auront-pousse-jusqu-au-bout-mais-s-inclinent_369716"
-  },
-  {
-   "d": "2026-12-12T22:55",
-   "tag": "feminines",
-   "t": "Les Lyonnes championnes d'automne après un 6-0 à Nantes",
-   "s": "Avec une équipe largement remaniée, OL Lyonnes s'impose à la Beaujoire et boucle la phase aller sur onze victoires en onze matchs. Ada Hegerberg signe un triplé en fin de rencontre et atteint les 300 buts avec le club.",
-   "src": "Olympique-et-Lyonnais",
-   "url": "https://www.olympique-et-lyonnais.com/porte-par-un-triple-dhegerberg-ol-lyonnes-finit-champion-dautomne,416875.html"
-  },
-  {
-   "d": "2026-12-12T19:01",
-   "tag": "match",
-   "t": "OL-OM : un groupe de 21 quasi inchangé",
-   "s": "Vicens reconduit le groupe de jeudi, seul Angel Garcia en sort. Openda, Bidstrup, Mata et Duranville restent à l'infirmerie.",
-   "src": "Olympique-et-Lyonnais",
-   "url": "https://www.olympique-et-lyonnais.com/ol-om-un-seul-changement-dans-le-groupe-de-vicens,416835.html"
-  },
-  {
-   "d": "2026-12-12T17:35",
-   "tag": "joueurs",
-   "t": "Hamdani vers un premier contrat pro ?",
-   "s": "Lié à l'OL par un contrat aspirant jusqu'en 2027, le jeune attaquant a découvert la Ligue 1. Matthieu Louis-Jean se montre confiant sur un accord rapide.",
-   "src": "Olympique-et-Lyonnais",
-   "url": "https://www.olympique-et-lyonnais.com/ol-adil-hamdani-premieres-minutes-saison,416778.html"
-  },
-  {
-   "d": "2026-12-12T13:52",
-   "tag": "club",
-   "t": "L'OL attendu devant la DNCG le 17 décembre",
-   "s": "Le rendez-vous de mi-saison avec le gendarme financier aurait lieu jeudi prochain, en présence de Michele Kang. Un nouvel encadrement de la masse salariale semble l'issue la plus probable.",
-   "src": "Olympique-et-Lyonnais",
-   "url": "https://www.olympique-et-lyonnais.com/lol-devant-la-dncg-le-17-decembre,416820.html"
-  },
-  {
-   "d": "2026-12-12T10:15",
-   "tag": "mercato",
-   "t": "Louis-Jean : un attaquant en priorité cet hiver",
-   "s": "Le directeur sportif assure que l'OL n'est pas obligé de vendre. Avec Šulc absent jusqu'en mars, le club cherche un renfort offensif, éventuellement sous forme de prêt.",
-   "src": "Olympique-et-Lyonnais",
-   "url": "https://www.olympique-et-lyonnais.com/louis-jean-en-dit-plus-sur-le-mercato-hivernal-de-lol,416797.html"
   }
  ],
  "table": {
-  "updated": "13/12/2026",
+  "updated": "18/12/2026",
   "round": "J14",
   "rows": [
    {
@@ -417,7 +412,7 @@
    },
    {
     "t": "Marseille",
-    "pts": 27,
+    "pts": 26,
     "j": 14,
     "g": 9,
     "n": 0,
