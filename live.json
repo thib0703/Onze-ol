@@ -1,5 +1,5 @@
 {
- "updated": "18/12/2026",
+ "updated": "19/12/2026",
  "matches": "OL 2-2 Union Saint-Gilloise (10/12, C3, buts de Boudache et Tolisso), OL 1-2 Marseille (13/12, L1, but d'Athekame) — notes Maxifoot",
  "rules": "Blessé -3 à -6 selon la durée, suspendu -2 ; moyenne des 2 derniers matchs : >=7.5 +3, >=7 +2, >=6.5 +1, <=4 -2, <=5 -1",
  "players": {
@@ -16,12 +16,12 @@
   "clinton-mata": {
    "st": "inj",
    "mod": -3,
-   "note": "Blessé, absent du groupe avant l'OM ; pas de date de retour"
+   "note": "Blessé, pas de retour avant 2027"
   },
   "mads-bidstrup": {
    "st": "inj",
    "mod": -4,
-   "note": "Inflammation au pied, n'a pas repris l'entraînement ; pas de date de retour"
+   "note": "Douleur au pied : reprise partielle à l'écart du groupe, pas de retour avant 2027"
   },
   "lois-openda": {
    "st": "inj",
@@ -67,6 +67,16 @@
    "st": "down",
    "mod": -1,
    "note": "5/10 contre l'OM, en difficulté face à Gouiri"
+  },
+  "remy-descamps": {
+   "st": "inj",
+   "mod": -3,
+   "note": "Gêné à l'entraînement, forfait contre Nancy ; durée non précisée"
+  },
+  "ernest-nuamah": {
+   "st": "inj",
+   "mod": -3,
+   "note": "Touché à la cheville contre l'OM, très incertain pour Nancy"
   }
  },
  "fixtures": [
@@ -153,8 +163,80 @@
    "score": null
   }
  ],
- "newsUpdated": "18/12/2026",
+ "newsUpdated": "19/12/2026",
  "news": [
+  {
+   "d": "2026-12-19T09:00",
+   "tag": "joueurs",
+   "t": "Himbert : face à Nancy, un match à part",
+   "s": "Originaire de Moselle, Rémi Himbert voit dans ce 32e de finale un duel de voisins et espère profiter des absences offensives pour s'imposer.",
+   "src": "LyonFoot",
+   "url": "https://www.lyonfoot.com/article/15243/ol-nancy-match-particulier-remi-himbert-originaire-moselle"
+  },
+  {
+   "d": "2026-12-19T08:00",
+   "tag": "match",
+   "t": "OL-Nancy : un historique largement favorable",
+   "s": "Lyon a remporté huit des dix dernières confrontations face à l'ASNL avant le 32e de finale de dimanche (14h45).",
+   "src": "Olympique-et-Lyonnais",
+   "url": "https://www.olympique-et-lyonnais.com/ol-nancy-huit-victoires-dix-dernieres-confrontations,416640.html"
+  },
+  {
+   "d": "2026-12-18T18:00",
+   "tag": "academie",
+   "t": "Des jeunes de l'Académie convoqués chez les pros",
+   "s": "Angel Garcia, Cluver Sambi Mbungu ou Haktan Şener ont participé à l'entraînement du groupe professionnel, décimé par les blessures, avant Nancy.",
+   "src": "Olympique-et-Lyonnais",
+   "url": "https://www.olympique-et-lyonnais.com/ol-academie-garcia-cluver-sambi-plusieurs-jeunes-a-lentrainement-des-pros,417280.html"
+  },
+  {
+   "d": "2026-12-18T16:30",
+   "tag": "match",
+   "t": "Vicens se méfie de Nancy",
+   "s": "L'entraîneur lyonnais voit dans l'ASNL la meilleure équipe de Ligue 2 et rappelle que l'OL doit enfin gagner à domicile sous ses ordres.",
+   "src": "Foot01",
+   "url": "https://foot01.com/ol/lol-se-mefie-de-nancy-cest-plus-fort-que-lasse"
+  },
+  {
+   "d": "2026-12-18T15:44",
+   "tag": "infirmerie",
+   "t": "Descamps forfait, Nuamah incertain avant Nancy",
+   "s": "Le gardien s'est blessé à l'entraînement et Greif gardera les cages ; Nuamah, touché à la cheville contre l'OM, reste en suspens. Huit à neuf joueurs manqueront à l'appel.",
+   "src": "LyonFoot",
+   "url": "https://lyonfoot.com/article/15240/ol-nancy-nouveau-forfait-huit-neuf-absents-lyon-coupe-france"
+  },
+  {
+   "d": "2026-12-18T13:28",
+   "tag": "feminines",
+   "t": "C1 : les Lyonnes défieront le Paris FC ou la Juventus",
+   "s": "Déjà qualifiée pour les quarts, OL Lyonnes affrontera en mars le vainqueur du barrage Paris FC-Juventus, avec un possible choc face au Barça en demie.",
+   "src": "Olympique-et-Lyonnais",
+   "url": "https://www.olympique-et-lyonnais.com/ligue-des-champions-ol-lyonnes-affrontera-le-paris-fc-ou-la-juventus-en-quarts,417249.html"
+  },
+  {
+   "d": "2026-12-18T12:40",
+   "tag": "mercato",
+   "t": "Fabio Carvalho, une ancienne piste qui revient",
+   "s": "Selon Sky Sports, l'OL suit toujours le milieu offensif de Brentford, et un prêt cet hiver est évoqué.",
+   "src": "Olympique-et-Lyonnais",
+   "url": "https://www.olympique-et-lyonnais.com/ol-mercato-une-ancienne-piste-relancee-cet-hiver,417239.html"
+  },
+  {
+   "d": "2026-12-18T11:54",
+   "tag": "infirmerie",
+   "t": "Bidstrup de retour sur le terrain, mais à part",
+   "s": "Absent depuis Lille, le Danois a débuté l'échauffement collectif avant de travailler seul ; il ne sera pas prêt pour Nancy.",
+   "src": "Olympique-et-Lyonnais",
+   "url": "https://www.olympique-et-lyonnais.com/ol-bidstrup-a-retrouve-le-chemin-des-terrains-mais,417246.html"
+  },
+  {
+   "d": "2026-12-17T21:50",
+   "tag": "club",
+   "t": "Un point retiré à l'OM, l'OL se rapproche du podium",
+   "s": "La DNCG a sanctionné Marseille d'un point ferme : Lyon, 4e, pointe désormais à trois longueurs de la deuxième place.",
+   "src": "BUT! Football Club",
+   "url": "https://www.butfootballclub.fr/1722515-om-dncg-point-retire-podium/"
+  },
   {
    "d": "2026-12-17T19:57",
    "tag": "club",
@@ -322,78 +404,6 @@
    "s": "Selon plusieurs médias, Lyon a sondé le FC Barcelone pour un prêt hivernal du jeune attaquant égyptien Hamza Abdelkarim. Deux autres clubs européens seraient aussi sur le coup.",
    "src": "Maxifoot",
    "url": "https://www.maxifoot.fr/barca/l-ol-sur-abdelkarim-foot-469634.htm"
-  },
-  {
-   "d": "2026-12-14T14:22",
-   "tag": "match",
-   "t": "Vicens toujours sans victoire à domicile",
-   "s": "Après la défaite contre l'OM, l'entraîneur espagnol n'a toujours pas gagné au Parc OL, un départ comparable à celui de Fabio Grosso.",
-   "src": "Maxifoot",
-   "url": "https://www.maxifoot.fr/lyon/vicens-demarre-comme-grosso-a-domicile-foot-469612.htm"
-  },
-  {
-   "d": "2026-12-14T13:48",
-   "tag": "mercato",
-   "t": "Athekame : « Je vais rester »",
-   "s": "Le latéral suisse, prêté par l'AC Milan, assure qu'il terminera la saison à Lyon et ferme la porte à un retour anticipé en Italie.",
-   "src": "Daily Mercato",
-   "url": "https://www.dailymercato.com/news/mercato-ol-zachary-athekame-je-vais-rester-finir-saison-lyon-milan"
-  },
-  {
-   "d": "2026-12-14T13:30",
-   "tag": "feminines",
-   "t": "Hegerberg atteint les 300 buts avec Lyon",
-   "s": "La Norvégienne a franchi la barre des 300 réalisations sous le maillot lyonnais et vise désormais le record historique du club.",
-   "src": "Olympique-et-Lyonnais",
-   "url": "https://www.olympique-et-lyonnais.com/ol-lyonnes-hegerberg-300-buts-et-un-record-a-aller-chercher,416955.html"
-  },
-  {
-   "d": "2026-12-14T11:24",
-   "tag": "academie",
-   "t": "Gambardella : le gardien lyonnais évacué à Pontarlier",
-   "s": "Le match des U19 de l'OL en Coupe Gambardella a été interrompu une quarantaine de minutes, le temps de transporter le gardien lyonnais à l'hôpital.",
-   "src": "Foot National",
-   "url": "https://www.foot-national.com/coupe-gambardella/coupe-gambardella-40-minutes-darret-a-pontarlier-le-gardien-de-lol-evacue-a-lhopital-969327"
-  },
-  {
-   "d": "2026-12-14T08:30",
-   "tag": "joueurs",
-   "t": "Merah pointe le manque de réalisme",
-   "s": "Après la défaite face à l'OM malgré 27 tirs, Khalis Merah estime que l'OL a surtout manqué de justesse devant le but et appelle le groupe à rester soudé jusqu'à la reprise en 2027.",
-   "src": "LyonFoot",
-   "url": "https://www.lyonfoot.com/article/15194/ol-om-il-nous-manque-le-dernier-geste-constate-khalis-merah"
-  },
-  {
-   "d": "2026-12-14T07:34",
-   "tag": "club",
-   "t": "Les pertes de l'OL réduites de 114 M€",
-   "s": "Les comptes présentés avant l'assemblée générale montrent une forte baisse des pertes, grâce notamment à une masse salariale allégée et à des plus-values sur les ventes.",
-   "src": "LyonFoot",
-   "url": "https://www.lyonfoot.com/article/15191/ol-les-pertes-financieres-chutent-de-114-millions-d-euros"
-  },
-  {
-   "d": "2026-12-14T06:59",
-   "tag": "club",
-   "t": "OL-OM : une banderole contre le prix des places",
-   "s": "Les supporters ont protesté contre la politique tarifaire du club lors de l'Olympico, joué devant moins de 50 000 spectateurs.",
-   "src": "LyonFoot",
-   "url": "https://www.lyonfoot.com/article/15190/ol-om-une-banderole-contre-les-prix-le-malaise-grandit-au-groupama-stadium"
-  },
-  {
-   "d": "2026-12-14T00:21",
-   "tag": "match",
-   "t": "Vicens garde du positif malgré la défaite",
-   "s": "L'entraîneur lyonnais salue l'envie de ses joueurs jusqu'au bout contre Marseille, tout en regrettant des buts encaissés trop facilement. Il rappelle que l'OL reste engagé dans trois compétitions.",
-   "src": "Olympique-et-Lyonnais",
-   "url": "https://www.olympique-et-lyonnais.com/vicens-apres-ol-om-1-2-je-nai-pas-vu-une-equipe-qui-a-baisse-les-bras,416920.html"
-  },
-  {
-   "d": "2026-12-13T22:50",
-   "tag": "match",
-   "t": "L'OL cède l'Olympico face à l'OM (1-2)",
-   "s": "Malgré une large domination au Groupama Stadium, les Lyonnais s'inclinent : Amine Gouiri a marqué deux fois, dont un penalty, avant la pause, Zachary Athekame ayant brièvement remis les deux équipes à égalité.",
-   "src": "Foot Mercato",
-   "url": "https://www.footmercato.net/a4592973181489132003-ol-om-les-notes-du-match"
   }
  ],
  "table": {
