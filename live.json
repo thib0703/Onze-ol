@@ -152,7 +152,10 @@
    "home": "OL",
    "away": "Nancy",
    "comp": "Coupe de France · 32es",
-   "score": null
+   "score": [
+    2,
+    2
+   ]
   },
   {
    "id": "2027-01-03-le-mans-ol",
@@ -165,6 +168,30 @@
  ],
  "newsUpdated": "20/12/2026",
  "news": [
+  {
+   "d": "2026-12-20T17:40",
+   "tag": "match",
+   "t": "L'OL passe en 16es aux tirs au but contre Nancy",
+   "s": "Rejoints à 2-2 dans le temps additionnel par Schnepp, les Lyonnais ont fait la différence à la séance de penalties (4-1) au Groupama Stadium.",
+   "src": "Radio SCOOP",
+   "url": "https://www.radioscoop.com/sport/ol-nancy-2-1-4-1-t-a-b-qualification-difficile-en-16e-de-finale-de-la-coupe-de-france_370168"
+  },
+  {
+   "d": "2026-12-20T17:35",
+   "tag": "match",
+   "t": "Greif décisif, Bacher envoie l'OL au tour suivant",
+   "s": "Le gardien slovaque a sorti un tir au but nancéien après deux grosses parades en fin de match ; Felix Bacher a transformé le dernier penalty. C'est la première victoire de Vicens à Décines.",
+   "src": "LyonFoot",
+   "url": "https://www.lyonfoot.com/article/15248/coupe-de-france-l-ol-domine-nancy-aux-tirs-au-but"
+  },
+  {
+   "d": "2026-12-20T15:20",
+   "tag": "match",
+   "t": "Kluivert de la tête, Nakamura juste avant la pause",
+   "s": "Menés dès le quart d'heure par Tacafred, les Lyonnais ont renversé la situation avant la mi-temps grâce à Ruben Kluivert puis Keito Nakamura.",
+   "src": "beIN SPORTS",
+   "url": "https://www.beinsports.com/fr-fr/football/coupe-de-france/articles-video/coupe-de-france-ruben-kluivert-%C3%A9galise-et-relance-l-ol-contre-nancy-2026-12-20"
+  },
   {
    "d": "2026-12-20T08:45",
    "tag": "match",
