@@ -1,5 +1,5 @@
 {
- "updated": "19/12/2026",
+ "updated": "20/12/2026",
  "matches": "OL 2-2 Union Saint-Gilloise (10/12, C3, buts de Boudache et Tolisso), OL 1-2 Marseille (13/12, L1, but d'Athekame) — notes Maxifoot",
  "rules": "Blessé -3 à -6 selon la durée, suspendu -2 ; moyenne des 2 derniers matchs : >=7.5 +3, >=7 +2, >=6.5 +1, <=4 -2, <=5 -1",
  "players": {
@@ -71,12 +71,12 @@
   "remy-descamps": {
    "st": "inj",
    "mod": -3,
-   "note": "Gêné à l'entraînement, forfait contre Nancy ; durée non précisée"
+   "note": "Blessé à l'entraînement, forfait contre Nancy ; durée non précisée"
   },
   "ernest-nuamah": {
    "st": "inj",
    "mod": -3,
-   "note": "Touché à la cheville contre l'OM, très incertain pour Nancy"
+   "note": "Cheville touchée contre l'OM, forfait contre Nancy ; durée non précisée"
   }
  },
  "fixtures": [
@@ -163,8 +163,56 @@
    "score": null
   }
  ],
- "newsUpdated": "19/12/2026",
+ "newsUpdated": "20/12/2026",
  "news": [
+  {
+   "d": "2026-12-20T08:45",
+   "tag": "match",
+   "t": "Tolisso en faux neuf ou Himbert en pointe ?",
+   "s": "Sans Openda ni Nuamah, Vicens hésite encore entre un faux neuf et Rémi Himbert, qu'il voit comme le seul vrai attaquant disponible.",
+   "src": "Olympique-et-Lyonnais",
+   "url": "https://www.olympique-et-lyonnais.com/faux-neuf-ou-himbert-encore-un-match-a-trancher-pour-lol,417292.html"
+  },
+  {
+   "d": "2026-12-20T07:30",
+   "tag": "match",
+   "t": "Tanchot (Nancy) ne croit pas à un OL en crise",
+   "s": "L'entraîneur nancéien estime que les prestations lyonnaises restent solides malgré les résultats, et rappelle qu'un match de coupe ne se joue jamais d'avance.",
+   "src": "Olympique-et-Lyonnais",
+   "url": "https://www.olympique-et-lyonnais.com/ol-nancy-tanchot-relativise-la-mauvaise-passe-lyonnaise,417375.html"
+  },
+  {
+   "d": "2026-12-19T22:54",
+   "tag": "feminines",
+   "t": "Les Lyonnes finissent 2026 par un 5-0 contre Fleury",
+   "s": "Dumornay, Bacha, Hegerberg, Yohannes et Brand ont marqué lors du dernier match de l'année des OL Lyonnes en championnat.",
+   "src": "Olympique-et-Lyonnais",
+   "url": "https://www.olympique-et-lyonnais.com/ol-lyonnes-soffre-une-manita-comme-cadeau-de-noel,417362.html"
+  },
+  {
+   "d": "2026-12-19T19:07",
+   "tag": "infirmerie",
+   "t": "Le groupe contre Nancy : Duranville revient, Niakhaté au repos",
+   "s": "Vicens a convoqué 21 joueurs pour le 32e de finale, avec le retour de Duranville ; Descamps et Nuamah sont blessés et Niakhaté est préservé.",
+   "src": "Foot Mercato",
+   "url": "https://www.footmercato.net/a4632492141431749121-ol-le-groupe-contre-nancy-avec-un-retour-et-deux-nouveaux-absents"
+  },
+  {
+   "d": "2026-12-19T16:00",
+   "tag": "feminines",
+   "t": "Wendie Renard, joueuse la plus capée de l'histoire de l'OL",
+   "s": "Avec son 543e match, contre Häcken, la capitaine dépasse Serge Chiesa et devient la recordwoman de matchs joués sous le maillot lyonnais, toutes équipes confondues.",
+   "src": "Olympique-et-Lyonnais",
+   "url": "https://www.olympique-et-lyonnais.com/wendie-renard-supplante-serge-chiesa-dans-lhistoire-de-lol,417341.html"
+  },
+  {
+   "d": "2026-12-19T11:00",
+   "tag": "mercato",
+   "t": "River Plate passe à l'offensive pour Tagliafico",
+   "s": "Selon TyC Sports, River a entamé des discussions avec l'entourage du latéral, en fin de contrat en juin ; Independiente et l'Atlético Mineiro sont aussi intéressés.",
+   "src": "Olympique-et-Lyonnais",
+   "url": "https://www.olympique-et-lyonnais.com/ol-mercato-river-plate-pret-a-rafler-la-mise-pour-tagliafico,417320.html"
+  },
   {
    "d": "2026-12-19T09:00",
    "tag": "joueurs",
@@ -356,54 +404,6 @@
    "s": "Titulaire lors des deux derniers matchs, l'Argentin de 34 ans a été chahuté par une partie du public. En fin de contrat l'été prochain, il pourrait partir dès le mercato d'hiver.",
    "src": "Olympique-et-Lyonnais",
    "url": "https://www.olympique-et-lyonnais.com/ol-tagliafico-une-fin-daventure-qui-tourne-au-vinaigre,416986.html"
-  },
-  {
-   "d": "2026-12-15T08:00",
-   "tag": "club",
-   "t": "Feu vert pour une augmentation de capital de 80 M€",
-   "s": "Réunis en assemblée générale le 14 décembre, les actionnaires d'OL Groupe ont autorisé une levée de fonds pouvant aller jusqu'à 80 millions d'euros sur 18 mois. Le montant final sera fixé par le conseil d'administration, à trois jours du passage devant la DNCG.",
-   "src": "LyonFoot",
-   "url": "https://www.lyonfoot.com/article/15202/ol-feu-vert-pour-une-augmentation-de-capital-de-80-m"
-  },
-  {
-   "d": "2026-12-15T07:23",
-   "tag": "club",
-   "t": "Michele Kang remanie le conseil d'administration",
-   "s": "Donna-Maria Cullen, ex-dirigeante de Tottenham, et Jeff O'Brien, directeur juridique de Kynisca, font leur entrée au conseil d'OL Groupe. Le conseil compte désormais six membres, dont quatre indépendants.",
-   "src": "LyonFoot",
-   "url": "https://www.lyonfoot.com/article/15203/ol-michele-kang-remanie-le-conseil-d-administration"
-  },
-  {
-   "d": "2026-12-15T06:45",
-   "tag": "infirmerie",
-   "t": "Openda : Vicens refuse de fixer une date",
-   "s": "L'entraîneur espère revoir l'attaquant belge bientôt à l'entraînement collectif mais reste prudent. Openda, Bidstrup et Duranville pourraient ne rejouer qu'en 2027.",
-   "src": "LyonFoot",
-   "url": "https://www.lyonfoot.com/article/15201/lois-openda-bientot-de-retour-carlos-vicens-se-montre-prudent-et-encense-le-staff-medical-de-l-ol"
-  },
-  {
-   "d": "2026-12-15T06:00",
-   "tag": "feminines",
-   "t": "Les Lyonnes peuvent-elles passer devant Barcelone ?",
-   "s": "Le Progrès passe en revue les arguments d'OL Lyonnes dans la course à la première place de son groupe de Ligue des champions face au Barça.",
-   "src": "Le Progrès",
-   "url": "https://www.leprogres.fr/sport/2026/12/15/ol-lyonnes-les-raisons-d-y-croire-pour-doubler-barcelone-en-ligue-des-champions"
-  },
-  {
-   "d": "2026-12-14T18:37",
-   "tag": "club",
-   "t": "Dernier hommage à Robert Nouzaret",
-   "s": "Les obsèques de l'ancien joueur et entraîneur de l'OL, décédé début décembre à 83 ans, ont eu lieu ce lundi. Il était aussi passé par Saint-Étienne et Montpellier.",
-   "src": "Le Progrès",
-   "url": "https://www.leprogres.fr/sport/2026/12/14/le-dernier-au-revoir-a-robert-nouzaret-ancien-joueur-et-entraineur-de-l-ol-et-de-l-asse"
-  },
-  {
-   "d": "2026-12-14T17:43",
-   "tag": "mercato",
-   "t": "L'OL tente un prêt pour la pépite du Barça Abdelkarim",
-   "s": "Selon plusieurs médias, Lyon a sondé le FC Barcelone pour un prêt hivernal du jeune attaquant égyptien Hamza Abdelkarim. Deux autres clubs européens seraient aussi sur le coup.",
-   "src": "Maxifoot",
-   "url": "https://www.maxifoot.fr/barca/l-ol-sur-abdelkarim-foot-469634.htm"
   }
  ],
  "table": {
