@@ -7476,27 +7476,29 @@ function cgTeaser(){ const M=$("#cardModal"); M.innerHTML=`<div class="cm-box" s
   <button class="btn" id="cgTzX" style="margin-top:10px">J'ai hâte !</button></div>`; M.classList.add("open"); $("#cgTzX").onclick=()=>M.classList.remove("open"); M.onclick=e=>{ if(e.target===M) M.classList.remove("open"); }; cgCdTick(); }
 function openCards(from){ if(!cgLive()){ cgTeaser(); return; } cgBack=from==="online"?"online":"solo"; NAV_OF.cards=cgBack==="online"?"nOnline":"nSolo"; if(!(cgCur&&cgSel==="game")) cgSel=null; setMode("cards"); }
 
-const APP_V="2026-12-21a"; // affichage seulement : la détection des mises à jour est automatique
-let updShown=false, lastUpdCheck=0, pageTag=null;
+const APP_V="2026-12-21b"; // affichage seulement : la détection des mises à jour est automatique
+let updBusy=false, lastUpdCheck=0, pageTag=null, hidAt=0, awayMs=0, backAt=0; const pageScript=document.currentScript;
 // Demande seulement l'en-tête de la page (requête HEAD, quelques octets) : si GitHub a publié une nouvelle
 // version, son ETag / date de modification change. Rien à mettre à jour à la main.
 // Jamais plus d'une fois par minute, pour ne pas déclencher la limite de requêtes de GitHub Pages.
-async function checkUpdate(){ if(updShown) return; const now=Date.now(); if(now-lastUpdCheck<60000) return; lastUpdCheck=now;
+// Le rechargement ne se fait JAMAIS pendant qu'on joue : seulement au retour dans l'appli après au moins 5 minutes d'absence.
+// Sinon rien à faire : la nouvelle version est de toute façon chargée à la prochaine ouverture (service worker sans cache).
+const updQuiet=()=>awayMs>=5*60000&&Date.now()-backAt<20000&&!(typeof sharedLive==="function"&&sharedLive())&&!document.querySelector(".modal.open,.tradeui.open,.tipov,#packfx.open");
+const normTag=t=>String(t||"").replace(/^W\//,"").replace(/-gzip(?="?$)/,""); // le même fichier peut avoir une étiquette « faible » ou « forte » selon le serveur GitHub
+async function checkUpdate(){ const now=Date.now(); if(updBusy||now-lastUpdCheck<60000) return; lastUpdCheck=now; updBusy=true;
   try{ const r=await fetch(location.pathname+"?u="+now,{method:"HEAD",cache:"no-store"}); if(!r.ok) return;
-  const tag=r.headers.get("etag")||r.headers.get("last-modified"); if(!tag) return;
-  if(pageTag===null){ pageTag=tag; return; } // première vérif : on note la version actuelle
-  const m=[0,tag]; if(m[1]!==pageTag){
-    // Mise à jour automatique et silencieuse si rien d'important n'est en cours (une seule tentative par version)
-    let tried=""; try{ tried=localStorage.getItem("gl_upd_try")||""; }catch(_){}
-    const busy=(typeof sharedLive==="function"&&sharedLive())||document.querySelector(".modal.open,.tradeui.open,.tipov")||(typeof dirty!=="undefined"&&dirty&&!(await push()));
-    if(tried!==m[1]&&!busy){ try{ localStorage.setItem("gl_upd_try",m[1]); }catch(_){} 
-      try{ const ks=await caches.keys(); await Promise.all(ks.map(k=>caches.delete(k))); }catch(_){}
-      try{ const r=await navigator.serviceWorker?.getRegistration(); await r?.update(); }catch(_){}
-      location.replace(location.pathname+"?v="+encodeURIComponent(m[1])+"&t="+Date.now()); return; }
-    if(busy&&tried!==m[1]) return; // on réessaiera au prochain contrôle, quand ce sera calme
-    updShown=true;
-    const el=document.createElement("div"); el.className="tipov"; el.style.zIndex=140; el.innerHTML=`<div class="tipbox"><h3>🆕 Nouvelle version disponible</h3><div class="tipx">L'appli a été mise à jour avec des nouveautés ou des corrections.</div><button class="btn big" id="updGo">Mettre à jour</button></div>`;
-    document.body.appendChild(el); el.querySelector("#updGo").onclick=()=>{ location.replace(location.pathname+"?v="+encodeURIComponent(m[1])); }; } }catch(e){} }
+    const tag=normTag(r.headers.get("etag")); if(!tag) return;
+    if(pageTag===null){ pageTag=tag; return; } // première vérif : on note la version actuelle
+    if(tag===pageTag||!updQuiet()) return;
+    // L'étiquette change à chaque publication, même si seul live.json a bougé : on compare le vrai contenu (un seul téléchargement par étiquette)
+    const g=await fetch(location.pathname+"?u="+now,{cache:"no-store"}); if(!g.ok) return; const txt=await g.text(), v=(txt.match(/const APP_V="([^"]+)"/)||[])[1];
+    if(!v||!/<\/html>\s*$/.test(txt)) return;
+    if(v<APP_V||txt.includes(pageScript.textContent)){ pageTag=tag; return; } // rien de neuf (ou serveur en retard)
+    if(!updQuiet()||(dirty&&!(await push()))||!updQuiet()) return; // progression d'abord enregistrée
+    try{ const ks=await caches.keys(); await Promise.all(ks.map(k=>caches.delete(k))); }catch(_){}
+    location.replace(location.pathname+"?v="+encodeURIComponent(v)+"&t="+Date.now());
+  }catch(e){} finally{ updBusy=false; } }
+document.addEventListener("visibilitychange",()=>{ if(document.hidden) hidAt=Date.now(); else { backAt=Date.now(); awayMs=hidAt?backAt-hidAt:0; } });
 try{ document.getElementById("appV").textContent="version "+APP_V; }catch(_){}
 setTimeout(checkUpdate,1500); setInterval(checkUpdate,10*60000);
 window.addEventListener("pageshow",()=>setTimeout(checkUpdate,500)); window.addEventListener("focus",()=>checkUpdate()); window.addEventListener("online",()=>checkUpdate());
@@ -7612,8 +7614,8 @@ function startListeners(){
   try{ unsubs.push(db.collection("onzeol_social").where("u","array-contains",me).onSnapshot(qs=>{ const all={}; qs.forEach(doc=>all[doc.id]=doc.data()); onFriends(all); },()=>{})); }catch(e){}
   unsubs.push(db.collection("onzeol_cups").onSnapshot(qs=>{ const all={}; qs.forEach(doc=>{ const K=doc.data(); if(K&&K.name) all[doc.id]=K; }); onCups(all); },()=>{}));
   unsubs.push(db.collection("onzeol_meta").doc("react").onSnapshot(snap=>{ if(snap.exists) onReact(snap.data()); },()=>{}));
-  unsubs.push(db.collection("onzeol_drafthist").onSnapshot(qs=>{ const L=[]; qs.forEach(doc=>L.push(doc.data())); onDraftHist(L); },()=>{}));
-  unsubs.push(db.collection("onzeol_feed").onSnapshot(qs=>{ const L=[]; qs.forEach(doc=>L.push(doc.data())); feed=L.filter(x=>x&&x.text).sort((a,b)=>b.at-a.at).slice(0,60); if(inJ()) renderLigue(); },()=>{}));
+  unsubs.push(db.collection("onzeol_drafthist").where("players","array-contains",me).onSnapshot(qs=>{ const L=[]; qs.forEach(doc=>L.push(doc.data())); onDraftHist(L); },()=>{}));
+  unsubs.push(db.collection("onzeol_feed").orderBy("at","desc").limit(80).onSnapshot(qs=>{ const L=[]; qs.forEach(doc=>L.push(doc.data())); feed=L.filter(x=>x&&x.text).sort((a,b)=>b.at-a.at).slice(0,60); if(inJ()) renderLigue(); },()=>{}));
   unsubs.push(db.collection("onzeol_meta").doc("main").onSnapshot(snap=>{ const d=snap.exists?snap.data():{}; onMatchData(d.match,d.matches); },()=>{}));
 }
 try{
