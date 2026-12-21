@@ -1,6 +1,6 @@
 {
- "updated": "20/12/2026",
- "matches": "OL 2-2 Union Saint-Gilloise (10/12, C3, buts de Boudache et Tolisso), OL 1-2 Marseille (13/12, L1, but d'Athekame) — notes Maxifoot",
+ "updated": "21/12/2026",
+ "matches": "OL 1-2 Marseille (13/12, L1, but d'Athekame), OL 2-2 Nancy (20/12, Coupe de France, qualif 4-1 aux t.a.b., buts de Kluivert et Nakamura) — notes Maxifoot, LyonFoot, QuatreTroisTrois",
  "rules": "Blessé -3 à -6 selon la durée, suspendu -2 ; moyenne des 2 derniers matchs : >=7.5 +3, >=7 +2, >=6.5 +1, <=4 -2, <=5 -1",
  "players": {
   "pavel-sulc": {
@@ -34,39 +34,24 @@
    "note": "Déchirure à la cuisse à Troyes, pas de reprise collective avant janvier"
   },
   "kail-boudache": {
-   "st": "up",
-   "mod": 3,
-   "note": "8/10 et homme du match contre l'USG (but + passe), entré contre l'OM (poteau)"
+   "st": "down",
+   "mod": -1,
+   "note": "Non noté contre l'OM, 4,5/10 de moyenne contre Nancy malgré la passe pour Kluivert"
   },
   "noah-nartey": {
-   "st": "up",
-   "mod": 1,
-   "note": "6,5/10 contre l'USG, entré en jeu contre l'OM"
-  },
-  "dominik-greif": {
    "st": "down",
-   "mod": -1,
-   "note": "Ménagé contre l'USG, 4,5/10 contre l'OM"
-  },
-  "ruben-kluivert": {
-   "st": "down",
-   "mod": -1,
-   "note": "5/10 contre l'USG, entré en jeu contre l'OM"
+   "mod": -2,
+   "note": "Non noté contre l'OM, 3/10 de moyenne contre Nancy"
   },
   "nicolas-tagliafico": {
    "st": "down",
    "mod": -2,
-   "note": "3,5/10 contre l'USG, 3,5/10 et penalty concédé contre l'OM"
-  },
-  "remi-himbert": {
-   "st": "down",
-   "mod": -2,
-   "note": "4/10 contre l'USG, entré en fin de match contre l'OM"
+   "note": "3,5/10 et penalty concédé contre l'OM, absent contre Nancy"
   },
   "felix-bacher": {
    "st": "down",
    "mod": -1,
-   "note": "5/10 contre l'OM, en difficulté face à Gouiri"
+   "note": "5/10 contre l'OM, 3,5/10 contre Nancy (offre le 2e but) malgré le t.a.b. décisif"
   },
   "remy-descamps": {
    "st": "inj",
@@ -77,6 +62,26 @@
    "st": "inj",
    "mod": -3,
    "note": "Cheville touchée contre l'OM, forfait contre Nancy ; durée non précisée"
+  },
+  "corentin-tolisso": {
+   "st": "down",
+   "mod": -2,
+   "note": "4/10 contre l'OM, 4/10 de moyenne contre Nancy"
+  },
+  "abner-vinicius": {
+   "st": "down",
+   "mod": -1,
+   "note": "5,5/10 contre l'OM, 4/10 de moyenne contre Nancy"
+  },
+  "khalis-merah": {
+   "st": "down",
+   "mod": -1,
+   "note": "5,5/10 contre l'OM, 4/10 de moyenne contre Nancy (sauvetage sur la ligne)"
+  },
+  "keito-nakamura": {
+   "st": "up",
+   "mod": 2,
+   "note": "7,5/10 contre l'OM, buteur et 6,5/10 de moyenne contre Nancy"
   }
  },
  "fixtures": [
@@ -164,10 +169,66 @@
    "away": "OL",
    "comp": "Ligue 1 · J15",
    "score": null
+  },
+  {
+   "id": "2027-01-09-endoume-ol",
+   "date": "2027-01-09T17:00:00+01:00",
+   "home": "Endoume",
+   "away": "OL",
+   "comp": "Coupe de France · 16es",
+   "score": null
   }
  ],
- "newsUpdated": "20/12/2026",
+ "newsUpdated": "21/12/2026",
  "news": [
+  {
+   "d": "2026-12-21T08:37",
+   "tag": "match",
+   "t": "Endoume-OL au Vélodrome ? Le maire de Marseille pousse",
+   "s": "Tiré face à l'US Endoume (Régional 1) en 16es de finale, l'OL pourrait jouer au Vélodrome : Benoît Payan souhaite ouvrir le stade au petit club marseillais.",
+   "src": "Foot Mercato",
+   "url": "https://www.footmercato.net/a3759761648249989457-coupe-de-france-le-maire-de-marseille-souhaite-ouvrir-le-velodrome-a-lus-endoume-contre-lol"
+  },
+  {
+   "d": "2026-12-21T07:55",
+   "tag": "infirmerie",
+   "t": "Openda, un prêt gâché par les blessures",
+   "s": "Absent depuis le 26 novembre après un nouveau choc sur sa fissure du péroné, l'attaquant prêté par la Juventus n'a toujours aucune date de retour.",
+   "src": "LyonFoot",
+   "url": "https://lyonfoot.com/article/15257/lois-openda-pret-contrarie-blessures"
+  },
+  {
+   "d": "2026-12-21T07:00",
+   "tag": "match",
+   "t": "Le sauvetage de Merah fâche Nancy",
+   "s": "Oswald Tanchot estime que la tête repoussée par Khalis Merah en fin de match avait franchi la ligne et que Himbert méritait le rouge.",
+   "src": "LyonFoot",
+   "url": "https://lyonfoot.com/article/15258/sauvetage-khalis-merah-coeur-colere-nanceienne"
+  },
+  {
+   "d": "2026-12-21T05:54",
+   "tag": "match",
+   "t": "Coupe de France : l'OL ira défier Endoume en 16es",
+   "s": "Le tirage a offert aux Lyonnais le petit poucet marseillais, pensionnaire de Régional 1. Le match se jouera le 9 ou le 10 janvier.",
+   "src": "LyonFoot",
+   "url": "https://lyonfoot.com/article/15255/coupe-de-france-l-ol-se-deplacera-a-marseille-pour-defier-le-petit-poucet-endoume-catalans-en-16es"
+  },
+  {
+   "d": "2026-12-20T22:30",
+   "tag": "joueurs",
+   "t": "Greif : « trop d'erreurs », la trêve tombe à pic",
+   "s": "Héros de la séance de tirs au but, le gardien slovaque reconnaît que l'équipe commet trop d'erreurs et a besoin de souffler mentalement.",
+   "src": "Foot01",
+   "url": "https://www.foot01.com/ol/ol-trop-derreurs-le-sauveur-lyonnais-dit-stop"
+  },
+  {
+   "d": "2026-12-20T20:09",
+   "tag": "mercato",
+   "t": "Toujours sans vrai 9, l'OL cherche un attaquant",
+   "s": "Encore privé d'avant-centre contre Nancy, Lyon veut se renforcer en janvier ; les noms de Norman Bassette et Fábio Carvalho circulent.",
+   "src": "Daily Mercato",
+   "url": "https://www.dailymercato.com/news/mercato-ol-nancy-tirs-au-but-attaquant-janvier"
+  },
   {
    "d": "2026-12-20T17:40",
    "tag": "match",
@@ -359,82 +420,10 @@
    "s": "Évalué à près de 34 M€ par le CIES, le milieu de 19 ans figure parmi les jeunes les plus susceptibles de rejoindre un club très riche. Titulaire dans 8 des 10 derniers matchs sous Vicens, il est sous contrat jusqu'en 2029.",
    "src": "LyonFoot",
    "url": "https://www.lyonfoot.com/article/15222/ol-khalis-merah-la-prochaine-grosse-vente-de-lyon"
-  },
-  {
-   "d": "2026-12-17T08:00",
-   "tag": "mercato",
-   "t": "Tagliafico tenté par un retour en Argentine ?",
-   "s": "En fin de contrat en juin, le latéral est réclamé par le président d'Independiente, son club formateur ; River et Boca seraient aussi intéressés.",
-   "src": "Olympique-et-Lyonnais",
-   "url": "https://www.olympique-et-lyonnais.com/ol-mercato-nicolas-tagliafico-de-retour-en-argentine-la-saison-prochaine,417091.html"
-  },
-  {
-   "d": "2026-12-17T06:08",
-   "tag": "feminines",
-   "t": "Les Lyonnes battent Häcken et finissent 1res de la phase de C1",
-   "s": "Malgré l'expulsion de Melchie Dumornay dès la 18e minute, l'OL Lyonnes s'impose 2-0 (Yohannes, Paralluelo) et profite de la défaite du Barça au Bayern pour terminer en tête. Dumornay devrait manquer les quarts.",
-   "src": "LyonFoot",
-   "url": "https://www.lyonfoot.com/article/15221/ligue-des-champions-feminine-l-ol-lyonnes-s-impose-contre-le-bk-hacken-2-0-et-termine-en-tete"
-  },
-  {
-   "d": "2026-12-16T09:30",
-   "tag": "club",
-   "t": "JO d'hiver 2030 : l'OL pourrait devoir s'exiler",
-   "s": "Le Groupama Stadium et Gerland sont candidats pour les cérémonies des Jeux d'hiver 2030. Le stade choisi serait bloqué une cinquantaine de jours, ce qui pourrait priver l'OL d'environ cinq matchs à domicile.",
-   "src": "LyonFoot",
-   "url": "https://www.lyonfoot.com/article/15215/l-ol-contraint-de-delocaliser-plusieurs-matchs-en-2030-en-raison-des-jeux-olympiques-d-hiver"
-  },
-  {
-   "d": "2026-12-16T08:32",
-   "tag": "club",
-   "t": "L'OL, 2e meilleure équipe de L1 sur l'année 2026",
-   "s": "Sur l'année civile, Lyon a pris 56 points en Ligue 1, derrière le PSG (75) mais devant Rennes, Monaco et Marseille, malgré un changement d'entraîneur et une fin d'année frustrante.",
-   "src": "LyonFoot",
-   "url": "https://www.lyonfoot.com/article/15214/ligue-1-l-ol-est-la-deuxieme-meilleure-equipe-de-l-annee-2026"
-  },
-  {
-   "d": "2026-12-16T08:00",
-   "tag": "mercato",
-   "t": "Nuamah, seul vrai atout à vendre cet hiver ?",
-   "s": "Contraint de vendre avant d'acheter, l'OL dispose de peu de joueurs à forte valeur marchande en janvier, l'ailier ghanéen faisant figure d'exception.",
-   "src": "Olympique-et-Lyonnais",
-   "url": "https://www.olympique-et-lyonnais.com/mercato-nuamah-seule-vraie-valeur-marchande-de-lol-cet-hiver,417029.html"
-  },
-  {
-   "d": "2026-12-15T19:00",
-   "tag": "match",
-   "t": "27 tirs pour un seul but : le bilan de l'Olympico",
-   "s": "Le podcast « Entre deux matchs » revient sur la défaite contre l'OM malgré une énorme domination, dresse le bilan de l'année 2026 et prépare le 32e de finale contre Nancy.",
-   "src": "LyonFoot",
-   "url": "https://www.lyonfoot.com/article/15208/entre-deux-matchs-apres-l-olympico-quel-bilan-tirer-de-l-annee-2026"
-  },
-  {
-   "d": "2026-12-15T12:00",
-   "tag": "match",
-   "t": "Penalty de Tagliafico : Turpin s'explique",
-   "s": "Les images de la caméra embarquée de Clément Turpin montrent pourquoi il a sifflé penalty pour l'OM après le contact sur Gouiri, et pourquoi Tagliafico n'a reçu qu'un jaune. Le débat n'est pas clos pour autant.",
-   "src": "LyonFoot",
-   "url": "https://www.lyonfoot.com/article/15205/ol-om-pourquoi-l-arbitrage-de-clement-turpin-fait-debat"
-  },
-  {
-   "d": "2026-12-15T09:30",
-   "tag": "match",
-   "t": "Romain Lissorgue au sifflet pour OL-Nancy",
-   "s": "L'arbitre de 35 ans dirigera le 32e de finale de Coupe de France dimanche à 14h45 au Parc OL, sans assistance vidéo. Nancy est actuellement deuxième de Ligue 2.",
-   "src": "Olympique-et-Lyonnais",
-   "url": "https://www.olympique-et-lyonnais.com/coupe-de-france-romain-lissorgue-arbitrera-ol-nancy,416971.html"
-  },
-  {
-   "d": "2026-12-15T08:01",
-   "tag": "joueurs",
-   "t": "Tagliafico, une fin de contrat sous les sifflets",
-   "s": "Titulaire lors des deux derniers matchs, l'Argentin de 34 ans a été chahuté par une partie du public. En fin de contrat l'été prochain, il pourrait partir dès le mercato d'hiver.",
-   "src": "Olympique-et-Lyonnais",
-   "url": "https://www.olympique-et-lyonnais.com/ol-tagliafico-une-fin-daventure-qui-tourne-au-vinaigre,416986.html"
   }
  ],
  "table": {
-  "updated": "18/12/2026",
+  "updated": "21/12/2026",
   "round": "J14",
   "rows": [
    {
