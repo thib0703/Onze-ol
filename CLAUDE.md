@@ -30,3 +30,6 @@
   sans carte note ≥ 86 — les Classiques ne comptent pas, +10 %/pack, max ×3) × rattrapage d'équipe (`clubPower` vs moyenne, ×0,8 à ×2), total ×0,8 à ×4.
   S'applique aux packs Classique/Épique/Légende (y compris offerts), favorise les grosses NOTES (`wLuck`, `drawSpecial`).
   Garantie `vbigN` : après 15 Packs Légende sans carte 89+, le suivant en contient une. Badge visible `luckHTML` en boutique.
+- 💾 Sauvegarde joueur (déc. 2026, `save`/`push`/`loadMine`/`readMine`) : ne jamais écrire `onzeol_users/{uid}` autrement que par `push()`.
+  Rien n'est écrit avant d'avoir lu le serveur (`loaded`) ; écriture en transaction avec `rev`/`sid` (un vieil appareil n'écrase pas une version
+  plus récente) ; ce qui n'est pas confirmé reste dans `localStorage` `gl_save_<uid>` et repart au lancement suivant.

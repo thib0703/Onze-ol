@@ -2115,7 +2115,7 @@ $("#reset").onclick=e=>{ if(!resetArm){resetArm=true;e.target.textContent="Sûr 
 let lastToast=""; function toast(t,bad){ lastToast=String(t||""); const el=$("#toast"); el.textContent=t; el.style.background=bad?"#b4432b":"#1f8a4c"; el.style.display="block"; clearTimeout(toast.t); toast.t=setTimeout(()=>el.style.display="none",2500); }
 async function saveNow(msg){
   const b=$("#saveBtn"); b.disabled=true; b.textContent="Sauvegarde…";
-  compos[me].savedAt=Date.now(); cache(); clearTimeout(saveT); dirty=true;
+  compos[me].savedAt=Date.now(); cache(); clearTimeout(saveT); dirty=true; editN++;
   const ok=await push();
   b.disabled=false;
   if(ok){ b.textContent="✓ "+msg; b.classList.add("done"); toast(msg+" ✓"); setTimeout(()=>{b.textContent="💾 Sauvegarder la compo";b.classList.remove("done");},2500); }
@@ -7476,7 +7476,7 @@ function cgTeaser(){ const M=$("#cardModal"); M.innerHTML=`<div class="cm-box" s
   <button class="btn" id="cgTzX" style="margin-top:10px">J'ai hâte !</button></div>`; M.classList.add("open"); $("#cgTzX").onclick=()=>M.classList.remove("open"); M.onclick=e=>{ if(e.target===M) M.classList.remove("open"); }; cgCdTick(); }
 function openCards(from){ if(!cgLive()){ cgTeaser(); return; } cgBack=from==="online"?"online":"solo"; NAV_OF.cards=cgBack==="online"?"nOnline":"nSolo"; if(!(cgCur&&cgSel==="game")) cgSel=null; setMode("cards"); }
 
-const APP_V="2026-12-09a"; // affichage seulement : la détection des mises à jour est automatique
+const APP_V="2026-12-21a"; // affichage seulement : la détection des mises à jour est automatique
 let updShown=false, lastUpdCheck=0, pageTag=null;
 // Demande seulement l'en-tête de la page (requête HEAD, quelques octets) : si GitHub a publié une nouvelle
 // version, son ETag / date de modification change. Rien à mettre à jour à la main.
@@ -7488,8 +7488,8 @@ async function checkUpdate(){ if(updShown) return; const now=Date.now(); if(now-
   const m=[0,tag]; if(m[1]!==pageTag){
     // Mise à jour automatique et silencieuse si rien d'important n'est en cours (une seule tentative par version)
     let tried=""; try{ tried=localStorage.getItem("gl_upd_try")||""; }catch(_){}
-    const busy=(typeof sharedLive==="function"&&sharedLive())||document.querySelector(".modal.open,.tradeui.open,.tipov");
-    if(tried!==m[1]&&!busy){ try{ localStorage.setItem("gl_upd_try",m[1]); }catch(_){} try{ if(typeof dirty!=="undefined"&&dirty) await push(); }catch(_){}
+    const busy=(typeof sharedLive==="function"&&sharedLive())||document.querySelector(".modal.open,.tradeui.open,.tipov")||(typeof dirty!=="undefined"&&dirty&&!(await push()));
+    if(tried!==m[1]&&!busy){ try{ localStorage.setItem("gl_upd_try",m[1]); }catch(_){} 
       try{ const ks=await caches.keys(); await Promise.all(ks.map(k=>caches.delete(k))); }catch(_){}
       try{ const r=await navigator.serviceWorker?.getRegistration(); await r?.update(); }catch(_){}
       location.replace(location.pathname+"?v="+encodeURIComponent(m[1])+"&t="+Date.now()); return; }
@@ -7507,7 +7507,8 @@ document.addEventListener("visibilitychange",()=>{ if(document.visibilityState==
 // ---------- Synchro Firebase (comptes) ----------
 let db=null, saveT=null, dirty=false, unsubs=[];
 function setSync(t,cls){ const s=$("#sync"); s.textContent=t; s.className="sync "+(cls||""); }
-function cache(){ try{localStorage.setItem("onze-ol-cache2",JSON.stringify(compos));}catch(e){} }
+// Copie de tous les clubs, seulement pour afficher vite au lancement. Si elle ne rentre plus, on l'efface : jamais de vieille copie.
+let cacheT=null; function cache(){ if(cacheT) return; cacheT=setTimeout(()=>{ cacheT=null; try{ localStorage.setItem("onze-ol-cache2",JSON.stringify(compos)); }catch(e){ try{ localStorage.removeItem("onze-ol-cache2"); }catch(_){} } },3000); }
 // 🪙 Historique des pièces : chaque variation est notée avec le dernier message affiché (toucher le compteur de pièces)
 function coinTrack(){ try{ if(!me) return; const c=W(); if(!c||typeof c.coins!=="number") return; if(c.cl0==null){ c.cl0=c.coins; return; } const d=c.coins-c.cl0; if(!d) return;
   c.cLog=[{at:Date.now(),n:d,w:/🪙|pièce|Pack|vend|achet|enchère|Pass|Objectif|Classement|Défi|Carrière|Quiz|victoire|nul|défaite/i.test(lastToast)?lastToast.slice(0,90):"",s:c.coins},...(c.cLog||[])].slice(0,80); c.cl0=c.coins; }catch(e){} }
@@ -7515,14 +7516,62 @@ function showCoinLog(){ const c=W(), L=c.cLog||[]; const M=$("#cardModal");
   M.innerHTML=`<div class="cm-box"><h3 style="margin:0 0 6px">🪙 Historique des pièces</h3><div class="cm-note">Solde : <b>${(c.coins||0).toLocaleString("fr-FR")} 🪙</b></div>
     <div style="text-align:left;max-height:55vh;overflow:auto;font-size:12.5px">${L.length?L.map(x=>`<div style="display:flex;gap:8px;padding:5px 0;border-bottom:1px solid #ffffff14"><b style="min-width:58px;color:${x.n>0?"#7ee2a0":"#ff8a8a"}">${x.n>0?"+":""}${x.n.toLocaleString("fr-FR")}</b><span style="flex:1">${esc(x.w||"—")}</span><small class="mute">${new Date(x.at).toLocaleString("fr-FR",{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"})}</small></div>`).join(""):`<div class="mute">Rien encore : l'historique démarre maintenant.</div>`}</div>
     <div class="mbtns"><button class="btn ghost" id="clX">Fermer</button></div></div>`; M.classList.add("open"); $("#clX").onclick=()=>M.classList.remove("open"); }
-function save(){ setTimeout(coinTrack,60); cache(); dirty=true; clearTimeout(saveT); saveT=setTimeout(push,400); }
+// 💾 Sauvegarde du joueur (déc. 2026). Règles :
+// 1. rien n'est écrit tant que la progression du serveur n'a pas été lue (`loaded`) : une vieille copie ne peut plus l'écraser ;
+// 2. ce qui n'est pas encore confirmé par le serveur est gardé sur le téléphone (`gl_save_<uid>`) et renvoyé au lancement suivant ;
+// 3. chaque version a un numéro (`rev`) et un identifiant (`sid`) : un appareil resté sur une ancienne version ne remplace pas une plus récente.
+let loaded=false, editN=0, baseK="", baseRev=0, sentK=[], pushP=null, pushTry=0, jT=null, retryT=null, warned=false;
+const verK=d=>(d.sid||"")+"|"+(d.updated||0);
+const jKey=u=>"gl_save_"+u;
+function resetSave(){ loaded=false; dirty=false; baseK=""; baseRev=0; sentK=[]; pushTry++; pushP=null; warned=false; clearTimeout(saveT); clearTimeout(jT); clearTimeout(retryT); }
+function setBase(d){ baseK=verK(d); baseRev=d.rev||0; sentK=[]; }
+function journal(){ clearTimeout(jT); jT=null; if(!loaded||!me||!dirty) return; let t; try{ t=JSON.stringify({base:baseK,rev:baseRev,sent:sentK,at:Date.now(),data:C(me)}); localStorage.setItem(jKey(me),t); }
+  catch(e){ try{ localStorage.removeItem("onze-ol-cache2"); localStorage.setItem(jKey(me),t); }catch(_){} } }
+// Les trophées peuvent aussi être ajoutés par le serveur : on garde toujours ceux des deux côtés
+function mergeTro(to,from){ const A=(from&&from.trophies)||[]; if(!A.length) return; const T=to.trophies=to.trophies||[]; const ids=new Set(T.map(x=>x&&x.id)); A.forEach(x=>{ if(x&&!ids.has(x.id)) T.push(x); }); }
+function keepLost(u,data){ try{ localStorage.setItem("gl_lost_"+u,JSON.stringify({at:Date.now(),data})); }catch(e){} }
+function save(){ setTimeout(coinTrack,60); cache(); dirty=true; editN++; if(!loaded) return; if(!jT) jT=setTimeout(journal,100); clearTimeout(saveT); saveT=setTimeout(push,400); }
 async function push(){
-  if(!db||!me){ return false; }
-  const data={...C(me), name:NAMES[me]||"?", updated:Date.now()};
-  try{ await db.collection("onzeol_users").doc(me).set(data); }
-  catch(e){ setSync("⚠️ Enregistrement impossible, réessaie","err"); return false; }
-  dirty=false; setSync("✓ Synchronisé","ok"); return true;
+  if(!db||!me||!loaded) return false;
+  while(pushP){ await pushP; if(!me||!loaded) return false; if(!dirty) return true; }
+  const p=pushP=doPush(); try{ return await p; } finally{ if(pushP===p) pushP=null; }
 }
+async function doPush(){
+  clearTimeout(saveT); clearTimeout(retryT);
+  const u=me, n=editN, tk=++pushTry, ref=db.collection("onzeol_users").doc(u);
+  const data=JSON.parse(JSON.stringify({...C(u), name:NAMES[u]||"?", updated:Date.now(), sid:Date.now().toString(36)+Math.random().toString(36).slice(2,7)}));
+  sentK=[...sentK,verK(data)].slice(-40); journal();
+  let newer=null, tm;
+  try{
+    await Promise.race([ db.runTransaction(async tx=>{ newer=null; const sn=await tx.get(ref); if(tk!==pushTry) throw new Error("abandon");
+        const sv=sn.exists?(sn.data()||{}):null, k=sv&&verK(sv);
+        if(sv&&k!==baseK&&!sentK.includes(k)&&(sv.rev||0)>=baseRev){ newer=sv; throw new Error("plus récent"); }
+        if(sv) mergeTro(data,sv); data.rev=Math.max(baseRev,(sv&&sv.rev)||0)+1; tx.set(ref,data); }),
+      new Promise((_,no)=>{ tm=setTimeout(()=>no(new Error("délai dépassé")),20000); }) ]);
+    clearTimeout(tm);
+  }catch(e){ clearTimeout(tm); if(me!==u||tk!==pushTry) return false; pushTry++;
+    if(newer){ keepLost(u,C(u)); compos[u]=norm(newer); setBase(newer); dirty=false; try{ localStorage.removeItem(jKey(u)); }catch(_){}
+      setSync("✓ Synchronisé","ok"); toast("Progression plus récente chargée (jouée sur un autre appareil)"); try{ render(); renderCoins(); }catch(_){} return true; }
+    console.warn("Sauvegarde",e); journal(); setSync("⚠️ Pas encore enregistré en ligne ("+(e.code||e.message)+") : gardé sur ce téléphone","err");
+    if(!warned){ warned=true; toast("⚠️ Connexion difficile : ta progression est gardée sur ce téléphone et sera renvoyée",true); }
+    retryT=setTimeout(()=>{ if(dirty) push(); },10000); return false; }
+  if(me!==u||tk!==pushTry) return false;
+  setBase(data); mergeTro(C(u),data); warned=false;
+  if(editN===n){ dirty=false; clearTimeout(jT); jT=null; try{ localStorage.removeItem(jKey(u)); }catch(_){} } else { journal(); clearTimeout(saveT); saveT=setTimeout(push,400); }
+  setSync("✓ Synchronisé","ok"); return true;
+}
+// Progression reçue du serveur au lancement + ce que ce téléphone n'avait pas réussi à envoyer
+function loadMine(d){ compos[me]=norm(d); setBase(d); loaded=true; dirty=false;
+  let j=null; try{ j=JSON.parse(localStorage.getItem(jKey(me))||"null"); }catch(e){} if(!j||!j.data) return;
+  const k=verK(d); if(j.base===k||(j.sent||[]).includes(k)||(d.rev||0)<(j.rev||0)){ compos[me]=norm(j.data); mergeTro(compos[me],d); editN++; dirty=true; journal(); saveT=setTimeout(push,400); setTimeout(()=>toast("💾 Progression récupérée depuis ce téléphone"),900); }
+  else { keepLost(me,j.data); try{ localStorage.removeItem(jKey(me)); }catch(_){} } }
+// Lecture de la progression au lancement : on réessaie jusqu'à y arriver, sans jamais jouer sur une vieille copie
+async function readMine(uref,u){ let el=null; try{ for(;;){ let tm; try{ const s=await Promise.race([uref.get({source:"server"}),new Promise((_,no)=>{ tm=setTimeout(()=>no(new Error("délai dépassé")),12000); })]); clearTimeout(tm); return me===u?s:null; }
+    catch(e){ clearTimeout(tm); if(me!==u) return null; setSync("⚠️ Connexion impossible, nouvel essai…","err");
+      if(!el){ el=document.createElement("div"); el.className="tipov"; el.style.zIndex=150; el.innerHTML=`<div class="tipbox"><h3>📶 Connexion en cours…</h3><div class="tipx">Le jeu attend de récupérer ta progression avant de démarrer, pour ne rien effacer. Vérifie ta connexion : ça repart tout seul.</div></div>`; document.body.appendChild(el); }
+      await new Promise(r=>setTimeout(r,3000)); if(me!==u) return null; } } } finally{ if(el) el.remove(); } }
+const flushSave=()=>{ if(dirty&&loaded){ journal(); push(); } };
+window.addEventListener("pagehide",flushSave); window.addEventListener("online",flushSave); document.addEventListener("visibilitychange",flushSave);
 async function importLegacy(name){
   // Récupère les compos de l'ancienne version (Thib / Val) une seule fois
   const key=slug(name); if(key!=="thib"&&key!=="val") return;
@@ -7530,7 +7579,7 @@ async function importLegacy(name){
     const lref=db.collection("families").doc(ROOM); const ls=await lref.get(); const L=ls.exists?ls.data():{};
     if(!L[key]||(L.claimed||{})[key]) return;
     const c=norm(L[key]); if(!Object.keys(c.slots).length&&!c.library.length) return;
-    compos[me]=Object.assign(c,{coins:compos[me].coins||300}); await push(); await lref.set({claimed:{[key]:me}},{merge:true});
+    compos[me]=Object.assign(c,{coins:compos[me].coins||300}); dirty=true; editN++; await push(); await lref.set({claimed:{[key]:me}},{merge:true});
     toast("Tes compos de l'ancienne version ont été récupérées ✓"); render();
   }catch(e){}
 }
@@ -7538,12 +7587,14 @@ function startListeners(){
   unsubs.forEach(u=>u()); unsubs=[];
   unsubs.push(db.collection("onzeol_users").onSnapshot(qs=>{
     const seen={};
-    qs.forEach(doc=>{ const d=doc.data()||{}; seen[doc.id]=1; NAMES[doc.id]=d.name||"?"; if(doc.id===me&&dirty) return; compos[doc.id]=norm(d); });
+    qs.forEach(doc=>{ const d=doc.data()||{}; seen[doc.id]=1; NAMES[doc.id]=d.name||"?"; 
+      if(doc.id===me){ if(!loaded) return; const k=verK(d); if(k===baseK||sentK.includes(k)){ mergeTro(C(me),d); return; } // déjà à jour ici
+        if(dirty||pushP||(d.rev||0)<baseRev) return; setBase(d); } // en cours d'envoi (l'envoi tranche) ou version dépassée
+      compos[doc.id]=norm(d); });
     for(const id of Object.keys(NAMES)) if(!seen[id]&&id!==me) delete NAMES[id];
     try{ localStorage.setItem("onze-ol-names2",JSON.stringify(NAMES)); }catch(e){}
     setSync("✓ Synchronisé","ok"); clearTimeout(window.__usrT); // ⚡ on regroupe les mises à jour rapprochées (moins de calculs, appli plus fluide)
     window.__usrT=setTimeout(()=>{ cache(); render(); renderCoins(); if(mode==="match") renderMatch(); if(mode==="draft") renderDraft(); if(mode==="collec"&&!$("#packfx").classList.contains("open")) renderCollec(); if(mode==="social") try{ renderSocial(); }catch(_){} },350);
-    if(dirty) push();
   },()=>setSync("⚠️ Synchro coupée — recharge la page","err")));
   unsubs.push(db.collection("onzeol_drafts").onSnapshot(qs=>{ const all={}; qs.forEach(doc=>all[doc.id]=doc.data()); onDraftData(all); },()=>{}));
   try{ unsubs.push(db.collection("onzeol_ltrades").where("players","array-contains",me).onSnapshot(qs=>{ const all={}; qs.forEach(d=>all[d.id]=d.data()); onLTrades(all); },()=>{})); }catch(e){}
@@ -7570,17 +7621,16 @@ try{
   db=firebase.firestore();
   firebase.auth().onAuthStateChanged(async user=>{
     if(!user||user.isAnonymous){
-      unsubs.forEach(u=>u()); unsubs=[]; me=null;
+      unsubs.forEach(u=>u()); unsubs=[]; resetSave(); me=null;
       $("#start").style.display="flex"; setSync("Non connecté",""); return;
     }
-    me=user.uid; C(me);
+    resetSave(); me=user.uid; C(me);
     setSync("Connexion…","");
     const uref=db.collection("onzeol_users").doc(me);
-    try{
-      const s=await uref.get();
-      if(s.exists){ const d=s.data(); NAMES[me]=d.name||"?"; compos[me]=norm(d); }
-      else { NAMES[me]=pendingName||($("#aName").value.trim())||user.email.split("@")[0]; compos[me]=blank(); compos[me].coins=300; await push(); await importLegacy(NAMES[me]); setTimeout(()=>toast("Bienvenue ! 300 🪙 offertes pour ton premier pack"),800); }
-    }catch(e){ setSync("⚠️ Accès refusé : règles Firebase à mettre à jour","err"); }
+    const s=await readMine(uref,user.uid); if(!s) return;
+    if(s.exists){ const d=s.data(); NAMES[me]=d.name||"?"; loadMine(d); }
+    else { NAMES[me]=pendingName||($("#aName").value.trim())||user.email.split("@")[0]; compos[me]=blank(); compos[me].coins=300; loaded=true; dirty=true; editN++; await push(); await importLegacy(NAMES[me]); setTimeout(()=>toast("Bienvenue ! 300 🪙 offertes pour ton premier pack"),800); }
+    if(me!==user.uid) return;
     pendingName=null; $("#aPass").value="";
     choose(me); startListeners(); setTimeout(()=>{ if(me){ starterPack(); loginStreak(); dailyBonus(); claimRewards(); refreshNotifToken(); try{ checkBirthday(); }catch(e){} try{ checkHolidays(); }catch(e){} setTimeout(()=>{ try{ tcgEliteClaim(); }catch(e){} try{ ladClaim("solo"); }catch(e){} try{ ladClaim("tcg"); }catch(e){} try{ seasonNews(); }catch(e){} },8000); setTimeout(()=>{ try{ askBirthday(); }catch(e){} },9000); renderCoins(); badgeLigue(); tip("welcome",()=>starterPrompt(()=>tip("tab_"+mode))); } },1500);
   });
