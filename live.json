@@ -1,5 +1,5 @@
 {
- "updated": "21/12/2026",
+ "updated": "22/12/2026",
  "matches": "OL 1-2 Marseille (13/12, L1, but d'Athekame), OL 2-2 Nancy (20/12, Coupe de France, qualif 4-1 aux t.a.b., buts de Kluivert et Nakamura) — notes Maxifoot, LyonFoot, QuatreTroisTrois",
  "rules": "Blessé -3 à -6 selon la durée, suspendu -2 ; moyenne des 2 derniers matchs : >=7.5 +3, >=7 +2, >=6.5 +1, <=4 -2, <=5 -1",
  "players": {
@@ -20,18 +20,18 @@
   },
   "mads-bidstrup": {
    "st": "inj",
-   "mod": -4,
-   "note": "Douleur au pied : reprise partielle à l'écart du groupe, pas de retour avant 2027"
+   "mod": -3,
+   "note": "Douleur au pied : pourrait reprendre avec le groupe le 29/12"
   },
   "lois-openda": {
    "st": "inj",
    "mod": -4,
-   "note": "Fissure au péroné aggravée, Vicens ne donne aucune date ; retour possible seulement en 2027"
+   "note": "Fissure au péroné aggravée : pas de retour avant mi-janvier au mieux (L'Équipe)"
   },
   "alejandro-rodriguez": {
    "st": "inj",
-   "mod": -4,
-   "note": "Déchirure à la cuisse à Troyes, pas de reprise collective avant janvier"
+   "mod": -3,
+   "note": "Déchirure à la cuisse à Troyes, retour possible à la reprise du 29/12"
   },
   "kail-boudache": {
    "st": "down",
@@ -85,17 +85,6 @@
   }
  },
  "fixtures": [
-  {
-   "id": "2026-11-21-lille-ol",
-   "date": "2026-11-21T20:45:00+01:00",
-   "home": "Lille",
-   "away": "OL",
-   "comp": "Ligue 1 · J11",
-   "score": [
-    0,
-    1
-   ]
-  },
   {
    "id": "2026-11-26-ol-lillestrom",
    "date": "2026-11-26T21:00:00+01:00",
@@ -172,30 +161,78 @@
   },
   {
    "id": "2027-01-09-endoume-ol",
-   "date": "2027-01-09T17:00:00+01:00",
+   "date": "2027-01-08T21:00:00+01:00",
    "home": "Endoume",
    "away": "OL",
    "comp": "Coupe de France · 16es",
    "score": null
   }
  ],
- "newsUpdated": "21/12/2026",
+ "newsUpdated": "22/12/2026",
  "news": [
   {
-   "d": "2026-12-21T08:37",
+   "d": "2026-12-22T09:35",
    "tag": "match",
-   "t": "Endoume-OL au Vélodrome ? Le maire de Marseille pousse",
-   "s": "Tiré face à l'US Endoume (Régional 1) en 16es de finale, l'OL pourrait jouer au Vélodrome : Benoît Payan souhaite ouvrir le stade au petit club marseillais.",
-   "src": "Foot Mercato",
-   "url": "https://www.footmercato.net/a3759761648249989457-coupe-de-france-le-maire-de-marseille-souhaite-ouvrir-le-velodrome-a-lus-endoume-contre-lol"
+   "t": "Sept matchs en janvier, un mois charnière pour l'OL",
+   "s": "Le Mans, Endoume, Lorient, Jagiellonia, Strasbourg, Leverkusen puis Lille : Lyon enchaîne sept rencontres en quatre semaines, avec la qualification européenne en jeu fin janvier.",
+   "src": "LyonFoot",
+   "url": "https://www.lyonfoot.com/article/15273/ol-face-mois-janvier-particulierement-decisif"
   },
   {
-   "d": "2026-12-21T07:55",
+   "d": "2026-12-22T09:25",
    "tag": "infirmerie",
-   "t": "Openda, un prêt gâché par les blessures",
-   "s": "Absent depuis le 26 novembre après un nouveau choc sur sa fissure du péroné, l'attaquant prêté par la Juventus n'a toujours aucune date de retour.",
+   "t": "Openda absent au moins jusqu'à mi-janvier",
+   "s": "Rechuté au péroné fin novembre, l'attaquant belge ne devrait pas revenir avant la mi-janvier au mieux. Bidstrup et Alejandro Gomes Rodriguez pourraient eux reprendre dès le 29 décembre.",
+   "src": "Olympique-et-Lyonnais",
+   "url": "https://olympique-et-lyonnais.com/ol-lois-openda-absent-encore-un-mois-au-mieux,417548.html"
+  },
+  {
+   "d": "2026-12-22T07:15",
+   "tag": "mercato",
+   "t": "Un ailier en prêt dans le viseur de Lyon",
+   "s": "Privé d'Openda et de Šulc, et avec un Nuamah sur le départ, l'OL songerait à prêter un ailier cet hiver. Anthony Musaba serait plutôt une piste pour l'été.",
    "src": "LyonFoot",
-   "url": "https://lyonfoot.com/article/15257/lois-openda-pret-contrarie-blessures"
+   "url": "https://www.lyonfoot.com/article/15270/mercato-ol-recherche-ailier-pret"
+  },
+  {
+   "d": "2026-12-22T00:08",
+   "tag": "match",
+   "t": "Endoume cherche toujours un stade pour recevoir l'OL",
+   "s": "Le Vélodrome coûterait trop cher à sécuriser et Malpassé a été refusé : le club de Régional 1 étudie Martigues, Fos-sur-Mer ou Aubagne.",
+   "src": "Stéphane Larue",
+   "url": "https://stephanelarue.com/endoume-renonce-au-velodrome-et-n-a-plus-malpasse-pour-recevoir-l-ol/"
+  },
+  {
+   "d": "2026-12-21T22:00",
+   "tag": "match",
+   "t": "Lyon-Nancy : l'arbitre avait vu juste",
+   "s": "Le but nancéien refusé dans le temps additionnel, qui avait fâché le banc lorrain, était bien irrégulier selon une analyse image par image.",
+   "src": "Foot01",
+   "url": "https://www.foot01.com/ol/ol-larbitre-de-lyon-nancy-enfin-innocente"
+  },
+  {
+   "d": "2026-12-21T16:50",
+   "tag": "match",
+   "t": "Endoume-OL fixé au vendredi 8 janvier à 21h",
+   "s": "Le 16e de finale de Coupe de France sera diffusé sur beIN Sports, cinq jours après le déplacement au Mans en Ligue 1.",
+   "src": "Olympique-et-Lyonnais",
+   "url": "https://www.olympique-et-lyonnais.com/coupe-de-france-lol-se-deplacera-a-marseille-endoume-le-8-janvier-21h,417524.html"
+  },
+  {
+   "d": "2026-12-21T11:40",
+   "tag": "mercato",
+   "t": "Kalimuendo, une option en prêt ?",
+   "s": "Peu utilisé à Nottingham Forest, l'ancien Rennais intéresserait Lyon et Lens pour un prêt cet hiver, selon plusieurs médias.",
+   "src": "LyonFoot",
+   "url": "https://www.lyonfoot.com/article/15266/mercato-arnaud-kalimuendo-piste-creuser"
+  },
+  {
+   "d": "2026-12-21T11:00",
+   "tag": "club",
+   "t": "Le Groupama Stadium sonne plus creux",
+   "s": "Seulement 22 921 spectateurs contre Nancy : la moyenne de l'OL à domicile recule de 8,6 % depuis septembre, et de 12,5 % en Ligue 1.",
+   "src": "LyonFoot",
+   "url": "https://lyonfoot.com/article/15260/affluence-baisse-confirme-heure-bilan"
   },
   {
    "d": "2026-12-21T07:00",
@@ -372,54 +409,6 @@
    "s": "La DNCG a sanctionné Marseille d'un point ferme : Lyon, 4e, pointe désormais à trois longueurs de la deuxième place.",
    "src": "BUT! Football Club",
    "url": "https://www.butfootballclub.fr/1722515-om-dncg-point-retire-podium/"
-  },
-  {
-   "d": "2026-12-17T19:57",
-   "tag": "club",
-   "t": "DNCG : la masse salariale de l'OL reste encadrée",
-   "s": "Le gendarme financier prolonge le contrôle des salaires lyonnais sans toucher aux indemnités de transfert : l'OL pourra recruter cet hiver, mais dans un cadre strict. L'OM écope d'un point de pénalité.",
-   "src": "Foot01",
-   "url": "https://www.foot01.com/ol/la-dncg-tape-sur-lol-avant-le-mercato"
-  },
-  {
-   "d": "2026-12-17T16:50",
-   "tag": "infirmerie",
-   "t": "Duranville de retour à l'entraînement avant Nancy",
-   "s": "Absent depuis Lillestrøm, l'ailier belge a retrouvé le groupe et pourrait être disponible dimanche. Vicens fera le point vendredi sur Mata, Bidstrup et Openda.",
-   "src": "Olympique-et-Lyonnais",
-   "url": "https://www.olympique-et-lyonnais.com/ol-julien-duranville-a-lentrainement-avant-nancy,417184.html"
-  },
-  {
-   "d": "2026-12-17T15:10",
-   "tag": "feminines",
-   "t": "Ligue des champions : quatre adversaires possibles pour les Lyonnes",
-   "s": "Premières de la phase de ligue, les joueuses de Giráldez connaissent les quatre équipes qu'elles peuvent croiser en quarts de finale.",
-   "src": "Olympique-et-Lyonnais",
-   "url": "https://www.olympique-et-lyonnais.com/ligue-des-champions-les-4-adversaires-possibles-dol-lyonnes,417172.html"
-  },
-  {
-   "d": "2026-12-17T12:40",
-   "tag": "academie",
-   "t": "Gambardella : les U19 de l'OL iront à Troyes",
-   "s": "Le tirage des 32es de finale envoie les jeunes Lyonnais chez le 2e de leur poule, le dimanche 10 janvier.",
-   "src": "Olympique-et-Lyonnais",
-   "url": "https://www.olympique-et-lyonnais.com/coupe-gambardella-lol-voyagera-a-troyes,417163.html"
-  },
-  {
-   "d": "2026-12-17T11:00",
-   "tag": "match",
-   "t": "OL-Nancy : les supporters lorrains autorisés",
-   "s": "Les fans nancéens pourront faire le déplacement à Décines dimanche (14h45), avec des places à 10 € au guichet et un accès encadré.",
-   "src": "Olympique-et-Lyonnais",
-   "url": "https://www.olympique-et-lyonnais.com/ol-les-supporters-de-nancy-autorises-ce-dimanche,417145.html"
-  },
-  {
-   "d": "2026-12-17T09:00",
-   "tag": "joueurs",
-   "t": "Khalis Merah, futur gros transfert de l'OL ?",
-   "s": "Évalué à près de 34 M€ par le CIES, le milieu de 19 ans figure parmi les jeunes les plus susceptibles de rejoindre un club très riche. Titulaire dans 8 des 10 derniers matchs sous Vicens, il est sous contrat jusqu'en 2029.",
-   "src": "LyonFoot",
-   "url": "https://www.lyonfoot.com/article/15222/ol-khalis-merah-la-prochaine-grosse-vente-de-lyon"
   }
  ],
  "table": {
