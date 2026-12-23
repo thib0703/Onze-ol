@@ -1,5 +1,5 @@
 {
- "updated": "22/12/2026",
+ "updated": "23/12/2026",
  "matches": "OL 1-2 Marseille (13/12, L1, but d'Athekame), OL 2-2 Nancy (20/12, Coupe de France, qualif 4-1 aux t.a.b., buts de Kluivert et Nakamura) — notes Maxifoot, LyonFoot, QuatreTroisTrois",
  "rules": "Blessé -3 à -6 selon la durée, suspendu -2 ; moyenne des 2 derniers matchs : >=7.5 +3, >=7 +2, >=6.5 +1, <=4 -2, <=5 -1",
  "players": {
@@ -21,7 +21,7 @@
   "mads-bidstrup": {
    "st": "inj",
    "mod": -3,
-   "note": "Douleur au pied : pourrait reprendre avec le groupe le 29/12"
+   "note": "Douleur au pied, travail individuel : Vicens espère l'avoir pour Le Mans (3/1)"
   },
   "lois-openda": {
    "st": "inj",
@@ -31,7 +31,7 @@
   "alejandro-rodriguez": {
    "st": "inj",
    "mod": -3,
-   "note": "Déchirure à la cuisse à Troyes, retour possible à la reprise du 29/12"
+   "note": "Déchirure à la cuisse à Troyes, « progresse très positivement » (Vicens), retour visé après la reprise du 29/12"
   },
   "kail-boudache": {
    "st": "down",
@@ -168,8 +168,64 @@
    "score": null
   }
  ],
- "newsUpdated": "22/12/2026",
+ "newsUpdated": "23/12/2026",
  "news": [
+  {
+   "d": "2026-12-23T08:50",
+   "tag": "joueurs",
+   "t": "Quatorze buteurs différents, mais toujours pas de vrai 9",
+   "s": "Sans Openda depuis le 9 octobre, l'OL a vu 14 joueurs marquer en Ligue 1, aucun plus de quatre fois. Défenseurs et milieux pèsent 11 des 20 buts, mais l'attaque n'est que la 10e du championnat.",
+   "src": "LyonFoot",
+   "url": "https://www.lyonfoot.com/article/15280/defaut-vrai-numero-neuf-ol-joue-collectif"
+  },
+  {
+   "d": "2026-12-23T07:10",
+   "tag": "match",
+   "t": "Reprise le 29 décembre, cinq jours pour préparer Le Mans",
+   "s": "Les Lyonnais retrouvent l'entraînement mardi 29 décembre avant le déplacement au Mans le 3 janvier (15h). Bidstrup pourrait faire son retour, pas Openda ni Šulc.",
+   "src": "LyonFoot",
+   "url": "https://www.lyonfoot.com/article/15286/ol-rechaussera-crampons-avant-reveillon"
+  },
+  {
+   "d": "2026-12-23T06:10",
+   "tag": "match",
+   "t": "Coupe de France : Endoume-OL se jouera à Martigues",
+   "s": "Faute de Vélodrome et de stade Malpassé, le 16e de finale face au club de Régional 1 aura lieu au stade Francis-Turcan de Martigues, le vendredi 8 janvier à 21h.",
+   "src": "LyonFoot",
+   "url": "https://www.lyonfoot.com/article/15284/coupe-france-ol-finalement-martigues"
+  },
+  {
+   "d": "2026-12-22T15:06",
+   "tag": "mercato",
+   "t": "Lucas Calodat en tête de liste pour succéder à Tagliafico",
+   "s": "Le latéral gauche du Mans, 24 ans, serait la priorité lyonnaise si l'Argentin part. Le promu pourrait le céder dès janvier pour 4 à 5 M€, l'OM et Rennes suivent aussi le dossier.",
+   "src": "Daily Mercato",
+   "url": "https://www.dailymercato.com/news/mercato-ol-lucas-calodat-tagliafico-om-rennes"
+  },
+  {
+   "d": "2026-12-22T14:00",
+   "tag": "mercato",
+   "t": "Matt Turner à trois matchs d'un départ définitif",
+   "s": "Le prêt du gardien américain à New England est prolongé jusqu'à fin 2027. L'option d'achat (environ 1,3 M€) se déclenchera s'il dispute trois matchs de MLS, peut-être dès début mars.",
+   "src": "LyonFoot",
+   "url": "https://www.lyonfoot.com/article/15277/ol-matt-turner-trois-matchs-depart-definitif-mls"
+  },
+  {
+   "d": "2026-12-22T12:00",
+   "tag": "mercato",
+   "t": "Flamengo entre aussi dans la course pour Tagliafico",
+   "s": "Selon le journaliste argentin Gastón Edul, le club brésilien aurait proposé un contrat au latéral de 34 ans, déjà courtisé par River Plate. Son contrat à Lyon court jusqu'en juin 2027.",
+   "src": "LyonFoot",
+   "url": "https://www.lyonfoot.com/article/15279/mercato-ol-flamengo-aurait-fait-offre-nicolas-tagliafico"
+  },
+  {
+   "d": "2026-12-22T11:30",
+   "tag": "club",
+   "t": "Premier bilan en demi-teinte pour Carlos Vicens",
+   "s": "Deux victoires, trois nuls et deux défaites en sept matchs : l'OL a gagné en possession depuis l'arrivée de l'Espagnol, mais pas en tirs cadrés ni en qualité d'occasions.",
+   "src": "LyonFoot",
+   "url": "https://www.lyonfoot.com/article/15275/convictions-adaptations-premier-bilan-carlos-vicens-ol"
+  },
   {
    "d": "2026-12-22T09:35",
    "tag": "match",
@@ -195,14 +251,6 @@
    "url": "https://www.lyonfoot.com/article/15270/mercato-ol-recherche-ailier-pret"
   },
   {
-   "d": "2026-12-22T00:08",
-   "tag": "match",
-   "t": "Endoume cherche toujours un stade pour recevoir l'OL",
-   "s": "Le Vélodrome coûterait trop cher à sécuriser et Malpassé a été refusé : le club de Régional 1 étudie Martigues, Fos-sur-Mer ou Aubagne.",
-   "src": "Stéphane Larue",
-   "url": "https://stephanelarue.com/endoume-renonce-au-velodrome-et-n-a-plus-malpasse-pour-recevoir-l-ol/"
-  },
-  {
    "d": "2026-12-21T22:00",
    "tag": "match",
    "t": "Lyon-Nancy : l'arbitre avait vu juste",
@@ -211,12 +259,28 @@
    "url": "https://www.foot01.com/ol/ol-larbitre-de-lyon-nancy-enfin-innocente"
   },
   {
+   "d": "2026-12-21T17:40",
+   "tag": "infirmerie",
+   "t": "Bidstrup et Gomes Rodriguez sur la bonne voie",
+   "s": "Vicens espère récupérer Bidstrup, qui s'entraîne seul, pour le déplacement au Mans. Le jeune Gomes Rodriguez, blessé à Troyes, progresse bien mais sans date de retour.",
+   "src": "Olympique-et-Lyonnais",
+   "url": "https://www.olympique-et-lyonnais.com/ol-quelle-avancee-pour-bidstrup-et-gomes-rodriguez,417502.html"
+  },
+  {
    "d": "2026-12-21T16:50",
    "tag": "match",
    "t": "Endoume-OL fixé au vendredi 8 janvier à 21h",
    "s": "Le 16e de finale de Coupe de France sera diffusé sur beIN Sports, cinq jours après le déplacement au Mans en Ligue 1.",
    "src": "Olympique-et-Lyonnais",
    "url": "https://www.olympique-et-lyonnais.com/coupe-de-france-lol-se-deplacera-a-marseille-endoume-le-8-janvier-21h,417524.html"
+  },
+  {
+   "d": "2026-12-21T14:20",
+   "tag": "mercato",
+   "t": "Vicens : l'OL ne bradera personne cet hiver",
+   "s": "L'entraîneur assure que le club n'est pas pressé de vendre et souhaite sortir du mercato avec un effectif renforcé, un message adressé aux acheteurs comme à sa direction.",
+   "src": "Olympique-et-Lyonnais",
+   "url": "https://www.olympique-et-lyonnais.com/ol-vicens-met-les-choses-au-clair-concernant-le-mercato,417474.html"
   },
   {
    "d": "2026-12-21T11:40",
@@ -291,22 +355,6 @@
    "url": "https://www.beinsports.com/fr-fr/football/coupe-de-france/articles-video/coupe-de-france-ruben-kluivert-%C3%A9galise-et-relance-l-ol-contre-nancy-2026-12-20"
   },
   {
-   "d": "2026-12-20T08:45",
-   "tag": "match",
-   "t": "Tolisso en faux neuf ou Himbert en pointe ?",
-   "s": "Sans Openda ni Nuamah, Vicens hésite encore entre un faux neuf et Rémi Himbert, qu'il voit comme le seul vrai attaquant disponible.",
-   "src": "Olympique-et-Lyonnais",
-   "url": "https://www.olympique-et-lyonnais.com/faux-neuf-ou-himbert-encore-un-match-a-trancher-pour-lol,417292.html"
-  },
-  {
-   "d": "2026-12-20T07:30",
-   "tag": "match",
-   "t": "Tanchot (Nancy) ne croit pas à un OL en crise",
-   "s": "L'entraîneur nancéien estime que les prestations lyonnaises restent solides malgré les résultats, et rappelle qu'un match de coupe ne se joue jamais d'avance.",
-   "src": "Olympique-et-Lyonnais",
-   "url": "https://www.olympique-et-lyonnais.com/ol-nancy-tanchot-relativise-la-mauvaise-passe-lyonnaise,417375.html"
-  },
-  {
    "d": "2026-12-19T22:54",
    "tag": "feminines",
    "t": "Les Lyonnes finissent 2026 par un 5-0 contre Fleury",
@@ -347,14 +395,6 @@
    "url": "https://www.lyonfoot.com/article/15243/ol-nancy-match-particulier-remi-himbert-originaire-moselle"
   },
   {
-   "d": "2026-12-19T08:00",
-   "tag": "match",
-   "t": "OL-Nancy : un historique largement favorable",
-   "s": "Lyon a remporté huit des dix dernières confrontations face à l'ASNL avant le 32e de finale de dimanche (14h45).",
-   "src": "Olympique-et-Lyonnais",
-   "url": "https://www.olympique-et-lyonnais.com/ol-nancy-huit-victoires-dix-dernieres-confrontations,416640.html"
-  },
-  {
    "d": "2026-12-18T18:00",
    "tag": "academie",
    "t": "Des jeunes de l'Académie convoqués chez les pros",
@@ -363,52 +403,12 @@
    "url": "https://www.olympique-et-lyonnais.com/ol-academie-garcia-cluver-sambi-plusieurs-jeunes-a-lentrainement-des-pros,417280.html"
   },
   {
-   "d": "2026-12-18T16:30",
-   "tag": "match",
-   "t": "Vicens se méfie de Nancy",
-   "s": "L'entraîneur lyonnais voit dans l'ASNL la meilleure équipe de Ligue 2 et rappelle que l'OL doit enfin gagner à domicile sous ses ordres.",
-   "src": "Foot01",
-   "url": "https://foot01.com/ol/lol-se-mefie-de-nancy-cest-plus-fort-que-lasse"
-  },
-  {
-   "d": "2026-12-18T15:44",
-   "tag": "infirmerie",
-   "t": "Descamps forfait, Nuamah incertain avant Nancy",
-   "s": "Le gardien s'est blessé à l'entraînement et Greif gardera les cages ; Nuamah, touché à la cheville contre l'OM, reste en suspens. Huit à neuf joueurs manqueront à l'appel.",
-   "src": "LyonFoot",
-   "url": "https://lyonfoot.com/article/15240/ol-nancy-nouveau-forfait-huit-neuf-absents-lyon-coupe-france"
-  },
-  {
    "d": "2026-12-18T13:28",
    "tag": "feminines",
    "t": "C1 : les Lyonnes défieront le Paris FC ou la Juventus",
    "s": "Déjà qualifiée pour les quarts, OL Lyonnes affrontera en mars le vainqueur du barrage Paris FC-Juventus, avec un possible choc face au Barça en demie.",
    "src": "Olympique-et-Lyonnais",
    "url": "https://www.olympique-et-lyonnais.com/ligue-des-champions-ol-lyonnes-affrontera-le-paris-fc-ou-la-juventus-en-quarts,417249.html"
-  },
-  {
-   "d": "2026-12-18T12:40",
-   "tag": "mercato",
-   "t": "Fabio Carvalho, une ancienne piste qui revient",
-   "s": "Selon Sky Sports, l'OL suit toujours le milieu offensif de Brentford, et un prêt cet hiver est évoqué.",
-   "src": "Olympique-et-Lyonnais",
-   "url": "https://www.olympique-et-lyonnais.com/ol-mercato-une-ancienne-piste-relancee-cet-hiver,417239.html"
-  },
-  {
-   "d": "2026-12-18T11:54",
-   "tag": "infirmerie",
-   "t": "Bidstrup de retour sur le terrain, mais à part",
-   "s": "Absent depuis Lille, le Danois a débuté l'échauffement collectif avant de travailler seul ; il ne sera pas prêt pour Nancy.",
-   "src": "Olympique-et-Lyonnais",
-   "url": "https://www.olympique-et-lyonnais.com/ol-bidstrup-a-retrouve-le-chemin-des-terrains-mais,417246.html"
-  },
-  {
-   "d": "2026-12-17T21:50",
-   "tag": "club",
-   "t": "Un point retiré à l'OM, l'OL se rapproche du podium",
-   "s": "La DNCG a sanctionné Marseille d'un point ferme : Lyon, 4e, pointe désormais à trois longueurs de la deuxième place.",
-   "src": "BUT! Football Club",
-   "url": "https://www.butfootballclub.fr/1722515-om-dncg-point-retire-podium/"
   }
  ],
  "table": {
