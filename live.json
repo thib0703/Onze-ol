@@ -1,12 +1,12 @@
 {
- "updated": "23/12/2026",
+ "updated": "24/12/2026",
  "matches": "OL 1-2 Marseille (13/12, L1, but d'Athekame), OL 2-2 Nancy (20/12, Coupe de France, qualif 4-1 aux t.a.b., buts de Kluivert et Nakamura) — notes Maxifoot, LyonFoot, QuatreTroisTrois",
  "rules": "Blessé -3 à -6 selon la durée, suspendu -2 ; moyenne des 2 derniers matchs : >=7.5 +3, >=7 +2, >=6.5 +1, <=4 -2, <=5 -1",
  "players": {
   "pavel-sulc": {
    "st": "inj",
-   "mod": -5,
-   "note": "Ménisque du genou droit opéré, retour prévu fin février-début mars 2027"
+   "mod": -6,
+   "note": "Ménisque opéré mi-novembre, bientôt sans béquilles : retour au printemps, début avril selon L'Équipe"
   },
   "tyler-morton": {
    "st": "inj",
@@ -168,8 +168,48 @@
    "score": null
   }
  ],
- "newsUpdated": "23/12/2026",
+ "newsUpdated": "24/12/2026",
  "news": [
+  {
+   "d": "2026-12-24T08:00",
+   "tag": "feminines",
+   "t": "OL Lyonnes boucle 2026 invaincue en championnat",
+   "s": "Vingt-cinq matchs de championnat sans défaite sur l'année civile (22 victoires, 3 nuls) et 105 buts : les Lyonnes passent les fêtes en tête, cinq points devant le PSG.",
+   "src": "mLyon",
+   "url": "https://mlyon.fr/news/locales/225473/ol-lyonnes-25-matches-defaite-105-buts-annee-2026-parfaite-championnat"
+  },
+  {
+   "d": "2026-12-23T14:00",
+   "tag": "feminines",
+   "t": "Bacha, Paralluelo ou Hegerberg, joueuse du mois de décembre ?",
+   "s": "Le vote est ouvert pour élire la meilleure Lyonnaise d'un mois parfait (3 victoires, 13 buts marqués, aucun encaissé). Hegerberg a dépassé les 300 buts avec le club grâce à son triplé à Nantes.",
+   "src": "LyonFoot",
+   "url": "https://www.lyonfoot.com/article/15294/ol-lyonnes-trois-candidates-derniere-recompense-2026"
+  },
+  {
+   "d": "2026-12-23T12:00",
+   "tag": "mercato",
+   "t": "Adrián Niño, buteur de Málaga, dans le viseur",
+   "s": "Selon Marca et Matteo Moretto, l'OL s'intéresse à l'attaquant espagnol de 22 ans, auteur de 9 buts en Liga. Le joueur souhaiterait toutefois finir la saison à Málaga.",
+   "src": "Foot Mercato",
+   "url": "https://www.footmercato.net/a2709756880401863908-lol-fonce-sur-lun-des-meilleurs-buteurs-de-liga"
+  },
+  {
+   "d": "2026-12-23T11:20",
+   "tag": "joueurs",
+   "t": "Le score à la pause, un indicateur presque infaillible",
+   "s": "Devant à la mi-temps, l'OL a gagné ses six matchs de Ligue 1 ; mené, il n'a pris aucun point en trois rencontres. Renverser un match reste le grand chantier de Vicens.",
+   "src": "LyonFoot",
+   "url": "https://www.lyonfoot.com/article/15289/ol-mi-temps-dit-presque-resultat-final"
+  },
+  {
+   "d": "2026-12-23T11:00",
+   "tag": "club",
+   "t": "Mieux classé qu'il y a un an, mais avec un point de moins",
+   "s": "4e à la trêve avec 23 points (7 victoires, 2 nuls, 5 défaites), l'OL compte un point de moins qu'en 2025-2026 mais n'est qu'à une longueur du podium dans un championnat plus serré.",
+   "src": "Olympique-et-Lyonnais",
+   "url": "https://www.olympique-et-lyonnais.com/ligue-1-mieux-classe-mais-ou-en-est-lol-a-la-treve-par-rapport-a-2025-2026,417653.html"
+  },
   {
    "d": "2026-12-23T08:50",
    "tag": "joueurs",
@@ -177,6 +217,14 @@
    "s": "Sans Openda depuis le 9 octobre, l'OL a vu 14 joueurs marquer en Ligue 1, aucun plus de quatre fois. Défenseurs et milieux pèsent 11 des 20 buts, mais l'attaque n'est que la 10e du championnat.",
    "src": "LyonFoot",
    "url": "https://www.lyonfoot.com/article/15280/defaut-vrai-numero-neuf-ol-joue-collectif"
+  },
+  {
+   "d": "2026-12-23T08:00",
+   "tag": "match",
+   "t": "Six séances de tirs au but gagnées sur les neuf dernières",
+   "s": "La qualification contre Nancy confirme la réussite lyonnaise dans l'exercice, malgré les échecs contre Bourgoin-Jallieu (2025) et Lens (2026).",
+   "src": "Olympique-et-Lyonnais",
+   "url": "https://www.olympique-et-lyonnais.com/lol-a-gagne-six-de-ses-neuf-dernieres-seances-de-tirs-au-but,417523.html"
   },
   {
    "d": "2026-12-23T07:10",
@@ -193,6 +241,30 @@
    "s": "Faute de Vélodrome et de stade Malpassé, le 16e de finale face au club de Régional 1 aura lieu au stade Francis-Turcan de Martigues, le vendredi 8 janvier à 21h.",
    "src": "LyonFoot",
    "url": "https://www.lyonfoot.com/article/15284/coupe-france-ol-finalement-martigues"
+  },
+  {
+   "d": "2026-12-22T21:16",
+   "tag": "mercato",
+   "t": "Lyon s'est renseigné pour Arnau Ortiz (Atlético)",
+   "s": "L'OL fait partie des quatre clubs intéressés par un prêt de l'ailier de 25 ans, auteur d'un quadruplé en Coupe du Roi. Sa bonne forme devrait le retenir à Madrid.",
+   "src": "Foot Mercato",
+   "url": "https://www.footmercato.net/a5572546930705873783-lol-a-tente-un-joueur-de-latletico-de-madrid"
+  },
+  {
+   "d": "2026-12-22T18:20",
+   "tag": "club",
+   "t": "Vicens attend toujours sa première victoire à domicile",
+   "s": "Aucun succès dans le temps réglementaire en cinq matchs officiels au Parc OL, du jamais vu pour un entraîneur lyonnais. Prochaine occasion : Lorient le 17 janvier.",
+   "src": "Olympique-et-Lyonnais",
+   "url": "https://www.olympique-et-lyonnais.com/ol-carlos-vicens-sans-victoire-domicile,417520.html"
+  },
+  {
+   "d": "2026-12-22T16:50",
+   "tag": "infirmerie",
+   "t": "Duranville a enfin rejoué",
+   "s": "Sorti contre Lillestrøm le 26 novembre pour une gêne musculaire, l'ailier belge a fait son retour en fin de match contre Nancy après quatre rencontres manquées.",
+   "src": "Olympique-et-Lyonnais",
+   "url": "https://www.olympique-et-lyonnais.com/ol-plus-de-trois-semaines-apres-julien-duranville-a-rejoue,417601.html"
   },
   {
    "d": "2026-12-22T15:06",
@@ -217,6 +289,14 @@
    "s": "Selon le journaliste argentin Gastón Edul, le club brésilien aurait proposé un contrat au latéral de 34 ans, déjà courtisé par River Plate. Son contrat à Lyon court jusqu'en juin 2027.",
    "src": "LyonFoot",
    "url": "https://www.lyonfoot.com/article/15279/mercato-ol-flamengo-aurait-fait-offre-nicolas-tagliafico"
+  },
+  {
+   "d": "2026-12-22T11:50",
+   "tag": "infirmerie",
+   "t": "Šulc progresse, retour envisagé au printemps",
+   "s": "Opéré du ménisque mi-novembre, le Tchèque doit lâcher ses béquilles vers Noël puis passer au vélo après les fêtes ; L'Équipe évoque un retour début avril.",
+   "src": "Olympique-et-Lyonnais",
+   "url": "https://www.olympique-et-lyonnais.com/ol-pavel-sulc-avance-dans-sa-reeducation,417558.html"
   },
   {
    "d": "2026-12-22T11:30",
@@ -323,96 +403,16 @@
    "url": "https://www.foot01.com/ol/ol-trop-derreurs-le-sauveur-lyonnais-dit-stop"
   },
   {
-   "d": "2026-12-20T20:09",
-   "tag": "mercato",
-   "t": "Toujours sans vrai 9, l'OL cherche un attaquant",
-   "s": "Encore privé d'avant-centre contre Nancy, Lyon veut se renforcer en janvier ; les noms de Norman Bassette et Fábio Carvalho circulent.",
-   "src": "Daily Mercato",
-   "url": "https://www.dailymercato.com/news/mercato-ol-nancy-tirs-au-but-attaquant-janvier"
-  },
-  {
    "d": "2026-12-20T17:40",
    "tag": "match",
    "t": "L'OL passe en 16es aux tirs au but contre Nancy",
    "s": "Rejoints à 2-2 dans le temps additionnel par Schnepp, les Lyonnais ont fait la différence à la séance de penalties (4-1) au Groupama Stadium.",
    "src": "Radio SCOOP",
    "url": "https://www.radioscoop.com/sport/ol-nancy-2-1-4-1-t-a-b-qualification-difficile-en-16e-de-finale-de-la-coupe-de-france_370168"
-  },
-  {
-   "d": "2026-12-20T17:35",
-   "tag": "match",
-   "t": "Greif décisif, Bacher envoie l'OL au tour suivant",
-   "s": "Le gardien slovaque a sorti un tir au but nancéien après deux grosses parades en fin de match ; Felix Bacher a transformé le dernier penalty. C'est la première victoire de Vicens à Décines.",
-   "src": "LyonFoot",
-   "url": "https://www.lyonfoot.com/article/15248/coupe-de-france-l-ol-domine-nancy-aux-tirs-au-but"
-  },
-  {
-   "d": "2026-12-20T15:20",
-   "tag": "match",
-   "t": "Kluivert de la tête, Nakamura juste avant la pause",
-   "s": "Menés dès le quart d'heure par Tacafred, les Lyonnais ont renversé la situation avant la mi-temps grâce à Ruben Kluivert puis Keito Nakamura.",
-   "src": "beIN SPORTS",
-   "url": "https://www.beinsports.com/fr-fr/football/coupe-de-france/articles-video/coupe-de-france-ruben-kluivert-%C3%A9galise-et-relance-l-ol-contre-nancy-2026-12-20"
-  },
-  {
-   "d": "2026-12-19T22:54",
-   "tag": "feminines",
-   "t": "Les Lyonnes finissent 2026 par un 5-0 contre Fleury",
-   "s": "Dumornay, Bacha, Hegerberg, Yohannes et Brand ont marqué lors du dernier match de l'année des OL Lyonnes en championnat.",
-   "src": "Olympique-et-Lyonnais",
-   "url": "https://www.olympique-et-lyonnais.com/ol-lyonnes-soffre-une-manita-comme-cadeau-de-noel,417362.html"
-  },
-  {
-   "d": "2026-12-19T19:07",
-   "tag": "infirmerie",
-   "t": "Le groupe contre Nancy : Duranville revient, Niakhaté au repos",
-   "s": "Vicens a convoqué 21 joueurs pour le 32e de finale, avec le retour de Duranville ; Descamps et Nuamah sont blessés et Niakhaté est préservé.",
-   "src": "Foot Mercato",
-   "url": "https://www.footmercato.net/a4632492141431749121-ol-le-groupe-contre-nancy-avec-un-retour-et-deux-nouveaux-absents"
-  },
-  {
-   "d": "2026-12-19T16:00",
-   "tag": "feminines",
-   "t": "Wendie Renard, joueuse la plus capée de l'histoire de l'OL",
-   "s": "Avec son 543e match, contre Häcken, la capitaine dépasse Serge Chiesa et devient la recordwoman de matchs joués sous le maillot lyonnais, toutes équipes confondues.",
-   "src": "Olympique-et-Lyonnais",
-   "url": "https://www.olympique-et-lyonnais.com/wendie-renard-supplante-serge-chiesa-dans-lhistoire-de-lol,417341.html"
-  },
-  {
-   "d": "2026-12-19T11:00",
-   "tag": "mercato",
-   "t": "River Plate passe à l'offensive pour Tagliafico",
-   "s": "Selon TyC Sports, River a entamé des discussions avec l'entourage du latéral, en fin de contrat en juin ; Independiente et l'Atlético Mineiro sont aussi intéressés.",
-   "src": "Olympique-et-Lyonnais",
-   "url": "https://www.olympique-et-lyonnais.com/ol-mercato-river-plate-pret-a-rafler-la-mise-pour-tagliafico,417320.html"
-  },
-  {
-   "d": "2026-12-19T09:00",
-   "tag": "joueurs",
-   "t": "Himbert : face à Nancy, un match à part",
-   "s": "Originaire de Moselle, Rémi Himbert voit dans ce 32e de finale un duel de voisins et espère profiter des absences offensives pour s'imposer.",
-   "src": "LyonFoot",
-   "url": "https://www.lyonfoot.com/article/15243/ol-nancy-match-particulier-remi-himbert-originaire-moselle"
-  },
-  {
-   "d": "2026-12-18T18:00",
-   "tag": "academie",
-   "t": "Des jeunes de l'Académie convoqués chez les pros",
-   "s": "Angel Garcia, Cluver Sambi Mbungu ou Haktan Şener ont participé à l'entraînement du groupe professionnel, décimé par les blessures, avant Nancy.",
-   "src": "Olympique-et-Lyonnais",
-   "url": "https://www.olympique-et-lyonnais.com/ol-academie-garcia-cluver-sambi-plusieurs-jeunes-a-lentrainement-des-pros,417280.html"
-  },
-  {
-   "d": "2026-12-18T13:28",
-   "tag": "feminines",
-   "t": "C1 : les Lyonnes défieront le Paris FC ou la Juventus",
-   "s": "Déjà qualifiée pour les quarts, OL Lyonnes affrontera en mars le vainqueur du barrage Paris FC-Juventus, avec un possible choc face au Barça en demie.",
-   "src": "Olympique-et-Lyonnais",
-   "url": "https://www.olympique-et-lyonnais.com/ligue-des-champions-ol-lyonnes-affrontera-le-paris-fc-ou-la-juventus-en-quarts,417249.html"
   }
  ],
  "table": {
-  "updated": "21/12/2026",
+  "updated": "24/12/2026",
   "round": "J14",
   "rows": [
    {
