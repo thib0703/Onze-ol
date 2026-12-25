@@ -1,5 +1,5 @@
 {
- "updated": "24/12/2026",
+ "updated": "25/12/2026",
  "matches": "OL 1-2 Marseille (13/12, L1, but d'Athekame), OL 2-2 Nancy (20/12, Coupe de France, qualif 4-1 aux t.a.b., buts de Kluivert et Nakamura) — notes Maxifoot, LyonFoot, QuatreTroisTrois",
  "rules": "Blessé -3 à -6 selon la durée, suspendu -2 ; moyenne des 2 derniers matchs : >=7.5 +3, >=7 +2, >=6.5 +1, <=4 -2, <=5 -1",
  "players": {
@@ -168,8 +168,56 @@
    "score": null
   }
  ],
- "newsUpdated": "24/12/2026",
+ "newsUpdated": "25/12/2026",
  "news": [
+  {
+   "d": "2026-12-24T14:55",
+   "tag": "club",
+   "t": "Michael Gerlinger candidat au conseil de la LFP",
+   "s": "Le directeur général de l'OL brigue l'un des deux sièges vacants du conseil d'administration de la Ligue, vote prévu le 8 janvier. Le mandat pourrait être bref avec la future société des clubs.",
+   "src": "LyonFoot",
+   "url": "https://www.lyonfoot.com/article/15313/ol-michael-gerlinger-candidat-integrer-conseil-administration-ligue-football-professionnel"
+  },
+  {
+   "d": "2026-12-24T14:00",
+   "tag": "academie",
+   "t": "U17 et U19 : une mi-saison en demi-teinte",
+   "s": "Les U19 sont 8es avec 20 points (Muminovic 12 buts), les U17 9es avec 19 points après 15 journées.",
+   "src": "Olympique-et-Lyonnais",
+   "url": "https://www.olympique-et-lyonnais.com/ol-academie-un-bilan-mitige-a-mi-saison-pour-les-u17-et-u19,417585.html"
+  },
+  {
+   "d": "2026-12-24T11:35",
+   "tag": "club",
+   "t": "Droits TV : l'accord avec beIN contesté par quatre clubs",
+   "s": "Marseille, Rennes, Lens et le Paris FC veulent rouvrir le dossier avant le conseil de la LFP du 6 janvier. L'OL, très intéressé par cet accord, n'a pas signé leur démarche.",
+   "src": "LyonFoot",
+   "url": "https://www.lyonfoot.com/article/15310/droits-tv-pourquoi-accord-bein-sports-important-ol-conteste"
+  },
+  {
+   "d": "2026-12-24T11:00",
+   "tag": "joueurs",
+   "t": "Tolisso, infatigable sous Vicens",
+   "s": "Le capitaine n'a manqué que 30 minutes sur les dix derniers matchs, faute de rotation possible avec l'infirmerie pleine. Trois buts et deux passes sur la période.",
+   "src": "Olympique-et-Lyonnais",
+   "url": "https://www.olympique-et-lyonnais.com/ol-tolisso-une-sur-utilisation-sous-vicens,417724.html"
+  },
+  {
+   "d": "2026-12-24T10:50",
+   "tag": "match",
+   "t": "À l'extérieur, tout se joue sur le premier but",
+   "s": "L'OL a gagné ses trois déplacements où il a ouvert le score (Toulouse, Lille, Troyes) et n'a jamais gagné après avoir été mené.",
+   "src": "LyonFoot",
+   "url": "https://www.lyonfoot.com/article/15306/ol-voyage-mieux-lorsqu-prend-devants-championnat"
+  },
+  {
+   "d": "2026-12-24T09:00",
+   "tag": "match",
+   "t": "Endoume croit à l'exploit contre l'OL",
+   "s": "Le club marseillais de Régional 1 recevra Lyon le 8 janvier à Martigues. Son directeur sportif rappelle que « sur un match, tout est possible ».",
+   "src": "Olympique-et-Lyonnais",
+   "url": "https://www.olympique-et-lyonnais.com/ol-coupe-de-france-endoume-voit-une-rivalite-qui-permet-dimaginer-lexploit,417731.html"
+  },
   {
    "d": "2026-12-24T08:00",
    "tag": "feminines",
@@ -177,6 +225,14 @@
    "s": "Vingt-cinq matchs de championnat sans défaite sur l'année civile (22 victoires, 3 nuls) et 105 buts : les Lyonnes passent les fêtes en tête, cinq points devant le PSG.",
    "src": "mLyon",
    "url": "https://mlyon.fr/news/locales/225473/ol-lyonnes-25-matches-defaite-105-buts-annee-2026-parfaite-championnat"
+  },
+  {
+   "d": "2026-12-24T07:20",
+   "tag": "joueurs",
+   "t": "Greif, les chiffres d'un gardien solide",
+   "s": "44 arrêts en 12 matchs de L1 et 75,9 % d'arrêts, 5e du championnat selon FotMob. Il est aussi l'un des gardiens qui sortent le plus de sa surface.",
+   "src": "LyonFoot",
+   "url": "https://www.lyonfoot.com/article/15302/chiffres-parlent-dominik-greif-ol"
   },
   {
    "d": "2026-12-23T14:00",
@@ -353,62 +409,6 @@
    "s": "Le 16e de finale de Coupe de France sera diffusé sur beIN Sports, cinq jours après le déplacement au Mans en Ligue 1.",
    "src": "Olympique-et-Lyonnais",
    "url": "https://www.olympique-et-lyonnais.com/coupe-de-france-lol-se-deplacera-a-marseille-endoume-le-8-janvier-21h,417524.html"
-  },
-  {
-   "d": "2026-12-21T14:20",
-   "tag": "mercato",
-   "t": "Vicens : l'OL ne bradera personne cet hiver",
-   "s": "L'entraîneur assure que le club n'est pas pressé de vendre et souhaite sortir du mercato avec un effectif renforcé, un message adressé aux acheteurs comme à sa direction.",
-   "src": "Olympique-et-Lyonnais",
-   "url": "https://www.olympique-et-lyonnais.com/ol-vicens-met-les-choses-au-clair-concernant-le-mercato,417474.html"
-  },
-  {
-   "d": "2026-12-21T11:40",
-   "tag": "mercato",
-   "t": "Kalimuendo, une option en prêt ?",
-   "s": "Peu utilisé à Nottingham Forest, l'ancien Rennais intéresserait Lyon et Lens pour un prêt cet hiver, selon plusieurs médias.",
-   "src": "LyonFoot",
-   "url": "https://www.lyonfoot.com/article/15266/mercato-arnaud-kalimuendo-piste-creuser"
-  },
-  {
-   "d": "2026-12-21T11:00",
-   "tag": "club",
-   "t": "Le Groupama Stadium sonne plus creux",
-   "s": "Seulement 22 921 spectateurs contre Nancy : la moyenne de l'OL à domicile recule de 8,6 % depuis septembre, et de 12,5 % en Ligue 1.",
-   "src": "LyonFoot",
-   "url": "https://lyonfoot.com/article/15260/affluence-baisse-confirme-heure-bilan"
-  },
-  {
-   "d": "2026-12-21T07:00",
-   "tag": "match",
-   "t": "Le sauvetage de Merah fâche Nancy",
-   "s": "Oswald Tanchot estime que la tête repoussée par Khalis Merah en fin de match avait franchi la ligne et que Himbert méritait le rouge.",
-   "src": "LyonFoot",
-   "url": "https://lyonfoot.com/article/15258/sauvetage-khalis-merah-coeur-colere-nanceienne"
-  },
-  {
-   "d": "2026-12-21T05:54",
-   "tag": "match",
-   "t": "Coupe de France : l'OL ira défier Endoume en 16es",
-   "s": "Le tirage a offert aux Lyonnais le petit poucet marseillais, pensionnaire de Régional 1. Le match se jouera le 9 ou le 10 janvier.",
-   "src": "LyonFoot",
-   "url": "https://lyonfoot.com/article/15255/coupe-de-france-l-ol-se-deplacera-a-marseille-pour-defier-le-petit-poucet-endoume-catalans-en-16es"
-  },
-  {
-   "d": "2026-12-20T22:30",
-   "tag": "joueurs",
-   "t": "Greif : « trop d'erreurs », la trêve tombe à pic",
-   "s": "Héros de la séance de tirs au but, le gardien slovaque reconnaît que l'équipe commet trop d'erreurs et a besoin de souffler mentalement.",
-   "src": "Foot01",
-   "url": "https://www.foot01.com/ol/ol-trop-derreurs-le-sauveur-lyonnais-dit-stop"
-  },
-  {
-   "d": "2026-12-20T17:40",
-   "tag": "match",
-   "t": "L'OL passe en 16es aux tirs au but contre Nancy",
-   "s": "Rejoints à 2-2 dans le temps additionnel par Schnepp, les Lyonnais ont fait la différence à la séance de penalties (4-1) au Groupama Stadium.",
-   "src": "Radio SCOOP",
-   "url": "https://www.radioscoop.com/sport/ol-nancy-2-1-4-1-t-a-b-qualification-difficile-en-16e-de-finale-de-la-coupe-de-france_370168"
   }
  ],
  "table": {
