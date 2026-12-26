@@ -1,5 +1,5 @@
 {
- "updated": "25/12/2026",
+ "updated": "26/12/2026",
  "matches": "OL 1-2 Marseille (13/12, L1, but d'Athekame), OL 2-2 Nancy (20/12, Coupe de France, qualif 4-1 aux t.a.b., buts de Kluivert et Nakamura) — notes Maxifoot, LyonFoot, QuatreTroisTrois",
  "rules": "Blessé -3 à -6 selon la durée, suspendu -2 ; moyenne des 2 derniers matchs : >=7.5 +3, >=7 +2, >=6.5 +1, <=4 -2, <=5 -1",
  "players": {
@@ -26,7 +26,7 @@
   "lois-openda": {
    "st": "inj",
    "mod": -4,
-   "note": "Fissure au péroné aggravée : pas de retour avant mi-janvier au mieux (L'Équipe)"
+   "note": "Fissure au péroné aggravée : pas de retour avant mi-janvier au mieux ; un retour anticipé à la Juventus est évoqué"
   },
   "alejandro-rodriguez": {
    "st": "inj",
@@ -168,8 +168,40 @@
    "score": null
   }
  ],
- "newsUpdated": "25/12/2026",
+ "newsUpdated": "26/12/2026",
  "news": [
+  {
+   "d": "2026-12-26T07:24",
+   "tag": "mercato",
+   "t": "Openda renvoyé à la Juventus dès janvier ?",
+   "s": "La presse italienne, relayant Fabrizio Romano, évoque une fin anticipée du prêt de l'attaquant belge. Un journaliste proche de la Juve assure au contraire qu'il restera à Lyon jusqu'en juin, alors qu'il n'est toujours pas remis de sa fissure au péroné.",
+   "src": "LyonFoot",
+   "url": "https://www.lyonfoot.com/article/15331/ol-lois-openda-renvoye-juventus-janvier-italie-emballe"
+  },
+  {
+   "d": "2026-12-25T14:00",
+   "tag": "feminines",
+   "t": "La réserve d'OL Lyonnes remonte sur le podium de D3",
+   "s": "Large succès 4-0 chez la lanterne rouge Longvic : les jeunes Lyonnaises pointent au 3e rang avec 18 points, à quatre longueurs du leader Clermont.",
+   "src": "LyonFoot",
+   "url": "https://www.lyonfoot.com/article/15319/ol-lyonnes-reserve-impose-longvic-remonte-podium-d3"
+  },
+  {
+   "d": "2026-12-25T12:30",
+   "tag": "club",
+   "t": "2026 : près d'une victoire sur deux pour l'OL",
+   "s": "Sur 50 matchs officiels cette année, Lyon compte 24 succès, 12 nuls et 14 défaites, avec 79 buts marqués. Le bilan depuis août est plus mitigé (10 victoires en 25 matchs).",
+   "src": "Olympique-et-Lyonnais",
+   "url": "https://www.olympique-et-lyonnais.com/pres-de-50-de-victoires-pour-lol-en-2026,417753.html"
+  },
+  {
+   "d": "2026-12-25T08:00",
+   "tag": "club",
+   "t": "L'OL rend hommage à Clint Eastwood",
+   "s": "Le club a salué l'acteur, disparu à 96 ans, qui avait donné le coup d'envoi d'OL-Sochaux à Gerland en 2009 lors du premier Festival Lumière.",
+   "src": "LyonFoot",
+   "url": "https://www.lyonfoot.com/article/15317/mort-clint-eastwood-ol-salue-acteur-avait-donne-coup-envoi-ol-sochaux-gerland"
+  },
   {
    "d": "2026-12-24T14:55",
    "tag": "club",
@@ -241,6 +273,14 @@
    "s": "Le vote est ouvert pour élire la meilleure Lyonnaise d'un mois parfait (3 victoires, 13 buts marqués, aucun encaissé). Hegerberg a dépassé les 300 buts avec le club grâce à son triplé à Nantes.",
    "src": "LyonFoot",
    "url": "https://www.lyonfoot.com/article/15294/ol-lyonnes-trois-candidates-derniere-recompense-2026"
+  },
+  {
+   "d": "2026-12-23T12:12",
+   "tag": "joueurs",
+   "t": "Felix Bacher, une montée en puissance discrète",
+   "s": "Recruté 4,3 M€ à Estoril, le défenseur autrichien a disputé 20 des 21 matchs de la saison et affiche plus de 90 % de passes réussies en Ligue 1.",
+   "src": "LyonFoot",
+   "url": "https://www.lyonfoot.com/article/15293/discrete-ascension-felix-bacher-ol"
   },
   {
    "d": "2026-12-23T12:00",
@@ -369,50 +409,10 @@
    "s": "Le Mans, Endoume, Lorient, Jagiellonia, Strasbourg, Leverkusen puis Lille : Lyon enchaîne sept rencontres en quatre semaines, avec la qualification européenne en jeu fin janvier.",
    "src": "LyonFoot",
    "url": "https://www.lyonfoot.com/article/15273/ol-face-mois-janvier-particulierement-decisif"
-  },
-  {
-   "d": "2026-12-22T09:25",
-   "tag": "infirmerie",
-   "t": "Openda absent au moins jusqu'à mi-janvier",
-   "s": "Rechuté au péroné fin novembre, l'attaquant belge ne devrait pas revenir avant la mi-janvier au mieux. Bidstrup et Alejandro Gomes Rodriguez pourraient eux reprendre dès le 29 décembre.",
-   "src": "Olympique-et-Lyonnais",
-   "url": "https://olympique-et-lyonnais.com/ol-lois-openda-absent-encore-un-mois-au-mieux,417548.html"
-  },
-  {
-   "d": "2026-12-22T07:15",
-   "tag": "mercato",
-   "t": "Un ailier en prêt dans le viseur de Lyon",
-   "s": "Privé d'Openda et de Šulc, et avec un Nuamah sur le départ, l'OL songerait à prêter un ailier cet hiver. Anthony Musaba serait plutôt une piste pour l'été.",
-   "src": "LyonFoot",
-   "url": "https://www.lyonfoot.com/article/15270/mercato-ol-recherche-ailier-pret"
-  },
-  {
-   "d": "2026-12-21T22:00",
-   "tag": "match",
-   "t": "Lyon-Nancy : l'arbitre avait vu juste",
-   "s": "Le but nancéien refusé dans le temps additionnel, qui avait fâché le banc lorrain, était bien irrégulier selon une analyse image par image.",
-   "src": "Foot01",
-   "url": "https://www.foot01.com/ol/ol-larbitre-de-lyon-nancy-enfin-innocente"
-  },
-  {
-   "d": "2026-12-21T17:40",
-   "tag": "infirmerie",
-   "t": "Bidstrup et Gomes Rodriguez sur la bonne voie",
-   "s": "Vicens espère récupérer Bidstrup, qui s'entraîne seul, pour le déplacement au Mans. Le jeune Gomes Rodriguez, blessé à Troyes, progresse bien mais sans date de retour.",
-   "src": "Olympique-et-Lyonnais",
-   "url": "https://www.olympique-et-lyonnais.com/ol-quelle-avancee-pour-bidstrup-et-gomes-rodriguez,417502.html"
-  },
-  {
-   "d": "2026-12-21T16:50",
-   "tag": "match",
-   "t": "Endoume-OL fixé au vendredi 8 janvier à 21h",
-   "s": "Le 16e de finale de Coupe de France sera diffusé sur beIN Sports, cinq jours après le déplacement au Mans en Ligue 1.",
-   "src": "Olympique-et-Lyonnais",
-   "url": "https://www.olympique-et-lyonnais.com/coupe-de-france-lol-se-deplacera-a-marseille-endoume-le-8-janvier-21h,417524.html"
   }
  ],
  "table": {
-  "updated": "24/12/2026",
+  "updated": "26/12/2026",
   "round": "J14",
   "rows": [
    {
@@ -427,7 +427,7 @@
    },
    {
     "t": "Marseille",
-    "pts": 26,
+    "pts": 27,
     "j": 14,
     "g": 9,
     "n": 0,
